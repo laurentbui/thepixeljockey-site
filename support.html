@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Setup &amp; Support — Bui AA | The Pixel Jockey</title>
+  <meta name="description" content="Setup walkthrough, troubleshooting FAQ, and diagnostic log support for Bui AA." />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img src="/assets/bui-aa-icon.png" alt="Bui AA logo" />
+        <span>
+          Bui AA
+          <span class="brand-sub">by The Pixel Jockey</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/">Home</a>
+        <a class="active" href="/support.html">Setup &amp; Support</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-banner">
+      <h1>Setup &amp; Support</h1>
+      <div class="page-meta">
+        Need help with Bui AA? Email <a href="mailto:thepixeljockey@proton.me?subject=Bui%20AA%20Support">thepixeljockey@proton.me</a>
+      </div>
+    </div>
+
+    <article class="prose">
+      <h2>First-Time Vehicle Setup</h2>
+      <ol>
+        <li><strong>Grant permissions:</strong> On first launch, allow Bluetooth, Nearby Wi-Fi Devices, Notifications, and Location (used only for local vehicle Wi-Fi BSSID matching).</li>
+        <li><strong>Enter your phone's Bluetooth MAC:</strong> Tap <em>Find MAC</em> to open Android's <em>About Phone</em> screen, copy your Bluetooth address (format <code>AA:BB:CC:DD:EE:FF</code>), and paste it into Bui AA.</li>
+        <li><strong>Pair your vehicle:</strong> On your vehicle screen, open <em>Manage Mobile Devices &rarr; Add New Wireless Projection Device</em>. In Bui AA, tap <strong>Pair Vehicle</strong> and confirm the pairing PIN on both screens.</li>
+        <li><strong>Enable Always-On Vehicle Wake:</strong> Once paired, tap <strong>Link Vehicle</strong> in the banner to associate your car through Android Companion Device Manager, and set Bui AA's Battery usage to <strong>Unrestricted</strong> in App Settings.</li>
+        <li><strong>Enable Local Head Unit Server:</strong> Start your phone's local Head Unit Server on port <code>5277</code> so Bui AA can stream the projection feed to your vehicle display.</li>
+      </ol>
+
+      <h2>Troubleshooting FAQ</h2>
+
+      <details open>
+        <summary>My vehicle connects in standard Bluetooth audio mode instead of wireless projection</summary>
+        <p>
+          Open your vehicle's <em>Manage Mobile Devices</em> menu, select your phone, and make sure wireless projection
+          mode is enabled rather than standard Bluetooth audio only. If you previously paired the phone directly in
+          Android Bluetooth settings before installing Bui AA, forget the phone on the vehicle once and pair cleanly
+          using <strong>Pair Vehicle</strong> inside Bui AA.
+        </p>
+      </details>
+
+      <details>
+        <summary>Bui AA doesn't reconnect automatically when I get back in the car</summary>
+        <p>
+          Check two things: (1) tap the setup banner in Bui AA to link your vehicle as a <strong>Companion Device</strong>
+          so Android wakes Bui AA when the car's Bluetooth appears, and (2) open Android <em>App Info &rarr; Battery</em>
+          for Bui AA and choose <strong>Unrestricted</strong> so Android doesn't put the standby service to sleep.
+        </p>
+      </details>
+
+      <details>
+        <summary>Will joining the vehicle Wi-Fi disconnect my phone's 5G / LTE internet?</summary>
+        <p>
+          No. Bui AA uses Android's peer-to-peer <code>WifiNetworkSpecifier</code> API, which binds only the vehicle
+          projection traffic to the car's local Wi-Fi while leaving your phone's cellular 5G/LTE data active for maps,
+          streaming music, and voice assistants.
+        </p>
+      </details>
+
+      <details>
+        <summary>How does phone call audio work while projecting?</summary>
+        <p>
+          Leave the <strong>Call Speaker</strong> toggle enabled in Bui AA to automatically route cellular calls to your
+          phone's loudspeaker during projection (while respecting any connected headset or earbuds).
+        </p>
+      </details>
+
+      <details>
+        <summary>What happens after the Free Preview ends on December 31, 2026?</summary>
+        <p>
+          The Free Preview version stops starting new bridge sessions on January 1, 2027 (UTC) and displays an
+          <strong>Update on Google Play</strong> button. Installing the full release update from Google Play preserves
+          your existing installation and adds an optional one-time in-app purchase unlock.
+        </p>
+      </details>
+
+      <h2>How to Send a Diagnostic Log</h2>
+      <p>
+        If something didn't connect as expected, tap <strong>Share Log</strong> right inside Bui AA and pick your email
+        app. Bui AA automatically attaches your latest trip log (with Wi-Fi passwords excluded) and pre-addresses the
+        email to <a href="mailto:thepixeljockey@proton.me">thepixeljockey@proton.me</a>.
+      </p>
+      <p>Include your vehicle make/model/year and phone model if possible — it helps us diagnose issues much faster!</p>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mailto:thepixeljockey@proton.me?subject=Bui%20AA%20Support">Email Support</a>
+        <a class="btn btn-tonal" href="/privacy.html">Read Privacy Policy</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <strong>The Pixel Jockey &middot; Bui AA (<code>com.buiaa.bridge</code>)</strong>
+        <div class="footer-links">
+          <a href="/">Home</a>
+          <a href="/privacy.html">Privacy Policy</a>
+          <a href="/terms.html">Terms of Use</a>
+          <a href="mailto:thepixeljockey@proton.me">thepixeljockey@proton.me</a>
+        </div>
+      </div>
+      <p class="disclaimer">
+        Bui AA is an independent wireless projection utility and is not affiliated with, endorsed by, or sponsored by
+        Apple Inc., Google LLC, or any vehicle manufacturer.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
