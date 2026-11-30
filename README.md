@@ -13,7 +13,7 @@ Static website for **Bui AA** (`com.buiaa.bridge`) by **The Pixel Jockey**, read
 1. Create a new GitHub repository (e.g., `thepixeljockey-site`).
 2. Push this folder to `main`:
    ```bash
-   git remote add origin https://github.com/<YOUR_GITHUB_USER>/thepixeljockey-site.git
+   git remote add origin https://github.com/laurentbui/thepixeljockey-site.git
    git push -u origin main
    ```
 3. In **Porkbun -> Static Hosting** for `thepixeljockey.cloud`:
