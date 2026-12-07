@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Setup &amp; Support — Bui AA | The Pixel Jockey</title>
-  <meta name="description" content="Setup walkthrough, troubleshooting FAQ, and diagnostic log support for Bui AA." />
+  <meta name="description" content="7-step setup walkthrough, troubleshooting FAQ, battery tips, and diagnostic log support for Bui AA." />
   <link rel="icon" type="image/png" href="/assets/favicon.png" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="/styles.css" />
@@ -22,6 +22,7 @@
       <nav class="nav" aria-label="Primary">
         <a href="/">Home</a>
         <a class="active" href="/support.html">Setup &amp; Support</a>
+        <a href="/changelog.html">Changelog</a>
         <a href="/privacy.html">Privacy Policy</a>
         <a href="/terms.html">Terms</a>
       </nav>
@@ -32,38 +33,91 @@
     <div class="page-banner">
       <h1>Setup &amp; Support</h1>
       <div class="page-meta">
-        Need help with Bui AA? Email <a href="mailto:thepixeljockey@proton.me?subject=Bui%20AA%20Support">thepixeljockey@proton.me</a>
+        Need help with Bui AA? Email <a href="mailto:thepixeljockey@proton.me?subject=Bui%20AA%20Support">thepixeljockey@proton.me</a> &middot; <a href="/changelog.html">See Latest Changelog (v1.1.14)</a>
       </div>
     </div>
 
     <article class="prose">
-      <h2>First-Time Vehicle Setup</h2>
+      <h2>First-Time 7-Step Vehicle Setup</h2>
+      <p>
+        Bui AA includes a built-in <strong>7-Step Setup Guide</strong> (one task per screen) that walks you through everything in about 2 minutes:
+      </p>
       <ol>
-        <li><strong>Grant permissions:</strong> On first launch, allow Bluetooth, Nearby Wi-Fi Devices, Notifications, and Location (used only for local vehicle Wi-Fi BSSID matching).</li>
-        <li><strong>Enter your phone's Bluetooth MAC:</strong> Tap <em>Find MAC</em> to open Android's <em>About Phone</em> screen, copy your Bluetooth address (format <code>AA:BB:CC:DD:EE:FF</code>), and paste it into Bui AA.</li>
-        <li><strong>Pair your vehicle:</strong> On your vehicle screen, open <em>Manage Mobile Devices &rarr; Add New Wireless Projection Device</em>. In Bui AA, tap <strong>Pair Vehicle</strong> and confirm the pairing PIN on both screens.</li>
-        <li><strong>Enable Always-On Vehicle Wake:</strong> Once paired, tap <strong>Link Vehicle</strong> in the banner to associate your car through Android Companion Device Manager, and set Bui AA's Battery usage to <strong>Unrestricted</strong> in App Settings.</li>
-        <li><strong>Enable Local Head Unit Server:</strong> Start your phone's local Head Unit Server on port <code>5277</code> so Bui AA can stream the projection feed to your vehicle display.</li>
+        <li><strong>Forget your car on your phone:</strong> Open Phone Bluetooth settings, tap the gear icon next to your car, and choose <em>Forget / Unpair</em>.</li>
+        <li><strong>Delete your phone on your car screen:</strong> On your MINI / BMW, open <em>Communication (or My MINI) &rarr; Manage Mobile Devices &rarr; select your phone &rarr; Delete Device</em>.</li>
+        <li><strong>Find your phone's Bluetooth MAC:</strong> Make sure Bluetooth is <strong>ON</strong>, then open <em>About Phone &rarr; Status information &rarr; Bluetooth address</em> (format <code>AA:BB:CC:DD:EE:FF</code> — never <code>02:00:00:00:00:00</code>).</li>
+        <li><strong>Save your Bluetooth MAC in Bui AA:</strong> Paste or enter the address once.</li>
+        <li><strong>Unlock Android Auto Developer Mode (first time only):</strong> Open Android Auto Settings, scroll to the bottom, and tap <em>Version</em> 10 times.</li>
+        <li><strong>Start Android Auto Head Unit Server:</strong> In Android Auto Settings, tap the <strong>&vellip;</strong> menu (top-right) &rarr; <strong>Start head unit server</strong> (confirm <em>"Head unit server is running"</em> appears in your notifications).</li>
+        <li><strong>Pair your vehicle for Wireless CarPlay:</strong> Make sure your phone's <strong>Wi-Fi is ON</strong> (and Mobile Hotspot is OFF). On your car screen, open <em>Manage Mobile Devices &rarr; Connect New Device &rarr; Apple CarPlay</em>, tap <strong>Start Pairing Mode</strong> in Bui AA, and confirm the 6-digit PIN on both screens.</li>
       </ol>
 
       <h2>Troubleshooting FAQ</h2>
 
       <details open>
+        <summary>Pairing starts, then fails or drops after ~10&ndash;15 seconds (or won't re-pair)</summary>
+        <p>
+          If Bluetooth pairs and then your car cancels it ~12 seconds later, Android is usually rejecting the direct Wi-Fi handoff:
+        </p>
+        <ul>
+          <li><strong>Make sure Wi-Fi is turned ON</strong> on your phone (even when using 5G/LTE, Bui AA needs Wi-Fi enabled to link to the car display).</li>
+          <li><strong>Turn OFF Mobile Hotspot</strong> (tethering blocks Android's peer-to-peer Wi-Fi specifier).</li>
+          <li><strong>Do not manually save the car's Wi-Fi network</strong> in Android Wi-Fi settings — if it's listed under Saved Networks, forget it and let Bui AA manage it automatically.</li>
+          <li>If it still refuses to join right after an OS update, <strong>reboot your phone</strong> and restart Android Auto's Head Unit Server.</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary>Steps 1&ndash;4 succeed, but the screen stays on "Waiting for Projection" (or after a phone reboot)</summary>
+        <p>
+          Android automatically stops Android Auto's Head Unit Server whenever your phone restarts. Open
+          <strong>Android Auto Settings &rarr; &vellip; (top-right) &rarr; Start head unit server</strong> and verify
+          <em>"Head unit server is running"</em> shows in your notifications. Bui AA detects it automatically within
+          2 seconds — no need to reconnect your car.
+        </p>
+      </details>
+
+      <details>
         <summary>My vehicle connects in standard Bluetooth audio mode instead of wireless projection</summary>
         <p>
-          Open your vehicle's <em>Manage Mobile Devices</em> menu, select your phone, and make sure wireless projection
-          mode is enabled rather than standard Bluetooth audio only. If you previously paired the phone directly in
-          Android Bluetooth settings before installing Bui AA, forget the phone on the vehicle once and pair cleanly
-          using <strong>Pair Vehicle</strong> inside Bui AA.
+          Open your vehicle's <em>Manage Mobile Devices</em> menu, select your phone, and switch it to
+          <strong>Apple CarPlay</strong> rather than standard Bluetooth audio. If Apple CarPlay isn't offered,
+          remove the pairing on <strong>both</strong> the phone and the car, then re-run Step 7 in Bui AA.
+        </p>
+      </details>
+
+      <details>
+        <summary>How can I reduce battery usage while driving? Does Head Unit Server drain battery when idle?</summary>
+        <p>
+          Open the <strong>Settings &amp; Diagnostics</strong> tab in Bui AA and select your <strong>Battery &amp; Video Mode</strong>:
+        </p>
+        <ul>
+          <li><strong>Balanced (20 fps, default):</strong> Smooth maps &amp; UI while cutting video GPU/encoder power by ~33%.</li>
+          <li><strong>Battery Saver (15 fps):</strong> Cuts video power in half, caps wide/high-res screens to 720p, and lets Wi-Fi use standard power-save.</li>
+          <li><strong>Quality (30 fps):</strong> Full 30 fps and native resolution for maximum smoothness.</li>
+        </ul>
+        <p>
+          When you are <strong>not</strong> in the car, Android Auto's Head Unit Server sits idle listening on localhost
+          and uses very little battery (~1&ndash;3%/day); almost all battery usage happens during active wireless driving (5G + GPS + video streaming).
+        </p>
+      </details>
+
+      <details>
+        <summary>How do the rotary knob (iDrive) and separate Music / Voice audio sliders work?</summary>
+        <p>
+          <strong>Rotary knob:</strong> Spin the dial clockwise/counter-clockwise to move smoothly across every control in the active pane (and zoom Google Maps when focused on the map). Nudge the knob Left/Right/Up/Down to jump between sections (app dock &harr; media card &harr; Maps), press center to select, and press Back to go back.
+        </p>
+        <p>
+          <strong>Voice &amp; Music Audio Mixer:</strong> Right on Bui AA's Connect tab, adjust <em>Music &amp; Media (0&ndash;100%)</em>, <em>Voice &amp; Navigation (0&ndash;150% boost)</em>, and <em>Music Level During Voice (ducking)</em> live while driving — no reconnect needed.
         </p>
       </details>
 
       <details>
         <summary>Bui AA doesn't reconnect automatically when I get back in the car</summary>
         <p>
-          Check two things: (1) tap the setup banner in Bui AA to link your vehicle as a <strong>Companion Device</strong>
-          so Android wakes Bui AA when the car's Bluetooth appears, and (2) open Android <em>App Info &rarr; Battery</em>
-          for Bui AA and choose <strong>Unrestricted</strong> so Android doesn't put the standby service to sleep.
+          Check three things: (1) tap the setup banner in Bui AA to link your vehicle as a <strong>Companion Device</strong>,
+          (2) open Android <em>App Info &rarr; Battery</em> for Bui AA and choose <strong>Unrestricted</strong>, and
+          (3) leave Bui AA armed in Standby (swiping the app away is fine — just don't tap <strong>Stop</strong>).
         </p>
       </details>
 
@@ -79,8 +133,8 @@
       <details>
         <summary>How does phone call audio work while projecting?</summary>
         <p>
-          Leave the <strong>Call Speaker</strong> toggle enabled in Bui AA to automatically route cellular calls to your
-          phone's loudspeaker during projection (while respecting any connected headset or earbuds).
+          Leave <strong>Auto Call Loudspeaker</strong> enabled in Bui AA to automatically route cellular calls to your
+          phone's speakerphone during projection (while still respecting Bluetooth earbuds or wired headsets).
         </p>
       </details>
 
@@ -95,15 +149,16 @@
 
       <h2>How to Send a Diagnostic Log</h2>
       <p>
-        If something didn't connect as expected, tap <strong>Share Log</strong> right inside Bui AA and pick your email
-        app. Bui AA automatically attaches your latest trip log (with Wi-Fi passwords excluded) and pre-addresses the
-        email to <a href="mailto:thepixeljockey@proton.me">thepixeljockey@proton.me</a>.
+        If something didn't connect as expected, tap <strong>Share Log</strong> right in the header of Bui AA and pick
+        your email app. Bui AA automatically attaches your latest trip log (with Wi-Fi passwords excluded) and
+        pre-addresses the email to <a href="mailto:thepixeljockey@proton.me">thepixeljockey@proton.me</a>.
       </p>
       <p>Include your vehicle make/model/year and phone model if possible — it helps us diagnose issues much faster!</p>
 
       <div class="cta-row">
         <a class="btn btn-primary" href="mailto:thepixeljockey@proton.me?subject=Bui%20AA%20Support">Email Support</a>
-        <a class="btn btn-tonal" href="/privacy.html">Read Privacy Policy</a>
+        <a class="btn btn-tonal" href="/changelog.html">View Changelog</a>
+        <a class="btn btn-tonal" href="/privacy.html">Privacy Policy</a>
       </div>
     </article>
   </main>
@@ -114,6 +169,7 @@
         <strong>The Pixel Jockey &middot; Bui AA (<code>com.buiaa.bridge</code>)</strong>
         <div class="footer-links">
           <a href="/">Home</a>
+          <a href="/changelog.html">Changelog</a>
           <a href="/privacy.html">Privacy Policy</a>
           <a href="/terms.html">Terms of Use</a>
           <a href="mailto:thepixeljockey@proton.me">thepixeljockey@proton.me</a>

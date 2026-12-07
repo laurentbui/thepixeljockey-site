@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bui AA — Wireless Vehicle Display Bridge | The Pixel Jockey</title>
-  <meta name="description" content="Bui AA wirelessly bridges your Android device's local projection output to compatible factory wireless vehicle displays. Hardware H.264 video, full-duplex audio, zero telemetry." />
+  <meta name="description" content="Bui AA wirelessly bridges your Android device's local projection output to compatible factory wireless vehicle displays. Hardware H.264 video, 48 kHz stereo AAC-LC audio, native rotary controls, and zero telemetry." />
   <meta property="og:title" content="Bui AA — Wireless Vehicle Display Bridge" />
-  <meta property="og:description" content="Hardware-accelerated wireless vehicle display, audio & touch projection bridge for Android. Free Preview active through Dec 31, 2026." />
+  <meta property="og:description" content="Hardware-accelerated wireless vehicle display, stereo AAC-LC audio, rotary controls &amp; battery-saving modes for Android. Free Preview active through Dec 31, 2026." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://thepixeljockey.cloud/" />
   <meta property="og:image" content="https://thepixeljockey.cloud/assets/og-card.png" />
@@ -27,6 +27,7 @@
       <nav class="nav" aria-label="Primary">
         <a class="active" href="/">Home</a>
         <a href="/support.html">Setup &amp; Support</a>
+        <a href="/changelog.html">Changelog</a>
         <a href="/privacy.html">Privacy Policy</a>
         <a href="/terms.html">Terms</a>
       </nav>
@@ -39,18 +40,19 @@
         <div class="hero-grid">
           <img class="hero-icon" src="/assets/bui-aa-icon.png" alt="Bui AA App Icon" />
           <div>
-            <span class="pill">Free Preview &middot; Active through Dec 31, 2026</span>
+            <span class="pill">v1.1.14 &middot; Free Preview Active through Dec 31, 2026</span>
             <h1>Wireless Vehicle Display Bridge for Android</h1>
             <p>
               Bui AA bridges your Android device's local projection output straight to compatible factory wireless
-              vehicle displays — with hardware H.264 video, low-latency full-duplex audio, touchscreen &amp; rotary
-              controls, and automatic background reconnection.
+              vehicle displays — with hardware H.264 video (up to 1080p), 48 kHz stereo AAC-LC audio, native rotary
+              &amp; steering-wheel controls, battery-saving modes, and hands-free auto-reconnect.
             </p>
             <div class="cta-row">
               <a class="btn btn-white" href="https://play.google.com/store/apps/details?id=com.buiaa.bridge" rel="noopener">
                 Get Bui AA on Google Play
               </a>
               <a class="btn btn-ghost" href="/support.html">Setup &amp; Troubleshooting</a>
+              <a class="btn btn-ghost" href="/changelog.html">Changelog</a>
             </div>
           </div>
         </div>
@@ -60,61 +62,77 @@
     <section aria-labelledby="features-heading">
       <div class="section-head">
         <h2 id="features-heading">Built for Zero-Touch Daily Driving</h2>
-        <p>Engineered to run locally on your phone with no extra hardware dongles and no cloud accounts.</p>
+        <p>Engineered to run 100% locally on your phone — no extra hardware dongles and no cloud accounts.</p>
       </div>
       <div class="grid-3">
         <article class="card">
-          <h3>Bluetooth + Direct Wi-Fi Handoff</h3>
-          <p>Handles the wireless Bluetooth handshake and joins your vehicle's direct Wi-Fi hotspot while keeping your phone's 5G/LTE mobile data active.</p>
+          <h3>Bluetooth + Direct Wi-Fi (5G Kept)</h3>
+          <p>Handles the wireless Bluetooth handshake and joins your vehicle's direct Wi-Fi AP while keeping your phone's 5G/LTE mobile data active for Maps, Spotify, and voice.</p>
         </article>
         <article class="card">
-          <h3>Hardware Video &amp; Full-Duplex Audio</h3>
-          <p>Streams crisp, hardware-accelerated H.264 video with low-latency OPUS audio, microphone passthrough, and automatic call loudspeaker routing.</p>
+          <h3>48 kHz Stereo AAC-LC &amp; Live Audio Mixer</h3>
+          <p>Streams crisp 256 kbps stereo AAC-LC music (with automatic OPUS fallback), roof-mic voice passthrough, independent Music &amp; Voice/Navigation sliders with ducking, and Auto Call Loudspeaker.</p>
         </article>
         <article class="card">
-          <h3>Touch &amp; Rotary Controller Support</h3>
-          <p>Maps both capacitive vehicle touchscreens and factory rotary/dial controllers cleanly into navigation and media controls.</p>
+          <h3>Touch, Rotary Knob &amp; Steering Controls</h3>
+          <p>Full touchscreen plus native Android Auto rotary knob navigation across every pane (including Maps zoom), steering-wheel track/phone buttons, HUD Now Playing metadata, and clean FM radio switching.</p>
+        </article>
+        <article class="card">
+          <h3>Adaptive Multi-Screen &amp; Battery Modes</h3>
+          <p>Adapts automatically from split-screen and 6.5&Prime; panels up to 1080p ultrawide displays, with <strong>Balanced (20 fps)</strong>, <strong>Battery Saver (15 fps + 720p cap)</strong>, and <strong>Quality (30 fps)</strong> power profiles.</p>
         </article>
         <article class="card">
           <h3>Companion Device Auto-Wake</h3>
-          <p>Uses Android's Companion Device presence APIs so the bridge wakes automatically when you get into your vehicle — no manual toggling required.</p>
+          <p>Uses Android's Companion Device presence APIs so Bui AA wakes automatically when you get in your car — plus auto-resumes cleanly after reverse camera and car alerts.</p>
         </article>
         <article class="card">
           <h3>100% Local &amp; Private</h3>
           <p>Zero analytics, zero ads, zero tracking, and zero cloud servers. Paired vehicle settings stay strictly on-device and are excluded from cloud backup.</p>
-        </article>
-        <article class="card">
-          <h3>Transparent Free Preview</h3>
-          <p>Try the full app free through December 31, 2026. Starting January 1, 2027, an update with an optional one-time Google Play unlock will be available.</p>
         </article>
       </div>
     </section>
 
     <section aria-labelledby="setup-heading">
       <div class="section-head">
-        <h2 id="setup-heading">Quick 4-Step Setup</h2>
-        <p>One-time configuration takes about two minutes inside your vehicle.</p>
+        <h2 id="setup-heading">Guided 7-Step First-Time Setup</h2>
+        <p>Built right into Bui AA — one simple task per screen, taking about two minutes in your car.</p>
       </div>
       <div class="grid-2">
         <div class="card">
           <span class="badge-num">1</span>
-          <h3>Enter Your Phone's Bluetooth MAC</h3>
-          <p>Tap <strong>Find MAC</strong> in Bui AA to open <em>About Phone</em>, copy your Bluetooth address once, and paste it into the setup bar.</p>
+          <h3>Clear Old Bluetooth Pairings (Steps 1&ndash;2)</h3>
+          <p>Forget your car on your phone's Bluetooth settings and delete your phone from your vehicle's <em>Manage Mobile Devices</em> menu so it pairs cleanly for wireless projection.</p>
         </div>
         <div class="card">
           <span class="badge-num">2</span>
-          <h3>Pair Your Vehicle</h3>
-          <p>Put your vehicle infotainment system into <em>Add Wireless Device</em> mode, tap <strong>Pair Vehicle</strong> in Bui AA, and confirm the pairing PIN.</p>
+          <h3>Save Your Phone's Bluetooth MAC (Steps 3&ndash;4)</h3>
+          <p>Open <em>About Phone</em> (with Bluetooth ON), copy your Bluetooth address once, and paste it into Bui AA (auto-detected from clipboard).</p>
         </div>
         <div class="card">
           <span class="badge-num">3</span>
-          <h3>Enable Always-On Vehicle Wake</h3>
-          <p>Tap <strong>Link Vehicle</strong> to register your car via Android Companion Device Manager, and set Bui AA's battery usage to <em>Unrestricted</em>.</p>
+          <h3>Start Android Auto Head Unit Server (Steps 5&ndash;6)</h3>
+          <p>Unlock Android Auto Developer Mode (tap <em>Version</em> 10&times; once) and tap <strong>&vellip; &rarr; Start head unit server</strong> on port <code>5277</code>.</p>
         </div>
         <div class="card">
           <span class="badge-num">4</span>
-          <h3>Start Your Local Projection Server</h3>
-          <p>Ensure your phone's local Head Unit Server (port <code>5277</code>) is running. From then on, simply get in your vehicle and drive.</p>
+          <h3>Pair &amp; Enable Auto-Wake (Step 7)</h3>
+          <p>On your car, open <em>Manage Mobile Devices &rarr; Connect New Device &rarr; Apple CarPlay</em>, tap <strong>Start Pairing Mode</strong> in Bui AA, confirm the PIN, and enable <em>Unrestricted</em> battery + Companion auto-wake.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="latest-heading">
+      <div class="card">
+        <div class="release-header">
+          <span class="ver-badge">Latest &middot; v1.1.14</span>
+          <span class="release-date">December 7, 2026</span>
+        </div>
+        <h2 id="latest-heading" style="margin: 0 0 8px; font-size: 1.35rem;">What's New in v1.1.14 — Major Battery Savings</h2>
+        <p style="margin-bottom: 14px;">
+          New <strong>Battery &amp; Video Mode</strong> in Settings (Balanced 20 fps default, Battery Saver 15 fps + 720p cap + Wi-Fi power-save, or Quality 30 fps), fixed a CPU spin loop while waiting for Head Unit Server, automatic video pause when switched to your car's native menu/radio, lower GC/CPU overhead, and first-launch in-app release notes.
+        </p>
+        <div class="cta-row" style="margin-top: 0;">
+          <a class="btn btn-primary" href="/changelog.html">View Full Changelog (v1.0.8 &ndash; v1.1.14)</a>
         </div>
       </div>
     </section>
@@ -123,7 +141,7 @@
       <div class="card-tonal">
         <h2 id="preview-heading" style="margin-top:0;">Free Preview &amp; Pricing Transparency</h2>
         <p style="margin-bottom:14px;">
-          Bui AA v1.0.8 is distributed as a <strong>Free Preview active through December 31, 2026</strong> (UTC).
+          Bui AA (currently <strong>v1.1.14</strong>) is distributed as a <strong>Free Preview active through December 31, 2026</strong> (UTC).
           Starting January 1, 2027, this preview version will prompt you to update on Google Play to the full release,
           which will offer a clean one-time in-app purchase unlock via Google Play Billing so you keep the same app
           installation and settings.
@@ -141,8 +159,9 @@
       <div class="footer-top">
         <strong>The Pixel Jockey &middot; Bui AA (<code>com.buiaa.bridge</code>)</strong>
         <div class="footer-links">
-          <a href="/privacy.html">Privacy Policy</a>
           <a href="/support.html">Support</a>
+          <a href="/changelog.html">Changelog</a>
+          <a href="/privacy.html">Privacy Policy</a>
           <a href="/terms.html">Terms of Use</a>
           <a href="mailto:thepixeljockey@proton.me">thepixeljockey@proton.me</a>
         </div>

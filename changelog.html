@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Changelog — Bui AA | The Pixel Jockey</title>
+  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), from v1.0.8 through v1.1.14." />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img src="/assets/bui-aa-icon.png" alt="Bui AA logo" />
+        <span>
+          Bui AA
+          <span class="brand-sub">by The Pixel Jockey</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/support.html">Setup &amp; Support</a>
+        <a class="active" href="/changelog.html">Changelog</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-banner">
+      <h1>Release Changelog</h1>
+      <div class="page-meta">
+        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.14</strong> (Dec 7, 2026)
+      </div>
+    </div>
+
+    <div class="release-list">
+
+      <article class="release-card latest" id="v1-1-14">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.14 &middot; Latest</span>
+          <span class="release-date">December 7, 2026 &middot; Build 29</span>
+        </div>
+        <h2 class="release-title">Major Battery Savings &amp; First-Launch What's New Popup</h2>
+        <ul>
+          <li><strong>Battery &amp; Video Mode in Settings:</strong> Choose between <strong>Balanced</strong> (20 fps default, native resolution, ~33% less video GPU/encoder load), <strong>Battery Saver</strong> (15 fps, 720p cap on wide/high-res screens, standard Wi-Fi power-save), or <strong>Quality</strong> (30 fps, native resolution).</li>
+          <li><strong>Fixed 100% CPU Spin Loop While Waiting:</strong> Fixed a reconnect backoff bug when waiting for Android Auto Head Unit Server (<code>:5277</code>) and reduced waiting-banner encoding by 5&times; (10 fps &rarr; 2 fps).</li>
+          <li><strong>Smart Screen-Pause:</strong> Automatically pauses GPU crop, H.264 re-encoding, and Wi-Fi video TX whenever you switch away to your car's native menu or radio, resuming instantaneously when you switch back.</li>
+          <li><strong>Lower CPU, Heat &amp; GC Overhead:</strong> Reused compacting TLS/AAP framing buffers (~5 MB/s less garbage), cached encoded silence packets during quiet periods, and replaced 200 ms iAP2 polling threads with on-demand wakeups.</li>
+          <li><strong>What's New Popup:</strong> Shows release highlights once automatically after app updates (and reopens anytime by tapping the version pill on Home or <em>What's New</em> in Settings).</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-13">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.13</span>
+          <span class="release-date">December 6, 2026 &middot; Build 28</span>
+        </div>
+        <h2 class="release-title">Black-Screen Recovery, Voice Audio &amp; Display Toggle Fixes</h2>
+        <ul>
+          <li><strong>Black-Screen Freeze Fix &amp; Auto-Recovery:</strong> Moved video frame callbacks onto a dedicated thread with an automatic stall watchdog that recycles the hardware pipeline and requests a fresh keyframe if frames stall while audio keeps playing.</li>
+          <li><strong>Steering-Wheel Voice Button Audio Fix:</strong> Prevented transient voice-chime audio borrows from leaving music muted after using Google Assistant / Gemini, plus added automatic media audio recovery if music starts while audio is idle.</li>
+          <li><strong>Reliable Display Activation:</strong> Handled EntryEVO startup <code>eNOTIFICATION_NO_USER_INPUT</code> cleanly and re-asserted display reclaim as soon as the first live projection frame is transmitted.</li>
+          <li><strong>Stereo AAC Resilience &amp; Cleaner Logs:</strong> Added an automatic Stereo AAC setup retry before falling back to Mono OPUS and filtered non-vehicle Bluetooth noise out of diagnostic logs.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-12">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.12</span>
+          <span class="release-date">December 6, 2026 &middot; Build 27</span>
+        </div>
+        <h2 class="release-title">FM Audio Source Switching &amp; Media Auto-Resume Fixes</h2>
+        <ul>
+          <li><strong>Clean FM / Car Radio Switching:</strong> Properly handles CarPlay <code>MainAudio</code> handoffs so switching to FM radio keeps navigation on screen without disconnecting CarPlay, pauses Spotify cleanly, and seamlessly reclaims audio when you switch back or tap Play.</li>
+          <li><strong>Spotify / Media Auto-Resume:</strong> Sends initial Android Auto audio focus gain on startup and suppresses MINI/BMW EntryEVO's synthetic startup <code>PAUSE</code> HID pulse during the first 4 seconds so <em>Start music automatically</em> works reliably.</li>
+          <li><strong>Faster Timeout Recovery:</strong> Early RTSP setup timeouts now trigger fast 1-second in-session retries instead of resetting Wi-Fi and Bluetooth.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-11">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.10 &ndash; v1.1.11</span>
+          <span class="release-date">December 5, 2026 &middot; Builds 25 &ndash; 26</span>
+        </div>
+        <h2 class="release-title">Car Alert / Parking Camera Arbitration &amp; Native 1080p Ultrawide Support</h2>
+        <ul>
+          <li><strong>Fixed Sudden Disconnects on Car Popups &amp; Reverse Overlays:</strong> Corrected CarPlay <code>changeModes</code> <code>transferType</code> handling so Bui AA yields smoothly when the car borrows the screen for urgent alerts or parking sensors and cleanly reclaims Android Auto when finished.</li>
+          <li><strong>High-Resolution &amp; Ultrawide Display Support:</strong> Automatically negotiates native 1080p Android Auto viewports with exact aspect ratio and adaptive H.264 Level 4 / 3.5 Mbps encoding on larger screens (such as <code>1440&times;540</code>, <code>1920&times;720</code>, and <code>1920&times;1080</code>).</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-9">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.9</span>
+          <span class="release-date">December 5, 2026 &middot; Build 24</span>
+        </div>
+        <h2 class="release-title">Split-Screen MINI Display Fix (711&times;480) &amp; First-Frame Recovery</h2>
+        <ul>
+          <li><strong>Fixed Black Screen on Narrow / Split-Screen MINI Displays:</strong> Displays narrower than 800 px (such as <code>711&times;480</code> on F60 Countryman split-screen) now negotiate an exact-aspect <code>1066&times;720</code> Android Auto viewport with hardware GPU downscaling and even-aligned H.264 dimensions (<code>710&times;480</code>).</li>
+          <li><strong>First-Frame VideoFocus Nudge:</strong> Automatically re-requests projection video focus if Android Auto delays emitting its first frame after <code>MEDIA_START</code>.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-8">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.8</span>
+          <span class="release-date">December 5, 2026 &middot; Build 23</span>
+        </div>
+        <h2 class="release-title">MINI EntryEVO Input &amp; 60-Second Drop Recovery</h2>
+        <ul>
+          <li><strong>Fixed Unresponsive Touch/Knob &amp; ~60s Drops:</strong> Proactively kickstarts Wi-Fi iAP2 authentication (<code>DETECT</code>) if the head unit stays quiet after an early RTSP retry, and performs a clean reconnect if Wi-Fi iAP2 remains unauthenticated.</li>
+          <li><strong>Cleaner Reconnects &amp; Pairing Feedback:</strong> Stopped duplicate Bluetooth post-join messages during RTSP retries, showed clear Apple CarPlay mode instructions when a car disconnects immediately in plain Bluetooth audio mode, and added detailed mode-change diagnostics.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-7">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.7</span>
+          <span class="release-date">December 4, 2026 &middot; Build 22</span>
+        </div>
+        <h2 class="release-title">True 48 kHz Stereo AAC-LC Audio, HUD Metadata, Reverse Cam &amp; Steering Controls</h2>
+        <ul>
+          <li><strong>True 48 kHz Stereo AAC-LC Hi-Fi Music:</strong> Streams 256 kbps stereo AAC-LC over CarPlay <code>102:media</code> with RTCP clock sync, click-free edge fades, and automatic fallback to mono OPUS (with an A/B toggle in Settings).</li>
+          <li><strong>Car HUD &amp; Main Menu Metadata:</strong> Forwards Now Playing song title, artist, album, and playback state to the vehicle's instrument cluster / HUD and main menu.</li>
+          <li><strong>Reverse Camera Auto-Resume &amp; Steering-Wheel Controls:</strong> Automatically reclaims display and keyframe after reverse camera exits, and dynamically parses vehicle HID descriptors for Next/Prev track and Phone buttons.</li>
+          <li><strong>Gemini Chime &amp; Thermal Improvements:</strong> Buffers voice chimes before sending <code>modesChanged</code>, relaxes H.264 keyframe interval from 1 s to 5 s, replaces audio spin-waits with <code>LockSupport.parkNanos</code>, and improves BMW i3 / NBT EVO pairing compatibility.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-6a">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.6a</span>
+          <span class="release-date">December 4, 2026 &middot; Build 21</span>
+        </div>
+        <h2 class="release-title">Stereo AAC-LC Preview &amp; Anti-Choppiness Power Locks</h2>
+        <ul>
+          <li>Added active-drive CPU wake lock and low-latency Wi-Fi lock to eliminate screen-off audio choppiness on Samsung and Pixel devices.</li>
+          <li>Introduced 48 kHz stereo AAC-LC (<code>102:media</code>) audio streaming, improved jitter-buffer underrun recovery with 4 ms edge fades, and added 30-second live audio jitter stats to logs.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-6">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.6</span>
+          <span class="release-date">December 3, 2026 &middot; Build 20</span>
+        </div>
+        <h2 class="release-title">Automatic MINI / BMW New-Car Pairing Discovery Fix</h2>
+        <ul>
+          <li>Restored active Bluetooth discovery and automatic PIN bonding during <strong>Pair Car</strong> / Step 7 so Bui AA immediately detects vehicles waiting on <em>Connect New Device &rarr; Apple CarPlay</em>.</li>
+          <li>Updated Step 7 and in-app FAQ pairing instructions to match MINI/BMW EntryEVO's exact menu sequence.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-5">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.5</span>
+          <span class="release-date">December 3, 2026 &middot; Build 19</span>
+        </div>
+        <h2 class="release-title">Gemini / Google Assistant Listening Chime Fix</h2>
+        <ul>
+          <li>Buffered voice and system audio cues across the microphone <code>default &harr; speechRecognition</code> stream switch so the Gemini / Assistant listening "ding" is never dropped.</li>
+          <li>Reduced voice cue priming from 80 ms to 20 ms with zero-padded tail flushing for crisp, immediate chimes.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-4">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.4</span>
+          <span class="release-date">December 3, 2026 &middot; Build 18</span>
+        </div>
+        <h2 class="release-title">Anti-Skip Audio Engine &amp; Full Native Rotary Knob Navigation</h2>
+        <ul>
+          <li><strong>Zero-Allocation Circular PCM Ring Buffer:</strong> Replaced heap-copying audio buffers with a 1.5-second circular ring buffer, <code>URGENT_AUDIO</code> thread priority, higher media flow control, and a larger jitter cushion to eliminate skipping on Qobuz, YouTube Music, and Spotify.</li>
+          <li><strong>Native Rotary Controller Support:</strong> Added native Android Auto relative rotary events (<code>KEYCODE_ROTARY_CONTROLLER</code>) so spinning the MINI/BMW iDrive knob cycles smoothly across all Coolwalk panes (including Maps on the far right) and zooms Maps.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-3">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.3</span>
+          <span class="release-date">December 3, 2026 &middot; Build 17</span>
+        </div>
+        <h2 class="release-title">Pure White &amp; Royal-Blue UI Redesign + 7 Single-Task Setup Screens</h2>
+        <ul>
+          <li>Redesigned the entire app to a high-contrast pure white (<code>#FFFFFF</code>) and royal-blue (<code>#0F53FF</code>) Material 3 interface.</li>
+          <li>Split the guided Setup Wizard into <strong>7 focused, single-task screens</strong> (1. Forget Phone BT &rarr; 2. Forget Car BT &rarr; 3. Find MAC &rarr; 4. Enter MAC &rarr; 5. Unlock AA Dev Mode &rarr; 6. Start AA Server &rarr; 7. Pair MINI CarPlay).</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-2">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.2</span>
+          <span class="release-date">December 3, 2026 &middot; Build 16</span>
+        </div>
+        <h2 class="release-title">Prioritized Multi-Car Reconnect &amp; Clearer Pairing Guidance</h2>
+        <ul>
+          <li>Added smart multi-car priority ordering (MINI &rarr; BMW &rarr; other OEM head units) with sequential probing when multiple cars are bonded on the phone.</li>
+          <li>Added clearer Bluetooth audio mode recovery guidance pointing users to <em>Manage Mobile Devices &rarr; Apple CarPlay</em>.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-1">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.1</span>
+          <span class="release-date">December 3, 2026 &middot; Build 15</span>
+        </div>
+        <h2 class="release-title">Separate Live Music, Voice/Navigation &amp; Ducking Audio Mixer</h2>
+        <ul>
+          <li>Added live independent sliders right on the Connect screen for <strong>Music &amp; Media (0%&ndash;100%)</strong>, <strong>Voice &amp; Navigation (0%&ndash;150% boost)</strong>, and <strong>Music Level During Voice (0%&ndash;100% ducking)</strong>.</li>
+          <li>Moved the <strong>Share Log</strong> button right into the Connect tab header for one-tap troubleshooting.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-0">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.0</span>
+          <span class="release-date">December 3, 2026 &middot; Build 14</span>
+        </div>
+        <h2 class="release-title">Guided Setup Wizard &amp; Interactive Help / FAQ Tab</h2>
+        <ul>
+          <li>Introduced the full-screen guided Setup Wizard with live paired-car detection, brand-specific Bluetooth MAC instructions, clipboard MAC auto-detection, and Android Auto Settings shortcuts.</li>
+          <li>Added the categorized <strong>Help &amp; FAQ</strong> tab with inline action buttons and reboot-aware Head Unit Server reminders.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-0-11">
+        <div class="release-header">
+          <span class="ver-badge">v1.0.11</span>
+          <span class="release-date">December 2, 2026 &middot; Build 13</span>
+        </div>
+        <h2 class="release-title">Connection Stability &amp; Fast RTSP Reconnect Fixes</h2>
+        <ul>
+          <li>Fixed an RTSP lock deadlock between Wi-Fi vehicle authentication and audio stream setup that could drop the display after ~10 seconds.</li>
+          <li>Added 5-second per-request RTSP timeouts, accurate EOF disconnect handling, and fast (~1 s) in-session RTSP retries on early drops without resetting Wi-Fi or Bluetooth.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-0-10">
+        <div class="release-header">
+          <span class="ver-badge">v1.0.9 &ndash; v1.0.10</span>
+          <span class="release-date">December 2, 2026 &middot; Builds 11 &ndash; 12</span>
+        </div>
+        <h2 class="release-title">Early Preview Stability &amp; Diagnostic Polish</h2>
+        <ul>
+          <li>Improved Bluetooth outbound wake guards, non-CarPlay iAP2 daemon filtering, and automatic standby recovery after drives end.</li>
+          <li>Expanded on-device diagnostic log archiving and vehicle/display metadata reporting.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-0-8">
+        <div class="release-header">
+          <span class="ver-badge">v1.0.8</span>
+          <span class="release-date">November 30, 2026 &middot; Build 10</span>
+        </div>
+        <h2 class="release-title">Initial Google Play Free Preview Release</h2>
+        <ul>
+          <li>First public Free Preview release of Bui AA (active through December 31, 2026): zero-dongle wireless Bluetooth iAP2 + direct Wi-Fi handoff (keeping 5G/LTE data active), hardware H.264 video projection, full-duplex audio &amp; microphone passthrough, touch/rotary input, Companion Device auto-wake, and Auto Call Loudspeaker.</li>
+        </ul>
+      </article>
+
+    </div>
+
+    <div class="card-tonal" style="margin-bottom: 12px;">
+      <h2 style="margin-top: 0;">Have Feedback or Found a Bug?</h2>
+      <p style="margin-bottom: 14px;">
+        Tap <strong>Share Log</strong> inside Bui AA right after a drive or pairing attempt and send it to
+        <a href="mailto:thepixeljockey@proton.me?subject=Bui%20AA%20Feedback">thepixeljockey@proton.me</a>
+        with your car model and phone model.
+      </p>
+      <div class="cta-row" style="margin-top: 0;">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.buiaa.bridge" rel="noopener">Get Latest on Google Play</a>
+        <a class="btn btn-tonal" href="/support.html">Setup &amp; Troubleshooting</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <strong>The Pixel Jockey &middot; Bui AA (<code>com.buiaa.bridge</code>)</strong>
+        <div class="footer-links">
+          <a href="/">Home</a>
+          <a href="/support.html">Support</a>
+          <a href="/changelog.html">Changelog</a>
+          <a href="/privacy.html">Privacy Policy</a>
+          <a href="/terms.html">Terms of Use</a>
+          <a href="mailto:thepixeljockey@proton.me">thepixeljockey@proton.me</a>
+        </div>
+      </div>
+      <p class="disclaimer">
+        Bui AA is an independent wireless projection utility developed by The Pixel Jockey. It is not affiliated with,
+        endorsed by, or sponsored by Apple Inc., Google LLC, or any vehicle manufacturer.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
