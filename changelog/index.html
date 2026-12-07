@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Changelog — Bui AA | The Pixel Jockey</title>
-  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), from v1.0.8 through v1.1.14." />
+  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), from v1.0.8 through v1.1.15." />
   <link rel="icon" type="image/png" href="/assets/favicon.png" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="/styles.css" />
@@ -33,15 +33,28 @@
     <div class="page-banner">
       <h1>Release Changelog</h1>
       <div class="page-meta">
-        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.14</strong> (Dec 7, 2026)
+        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.15</strong> (Dec 7, 2026)
       </div>
     </div>
 
     <div class="release-list">
 
-      <article class="release-card latest" id="v1-1-14">
+      <article class="release-card latest" id="v1-1-15">
         <div class="release-header">
-          <span class="ver-badge">v1.1.14 &middot; Latest</span>
+          <span class="ver-badge">v1.1.15 &middot; Latest</span>
+          <span class="release-date">December 7, 2026 &middot; Build 30</span>
+        </div>
+        <h2 class="release-title">CarPlay Bluetooth Discovery Priority &amp; Link Diagnostics</h2>
+        <ul>
+          <li><strong>Prioritized CarPlay EIR Discovery UUIDs:</strong> Registers <code>CarPlay</code> (<code>2d8d2466-...</code>) and <code>Wireless iAP v2</code> (<code>02030302-...</code>) ahead of <code>Wireless iAP</code> so CarPlay claims Android's 5-slot custom Bluetooth EIR table even when Fast Pair and smartwatch/fitness companion apps (like Polar Flow or Garmin) are running.</li>
+          <li><strong>Raw Bluetooth Link-Layer Diagnostics:</strong> Logs bounded hex previews for initial incoming Bluetooth iAP2 frames, unparsed byte spans, bad-checksum packets, unexpected control frames, and total received byte counts on close to pinpoint head-unit handshake edge cases.</li>
+          <li><strong>Updated Bluetooth Audio Fallback Guidance:</strong> Added tips in the in-app FAQ and Support guide for smartwatch/fitness apps competing for Android's custom Bluetooth EIR slots.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-14">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.14</span>
           <span class="release-date">December 7, 2026 &middot; Build 29</span>
         </div>
         <h2 class="release-title">Major Battery Savings &amp; First-Launch What's New Popup</h2>
