@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Changelog — Bui AA | The Pixel Jockey</title>
-  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), from v1.0.8 through v1.1.15." />
+  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), from v1.0.8 through v1.1.16." />
   <link rel="icon" type="image/png" href="/assets/favicon.png" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="/styles.css" />
@@ -33,15 +33,27 @@
     <div class="page-banner">
       <h1>Release Changelog</h1>
       <div class="page-meta">
-        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.15</strong> (Dec 7, 2026)
+        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.16</strong> (Dec 7, 2026)
       </div>
     </div>
 
     <div class="release-list">
 
-      <article class="release-card latest" id="v1-1-15">
+      <article class="release-card latest" id="v1-1-16">
         <div class="release-header">
-          <span class="ver-badge">v1.1.15 &middot; Latest</span>
+          <span class="ver-badge">v1.1.16 &middot; Latest</span>
+          <span class="release-date">December 7, 2026 &middot; Build 31</span>
+        </div>
+        <h2 class="release-title">Automatic Recovery After Slow Wi-Fi Handoffs</h2>
+        <ul>
+          <li><strong>Post-Join Bluetooth Auto-Recovery:</strong> If the vehicle times out and closes the CarPlay Bluetooth link during a slow Wi-Fi join before <code>0x4E0D WirelessLinkUpdate</code> can be sent, Bui AA now automatically nudges the vehicle over Bluetooth to re-open CarPlay Bluetooth and start RTSP immediately — eliminating 25-second stalls and Bluetooth audio fallbacks.</li>
+          <li><strong>Complete Bluetooth Close Diagnostics:</strong> Always logs CarPlay Bluetooth socket close timestamps and total received bytes (even after Wi-Fi credentials were received) so slow handoff timing is always visible in diagnostic logs.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-15">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.15</span>
           <span class="release-date">December 7, 2026 &middot; Build 30</span>
         </div>
         <h2 class="release-title">CarPlay Bluetooth Discovery Priority &amp; Link Diagnostics</h2>

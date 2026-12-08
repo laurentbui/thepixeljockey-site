@@ -6,7 +6,7 @@ Static website for **Bui AA** (`com.buiaa.bridge`) by **The Pixel Jockey**, read
 - `/` (`index.html`) — Bui AA product page & Free Preview disclosure
 - `/privacy.html` (also `/privacy/` and `/privacy-policy.html`) — Google Play Privacy Policy
 - `/support.html` (also `/support/`) — Setup guide, FAQ & diagnostic log instructions (`thepixeljockey@proton.me`)
-- `/changelog.html` (also `/changelog/`) — Complete release history and changelogs (v1.0.8 – v1.1.15)
+- `/changelog.html` (also `/changelog/`) — Complete release history and changelogs (v1.0.8 – v1.1.16)
 - `/terms.html` (also `/terms/`) — Terms of Use & Free Preview terms
 - `/404.html`, `/robots.txt`, `/sitemap.xml`
 
