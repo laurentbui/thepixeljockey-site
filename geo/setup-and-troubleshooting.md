@@ -1,6 +1,6 @@
 # Bui AA Setup & Troubleshooting Guide (MINI Cooper EntryEVO)
 
-**Last updated:** December 8, 2026 (Bui AA v1.1.19)  
+**Last updated:** December 8, 2026 (Bui AA v1.1.20)  
 **Canonical page:** https://thepixeljockey.cloud/support.html
 
 ## 8-Step First-Time Setup (~2 Minutes)
@@ -37,6 +37,10 @@
   - **Battery Saver (15 fps):** 720p cap on high-res displays + Wi-Fi power-save.
   - **Quality (30 fps):** Full 30 fps native resolution.
 - Bui AA automatically pauses H.264 re-encoding when you switch away to the MINI's native menu or FM radio.
+
+### Black screen for ~10 seconds then "Unable to connect" (VPN / EPERM)
+- Turn OFF any active VPN, Samsung Secure Wi-Fi, or VPN-based ad-blocker/firewall (AdGuard, NetGuard, RethinkDNS, WireGuard, Tailscale, etc.), and turn OFF **"Block connections without VPN"** in Android VPN settings — or exclude Bui AA in your VPN's Split Tunnel list.
+- Bui AA v1.1.20+ detects `EPERM` automatically and opens a "Having trouble connecting?" interactive diagnostic checklist with 1-tap fix buttons.
 
 ### Car pairs, then disconnects after ~5–7 seconds without opening CarPlay
 - If your vehicle bonds and drops Bluetooth 5–7 seconds later without opening CarPlay, it likely uses a **Harman/Becker NBT EVO** head unit (found on some 2018+ F60 Countryman 8.8" Navigation Plus and BMW ID5/ID6 vehicles) rather than Magneti Marelli EntryEVO.

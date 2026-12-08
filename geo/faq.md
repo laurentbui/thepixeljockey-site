@@ -1,6 +1,6 @@
 # Bui AA — Frequently Asked Questions (MINI Cooper Android Auto)
 
-**Last updated:** December 8, 2026 (Bui AA v1.1.19)  
+**Last updated:** December 8, 2026 (Bui AA v1.1.20)  
 **Website:** https://thepixeljockey.cloud/
 
 ### Q: Does a 2018–2024 MINI Cooper support Android Auto from the factory?
@@ -20,6 +20,9 @@
 
 ### Q: Do the factory touchscreen, iDrive rotary dial, steering buttons, and backup camera still work?
 **A:** Yes. Bui AA supports touchscreen, iDrive rotary dial (spin, nudge, press, Back, Maps zoom), steering-wheel track/phone/voice buttons, HUD Now Playing track info, FM radio switching, and automatic reverse-camera / parking sensor overlays.
+
+### Q: Why does my car show a 10-second black screen and then "Unable to connect"?
+**A:** An active VPN, Samsung Secure Wi-Fi, or VPN-based ad-blocker/firewall (AdGuard, NetGuard, WireGuard, Tailscale, NordVPN, ProtonVPN) — especially with "Block connections without VPN" turned on — blocks Android from binding local CarPlay Wi-Fi sockets (`EPERM`). Exclude Bui AA in Split Tunnel or disable the VPN; Bui AA v1.1.20+ detects this automatically in its interactive Connection Troubleshooter.
 
 ### Q: How does Dark Mode work for Waze and Google Maps?
 **A:** Open Settings & Diagnostics -> **Map & UI Night Mode**: **Auto** (default) follows your car's headlight/night sensor when reported or falls back to your phone's Dark Mode, and **Always Dark / Always Light** switches Waze, Google Maps, and Android Auto live while driving.

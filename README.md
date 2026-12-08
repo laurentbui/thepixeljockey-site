@@ -7,7 +7,7 @@ Static website for **Bui AA** (`com.buiaa.bridge`) by **The Pixel Jockey**, read
 - `/mini-cooper-android-auto.html` (also `/mini-cooper-android-auto/`) — Dedicated SEO/SEM MINI Cooper (2018–2024 F54/F55/F56/F57/F60/Cooper SE) compatibility & MMI-box comparison page
 - `/privacy.html` (also `/privacy/` and `/privacy-policy.html`) — Google Play Privacy Policy
 - `/support.html` (also `/support/`) — Setup guide, FAQ & diagnostic log instructions (`thepixeljockey@proton.me`)
-- `/changelog.html` (also `/changelog/`) — Complete release history and changelogs (v1.0.8 – v1.1.19)
+- `/changelog.html` (also `/changelog/`) — Complete release history and changelogs (v1.0.8 – v1.1.20)
 - `/terms.html` (also `/terms/`) — Terms of Use & Free Preview terms
 - `/llms.txt`, `/llms-full.txt`, and `/geo/*.md` — Structured Markdown knowledge base for LLM / GEO discovery
 - `/404.html`, `/robots.txt`, `/sitemap.xml`

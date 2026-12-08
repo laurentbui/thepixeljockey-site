@@ -4,7 +4,7 @@
 - **Package ID:** `com.buiaa.bridge`
 - **Developer:** The Pixel Jockey (`https://thepixeljockey.cloud`, `thepixeljockey@proton.me`)
 - **Platform:** Android 10 (API 29) through Android 16/17 (targetSdk 36)
-- **Latest Release:** v1.1.19 (versionCode 34, December 8, 2026)
+- **Latest Release:** v1.1.20 (versionCode 35, December 8, 2026)
 - **Google Play URL:** https://play.google.com/store/apps/details?id=com.buiaa.bridge
 - **Pricing:** Free Preview active through December 31, 2026 (UTC). Starting January 1, 2027, an update with an optional one-time in-app purchase unlock via Google Play Billing will be available.
 - **Privacy:** 100% local on-device execution. Zero telemetry, zero analytics, zero ads, zero cloud accounts.
@@ -98,12 +98,14 @@ On the MINI screen, open **Communication** (or **My MINI**) -> **Manage Mobile D
 - **Pairing drops after 10–15 seconds:** Turn Wi-Fi ON, turn Mobile Hotspot OFF, and remove any manually saved MINI Wi-Fi network from Android Saved Networks.
 - **Car connects in Bluetooth audio mode instead of CarPlay:** Check Manage Mobile Devices -> select phone -> Apple CarPlay. If Apple CarPlay is not listed, unpair both sides and re-pair via Step 8. Because Android's Bluetooth stack only allows 5 custom 128-bit EIR UUID slots system-wide, users running smartwatch/fitness Bluetooth apps (e.g., Polar Flow, Garmin, Fitbit) should update to Bui AA v1.1.15+ (which registers CarPlay marker UUIDs first) and, if needed, temporarily force-stop those companion apps and toggle Bluetooth off/on before pairing.
 - **Slow Wi-Fi join stalls RTSP or drops back to Bluetooth:** Fixed in v1.1.16 with automatic post-join Bluetooth recovery nudge.
+- **Car shows a black screen for ~10 seconds then "Unable to connect" (`EPERM`):** An active VPN, Samsung Secure Wi-Fi, or VPN-based ad-blocker/firewall (AdGuard, NetGuard, WireGuard, Tailscale, etc.) — especially with "Block connections without VPN" enabled — is blocking Bui AA from binding sockets to the car's local Wi-Fi. Turn it off or exclude Bui AA in Split Tunnel (detected automatically in v1.1.20+).
 - **Car bonds then disconnects after ~5–7 seconds without opening CarPlay:** Typically indicates a **Harman/Becker NBT EVO** head unit (some 2018+ F60 8.8" Navigation Plus and BMW ID5/ID6 units) rather than Magneti Marelli EntryEVO. Bui AA v1.1.19+ detects Harman NBT EVO hardware automatically in the pairing status and diagnostic log.
 
 ---
 
 ## 7. Recent Version History Highlights
 
+- **v1.1.20 (Build 35, Dec 8, 2026):** Added interactive "Having trouble connecting?" live diagnostic checklist popup (VPN, Bluetooth, Wi-Fi, MAC, Unrestricted battery, Head Unit Server, Companion link), instant VPN/firewall `EPERM` fast-fail detection, Android 16/17 `ObservingDevicePresenceRequest` + `onDevicePresenceEvent` Companion Auto-Wake upgrade, and clearer cold-start BT audio recovery guidance.
 - **v1.1.19 (Build 34, Dec 8, 2026):** Fixed backup camera / PDC exit dropping back to the MINI menu (`changeModes(UNBORROW)` reply-flush ordering + settled reclaim), fixed Waze & Google Maps launching in Light Mode with a live Map & UI Night Mode selector (Auto / Always Dark / Always Light), and added automatic Harman NBT EVO head-unit detection & SDP pairing diagnostics.
 - **v1.1.18 (Build 33, Dec 7, 2026):** Added Step 7 (Allow Background Usage) to the Setup Guide with a live Unrestricted battery check and explicit instructions to click on the words "Allow background usage" -> Unrestricted.
 - **v1.1.16 (Build 31, Dec 7, 2026):** Automatic Bluetooth recovery nudge when CarPlay BT closes during a slow Wi-Fi join; always logs BT close timestamps and received byte totals.

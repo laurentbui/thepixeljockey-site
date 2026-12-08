@@ -92,7 +92,7 @@
     <div class="page-banner">
       <h1>Setup &amp; Support</h1>
       <div class="page-meta">
-        Need help with Bui AA? Email <a href="mailto:thepixeljockey@proton.me?subject=Bui%20AA%20Support">thepixeljockey@proton.me</a> &middot; <a href="/changelog.html">See Latest Changelog (v1.1.19)</a>
+        Need help with Bui AA? Email <a href="mailto:thepixeljockey@proton.me?subject=Bui%20AA%20Support">thepixeljockey@proton.me</a> &middot; <a href="/changelog.html">See Latest Changelog (v1.1.20)</a>
       </div>
     </div>
 
@@ -193,6 +193,16 @@
           No. Bui AA uses Android's peer-to-peer <code>WifiNetworkSpecifier</code> API, which binds only the vehicle
           projection traffic to the car's local Wi-Fi while leaving your phone's cellular 5G/LTE data active for maps,
           streaming music, and voice assistants.
+        </p>
+      </details>
+
+      <details>
+        <summary>Car shows a black screen for ~10 seconds and then &ldquo;Unable to connect&rdquo; (VPN / EPERM)</summary>
+        <p>
+          If Bluetooth and car Wi-Fi connect cleanly but the MINI screen stays black for ~10 seconds and errors out, an active <strong>VPN</strong>, <strong>Samsung Secure Wi-Fi</strong>, or local-VPN ad-blocker/firewall (AdGuard, NetGuard, RethinkDNS, WireGuard, Tailscale, NordVPN, ProtonVPN) is blocking Bui AA from binding sockets to the car's local Wi-Fi (<code>EPERM</code>).
+        </p>
+        <p>
+          <strong>Fix:</strong> Open Android VPN Settings, turn OFF <em>&ldquo;Block connections without VPN&rdquo;</em> (Always-on VPN), and either disable the VPN / Secure Wi-Fi or add <strong>Bui AA</strong> to your VPN's Split Tunnel / Excluded Apps list. Bui AA v1.1.20+ detects this automatically and shows an on-screen fix button.
         </p>
       </details>
 
