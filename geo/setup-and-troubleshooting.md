@@ -1,9 +1,9 @@
 # Bui AA Setup & Troubleshooting Guide (MINI Cooper EntryEVO)
 
-**Last updated:** December 7, 2026 (Bui AA v1.1.16)  
+**Last updated:** December 7, 2026 (Bui AA v1.1.17)  
 **Canonical page:** https://thepixeljockey.cloud/support.html
 
-## 7-Step First-Time Setup (~2 Minutes)
+## 8-Step First-Time Setup (~2 Minutes)
 
 1. **Forget the MINI on your Android phone:** Settings -> Bluetooth -> gear icon next to MINI -> Forget / Unpair.
 2. **Delete your phone on the MINI screen:** Communication (or My MINI) -> Manage Mobile Devices -> select phone -> Delete Device.
@@ -11,7 +11,8 @@
 4. **Paste Bluetooth MAC into Bui AA:** Auto-detected from clipboard.
 5. **Unlock Android Auto Developer Mode (first time only):** Open Android Auto Settings -> scroll to bottom -> tap Version 10 times.
 6. **Start Android Auto Head Unit Server:** In Android Auto Settings, tap the top-right 3-dot menu -> Start head unit server -> confirm "Head unit server is running" notification appears.
-7. **Pair via Apple CarPlay on MINI:** Ensure phone Wi-Fi is ON and Mobile Hotspot is OFF. On the MINI open Manage Mobile Devices -> Connect New Device -> Apple CarPlay. Tap Start Pairing Mode in Bui AA, confirm the 6-digit PIN on both screens, accept Apple CarPlay on the MINI, and enable Companion Device auto-wake + Unrestricted battery.
+7. **Allow Unrestricted Background Usage:** Tap Open Battery Settings in Bui AA -> App battery usage (or Battery) -> **click on the words "Allow background usage"** (not just the toggle switch!) -> select **Unrestricted** (Samsung: Battery -> Unrestricted; OnePlus/OPPO: Battery usage -> Allow background activity -> Unrestricted).
+8. **Pair via Apple CarPlay on MINI:** Ensure phone Wi-Fi is ON and Mobile Hotspot is OFF. On the MINI open Manage Mobile Devices -> Connect New Device -> Apple CarPlay. Tap Start Pairing Mode in Bui AA, confirm the 6-digit PIN on both screens, accept Apple CarPlay on the MINI, and enable Companion Device auto-wake.
 
 ## Troubleshooting Reference
 
@@ -27,7 +28,7 @@
 
 ### MINI connects in Bluetooth audio mode instead of CarPlay
 - On the MINI, open Manage Mobile Devices -> select your phone -> switch to Apple CarPlay.
-- If Apple CarPlay is not listed, delete the pairing on BOTH phone and MINI, update to Bui AA v1.1.15+, and re-pair via Step 7.
+- If Apple CarPlay is not listed, delete the pairing on BOTH phone and MINI, update to Bui AA v1.1.15+, and re-pair via Step 8.
 - Smartwatch/fitness app tip: Android's Bluetooth stack only allows 5 custom 128-bit EIR UUID slots system-wide. If you use companion apps like Polar Flow, Garmin, or Fitbit, temporarily force-stop them and toggle Bluetooth OFF -> ON once before pairing so CarPlay stays advertised.
 
 ### Battery usage & frame-rate modes

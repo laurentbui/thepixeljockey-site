@@ -4,7 +4,7 @@
 - **Package ID:** `com.buiaa.bridge`
 - **Developer:** The Pixel Jockey (`https://thepixeljockey.cloud`, `thepixeljockey@proton.me`)
 - **Platform:** Android 10 (API 29) through Android 16/17 (targetSdk 36)
-- **Latest Release:** v1.1.16 (versionCode 31, December 7, 2026)
+- **Latest Release:** v1.1.17 (versionCode 32, December 7, 2026)
 - **Google Play URL:** https://play.google.com/store/apps/details?id=com.buiaa.bridge
 - **Pricing:** Free Preview active through December 31, 2026 (UTC). Starting January 1, 2027, an update with an optional one-time in-app purchase unlock via Google Play Billing will be available.
 - **Privacy:** 100% local on-device execution. Zero telemetry, zero analytics, zero ads, zero cloud accounts.
@@ -77,7 +77,7 @@ On the MINI screen, open **Communication** (or **My MINI**) -> **Manage Mobile D
 
 ---
 
-## 5. Guided 7-Step First-Time Setup (~2 Minutes)
+## 5. Guided 8-Step First-Time Setup (~2 Minutes)
 
 1. **Forget your MINI on your phone:** Android Bluetooth Settings -> gear icon next to MINI -> Forget / Unpair.
 2. **Delete your phone on your MINI screen:** Communication (or My MINI) -> Manage Mobile Devices -> select phone -> Delete Device.
@@ -85,7 +85,8 @@ On the MINI screen, open **Communication** (or **My MINI**) -> **Manage Mobile D
 4. **Paste/save Bluetooth MAC in Bui AA:** Auto-detected from clipboard.
 5. **Unlock Android Auto Developer Mode (once):** Android Auto Settings -> scroll to bottom -> tap Version 10 times.
 6. **Start Android Auto Head Unit Server:** Android Auto Settings -> top-right menu -> Start head unit server (confirm "Head unit server is running" notification). Note: must be restarted after a phone reboot.
-7. **Pair as Apple CarPlay:** Keep phone Wi-Fi ON and Mobile Hotspot OFF. On MINI open Manage Mobile Devices -> Connect New Device -> Apple CarPlay. Tap Start Pairing Mode in Bui AA, confirm the 6-digit PIN on both screens, confirm Apple CarPlay on MINI, and enable Companion Device auto-wake + Unrestricted battery.
+7. **Allow Unrestricted Background Usage:** Tap Open Battery Settings -> App battery usage (or Battery) -> click on the words "Allow background usage" (not just the toggle switch) -> select **Unrestricted** (Samsung: Battery -> Unrestricted; OnePlus/OPPO: Battery usage -> Allow background activity -> Unrestricted).
+8. **Pair as Apple CarPlay:** Keep phone Wi-Fi ON and Mobile Hotspot OFF. On MINI open Manage Mobile Devices -> Connect New Device -> Apple CarPlay. Tap Start Pairing Mode in Bui AA, confirm the 6-digit PIN on both screens, confirm Apple CarPlay on MINI, and enable Companion Device auto-wake.
 
 ---
 
@@ -93,13 +94,14 @@ On the MINI screen, open **Communication** (or **My MINI**) -> **Manage Mobile D
 
 - **Stays on "Waiting for Projection":** Android Auto Head Unit Server stopped (happens after phone reboot). Restart it via Android Auto Settings -> top-right menu -> Start head unit server; Bui AA detects it within 2 seconds.
 - **Pairing drops after 10–15 seconds:** Turn Wi-Fi ON, turn Mobile Hotspot OFF, and remove any manually saved MINI Wi-Fi network from Android Saved Networks.
-- **Car connects in Bluetooth audio mode instead of CarPlay:** Check Manage Mobile Devices -> select phone -> Apple CarPlay. If Apple CarPlay is not listed, unpair both sides and re-pair via Step 7. Because Android's Bluetooth stack only allows 5 custom 128-bit EIR UUID slots system-wide, users running smartwatch/fitness Bluetooth apps (e.g., Polar Flow, Garmin, Fitbit) should update to Bui AA v1.1.15+ (which registers CarPlay marker UUIDs first) and, if needed, temporarily force-stop those companion apps and toggle Bluetooth off/on before pairing.
+- **Car connects in Bluetooth audio mode instead of CarPlay:** Check Manage Mobile Devices -> select phone -> Apple CarPlay. If Apple CarPlay is not listed, unpair both sides and re-pair via Step 8. Because Android's Bluetooth stack only allows 5 custom 128-bit EIR UUID slots system-wide, users running smartwatch/fitness Bluetooth apps (e.g., Polar Flow, Garmin, Fitbit) should update to Bui AA v1.1.15+ (which registers CarPlay marker UUIDs first) and, if needed, temporarily force-stop those companion apps and toggle Bluetooth off/on before pairing.
 - **Slow Wi-Fi join stalls RTSP or drops back to Bluetooth:** Fixed in v1.1.16 with automatic post-join Bluetooth recovery nudge.
 
 ---
 
 ## 7. Recent Version History Highlights
 
+- **v1.1.17 (Build 32, Dec 7, 2026):** Added Step 7 (Allow Background Usage) to the Setup Guide with a live Unrestricted battery check and explicit instructions to click on the words "Allow background usage" -> Unrestricted.
 - **v1.1.16 (Build 31, Dec 7, 2026):** Automatic Bluetooth recovery nudge when CarPlay BT closes during a slow Wi-Fi join; always logs BT close timestamps and received byte totals.
 - **v1.1.15 (Build 30, Dec 7, 2026):** Prioritized CarPlay marker UUIDs ahead of Wireless iAP to win Android's 5-slot custom EIR table; added bounded raw-hex Bluetooth iAP2 link diagnostics.
 - **v1.1.14 (Build 29, Dec 7, 2026):** Battery & Video Modes (Balanced 20 fps / Battery Saver 15 fps / Quality 30 fps), fixed Head Unit Server wait CPU spin loop, smart screen-pause on native menu/radio, reduced TLS/AAP memory churn, first-launch What's New popup.
