@@ -1,6 +1,6 @@
 # Bui AA Vehicle & Device Compatibility Matrix
 
-**Last updated:** December 7, 2026 (Bui AA v1.1.18)  
+**Last updated:** December 8, 2026 (Bui AA v1.1.19)  
 **Canonical page:** https://thepixeljockey.cloud/mini-cooper-android-auto.html
 
 ## MINI Vehicle Compatibility
@@ -13,6 +13,7 @@
 | MINI Convertible | F57 | 2018–2024 | EntryEVO w/ Wireless CarPlay | 6.5" & 8.8" | Yes |
 | MINI Clubman | F54 | 2018–2024 | EntryEVO w/ Wireless CarPlay | 6.5" & 8.8" | Yes |
 | MINI Countryman (incl. SE PHEV & JCW) | F60 | 2018–2024 | EntryEVO w/ Wireless CarPlay | 6.5" split-screen (`711x480`) & 8.8" | Yes |
+| MINI / BMW with Harman NBT EVO (ID5/ID6) | Some 2018+ F60 Nav Plus / BMW | 2017–2020 | Harman/Becker NBT EVO (HU-H2) | 8.8" | Not yet supported |
 | MINI Cooper / Aceman / Countryman (OS 9) | F66 / J01 / U25 | 2025+ | MINI Operating System 9 | Circular OLED | Native Android Auto built-in |
 | Pre-2018 MINI without wireless CarPlay | R56 / early F56 | <=2017 | Visual Boost / NBT (no wireless CarPlay) | 6.5" / 8.8" | No (requires MMI box) |
 

@@ -92,7 +92,7 @@
     <div class="page-banner">
       <h1>Setup &amp; Support</h1>
       <div class="page-meta">
-        Need help with Bui AA? Email <a href="mailto:thepixeljockey@proton.me?subject=Bui%20AA%20Support">thepixeljockey@proton.me</a> &middot; <a href="/changelog.html">See Latest Changelog (v1.1.18)</a>
+        Need help with Bui AA? Email <a href="mailto:thepixeljockey@proton.me?subject=Bui%20AA%20Support">thepixeljockey@proton.me</a> &middot; <a href="/changelog.html">See Latest Changelog (v1.1.19)</a>
       </div>
     </div>
 
@@ -194,6 +194,28 @@
           projection traffic to the car's local Wi-Fi while leaving your phone's cellular 5G/LTE data active for maps,
           streaming music, and voice assistants.
         </p>
+      </details>
+
+      <details>
+        <summary>How does Dark Mode work for Waze and Google Maps?</summary>
+        <p>
+          Open <strong>Settings &amp; Diagnostics &rarr; Map &amp; UI Night Mode</strong> in Bui AA:
+        </p>
+        <ul>
+          <li><strong>Auto (default):</strong> Follows your car's headlight/night sensor when reported, or automatically falls back to your phone's Dark Mode.</li>
+          <li><strong>Always Dark / Always Light:</strong> Keeps Waze, Google Maps, and Android Auto in your chosen theme immediately — and updates live while driving with no reconnect needed.</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary>My MINI / BMW pairs, then disconnects after ~5&ndash;7 seconds without opening CarPlay</summary>
+        <p>
+          If your vehicle bonds over Bluetooth and then drops the link 5&ndash;7 seconds later without opening CarPlay, check which head-unit hardware your car uses:
+        </p>
+        <ul>
+          <li><strong>Magneti Marelli EntryEVO / EntryNav2</strong> (most 2018&ndash;2024 MINI F54/F55/F56/F57/F60): Fully supported.</li>
+          <li><strong>Harman/Becker NBT EVO</strong> (some 2018+ F60 Countryman 8.8&Prime; Navigation Plus and BMW ID5/ID6 units): Harman NBT EVO enforces an Apple-specific Bluetooth check during initial pairing and is not yet supported. Bui AA v1.1.19+ automatically detects Harman NBT EVO hardware in the pairing status and diagnostic log.</li>
+        </ul>
       </details>
 
       <details>

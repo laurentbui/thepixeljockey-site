@@ -1,6 +1,6 @@
 # Bui AA — Frequently Asked Questions (MINI Cooper Android Auto)
 
-**Last updated:** December 7, 2026 (Bui AA v1.1.18)  
+**Last updated:** December 8, 2026 (Bui AA v1.1.19)  
 **Website:** https://thepixeljockey.cloud/
 
 ### Q: Does a 2018–2024 MINI Cooper support Android Auto from the factory?
@@ -20,6 +20,12 @@
 
 ### Q: Do the factory touchscreen, iDrive rotary dial, steering buttons, and backup camera still work?
 **A:** Yes. Bui AA supports touchscreen, iDrive rotary dial (spin, nudge, press, Back, Maps zoom), steering-wheel track/phone/voice buttons, HUD Now Playing track info, FM radio switching, and automatic reverse-camera / parking sensor overlays.
+
+### Q: How does Dark Mode work for Waze and Google Maps?
+**A:** Open Settings & Diagnostics -> **Map & UI Night Mode**: **Auto** (default) follows your car's headlight/night sensor when reported or falls back to your phone's Dark Mode, and **Always Dark / Always Light** switches Waze, Google Maps, and Android Auto live while driving.
+
+### Q: Does Bui AA work on Harman NBT EVO head units (some 2018+ F60 / BMW ID5/ID6)?
+**A:** Not yet. Bui AA currently supports Magneti Marelli EntryEVO / EntryNav2 MINI head units. Harman/Becker NBT EVO units enforce an Apple-specific Bluetooth check during initial pairing and disconnect after ~5–7 seconds; Bui AA v1.1.19+ detects Harman NBT EVO automatically in pairing diagnostics.
 
 ### Q: How does Bui AA handle phone calls?
 **A:** Bui AA includes an **Auto Call Loudspeaker** option that routes cellular calls to your phone's speakerphone during projection while still respecting Bluetooth earbuds or wired headsets.

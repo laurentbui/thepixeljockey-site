@@ -1,6 +1,6 @@
 # Bui AA Setup & Troubleshooting Guide (MINI Cooper EntryEVO)
 
-**Last updated:** December 7, 2026 (Bui AA v1.1.18)  
+**Last updated:** December 8, 2026 (Bui AA v1.1.19)  
 **Canonical page:** https://thepixeljockey.cloud/support.html
 
 ## 8-Step First-Time Setup (~2 Minutes)
@@ -37,6 +37,13 @@
   - **Battery Saver (15 fps):** 720p cap on high-res displays + Wi-Fi power-save.
   - **Quality (30 fps):** Full 30 fps native resolution.
 - Bui AA automatically pauses H.264 re-encoding when you switch away to the MINI's native menu or FM radio.
+
+### Car pairs, then disconnects after ~5–7 seconds without opening CarPlay
+- If your vehicle bonds and drops Bluetooth 5–7 seconds later without opening CarPlay, it likely uses a **Harman/Becker NBT EVO** head unit (found on some 2018+ F60 Countryman 8.8" Navigation Plus and BMW ID5/ID6 vehicles) rather than Magneti Marelli EntryEVO.
+- Bui AA v1.1.19+ automatically detects Harman NBT EVO hardware in pairing status and diagnostic logs.
+
+### Waze or Google Maps opens in Light Mode instead of Dark Mode
+- Update to Bui AA v1.1.19+ and check **Settings & Diagnostics -> Map & UI Night Mode** (**Auto**, **Always Dark**, or **Always Light** — updates live while driving).
 
 ### Support & Logs
 - Tap **Share Log** in Bui AA to email your diagnostic report (Wi-Fi passwords excluded) to `thepixeljockey@proton.me`.
