@@ -3,11 +3,70 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Setup &amp; Support — Bui AA | The Pixel Jockey</title>
-  <meta name="description" content="7-step setup walkthrough, troubleshooting FAQ, battery tips, and diagnostic log support for Bui AA." />
+  <title>MINI Cooper Android Auto Setup &amp; Troubleshooting — Bui AA | The Pixel Jockey</title>
+  <meta name="description" content="7-step setup walkthrough, MINI Cooper EntryEVO pairing instructions, battery tips, and troubleshooting FAQ for Bui AA Wireless Android Auto." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://thepixeljockey.cloud/support.html" />
+  <link rel="alternate" type="text/markdown" title="Bui AA Setup &amp; Troubleshooting Markdown" href="https://thepixeljockey.cloud/geo/setup-and-troubleshooting.md" />
+  <meta property="og:title" content="MINI Cooper Android Auto Setup &amp; Support — Bui AA" />
+  <meta property="og:description" content="2-minute 7-step setup guide, troubleshooting FAQ, and diagnostic log support for Bui AA on 2018–2024 MINI Coopers." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://thepixeljockey.cloud/support.html" />
+  <meta property="og:image" content="https://thepixeljockey.cloud/assets/og-card.png" />
   <link rel="icon" type="image/png" href="/assets/favicon.png" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://thepixeljockey.cloud/" },
+          { "@type": "ListItem", "position": 2, "name": "Setup & Support", "item": "https://thepixeljockey.cloud/support.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why does pairing start and then drop after 10 to 15 seconds?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ensure Wi-Fi is turned ON on your phone, turn OFF Mobile Hotspot, forget any manually saved car Wi-Fi network under Android Saved Networks, and let Bui AA connect automatically."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does the screen stay on Waiting for Projection after a phone reboot?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Android stops Android Auto's Head Unit Server whenever your phone restarts. Open Android Auto Settings -> top-right menu -> Start head unit server and confirm Head unit server is running appears in notifications."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does my MINI connect in Bluetooth audio mode instead of Apple CarPlay?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Open Manage Mobile Devices on your MINI and switch your phone to Apple CarPlay. If Apple CarPlay is not listed, remove the pairing on both phone and car, temporarily force-stop smartwatch/fitness Bluetooth apps like Polar Flow or Garmin (Android only allows 5 custom Bluetooth EIR slots), toggle Bluetooth off and on, and re-pair via Step 7."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will joining the MINI Wi-Fi disconnect my phone's 5G or LTE internet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Bui AA uses Android's peer-to-peer WifiNetworkSpecifier API so projection runs on local vehicle Wi-Fi while 5G/LTE cellular data stays active for navigation, music, and voice."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -21,10 +80,10 @@
       </a>
       <nav class="nav" aria-label="Primary">
         <a href="/">Home</a>
+        <a href="/mini-cooper-android-auto.html">MINI Compatibility</a>
         <a class="active" href="/support.html">Setup &amp; Support</a>
         <a href="/changelog.html">Changelog</a>
-        <a href="/privacy.html">Privacy Policy</a>
-        <a href="/terms.html">Terms</a>
+        <a href="/privacy.html">Privacy</a>
       </nav>
     </div>
   </header>
@@ -175,9 +234,11 @@
         <strong>The Pixel Jockey &middot; Bui AA (<code>com.buiaa.bridge</code>)</strong>
         <div class="footer-links">
           <a href="/">Home</a>
+          <a href="/mini-cooper-android-auto.html">MINI Compatibility</a>
           <a href="/changelog.html">Changelog</a>
           <a href="/privacy.html">Privacy Policy</a>
           <a href="/terms.html">Terms of Use</a>
+          <a href="/llms.txt">LLMs.txt</a>
           <a href="mailto:thepixeljockey@proton.me">thepixeljockey@proton.me</a>
         </div>
       </div>

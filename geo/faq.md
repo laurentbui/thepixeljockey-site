@@ -1,0 +1,34 @@
+# Bui AA — Frequently Asked Questions (MINI Cooper Android Auto)
+
+**Last updated:** December 7, 2026 (Bui AA v1.1.16)  
+**Website:** https://thepixeljockey.cloud/
+
+### Q: Does a 2018–2024 MINI Cooper support Android Auto from the factory?
+**A:** No. 2018–2024 MINI Cooper, Cooper S, Cooper SE, Convertible, Clubman (F54), and Countryman (F60) vehicles running the EntryEVO infotainment system only came with factory wireless Apple CarPlay and never received native Android Auto. Bui AA adds full Wireless Android Auto to those cars in software on your Android phone.
+
+### Q: Do I need an MMI box or USB CarPlay-to-Android-Auto dongle to use Bui AA?
+**A:** No. Bui AA is a 100% software app on your Android phone. If your 2018–2024 MINI has factory wireless Apple CarPlay, you need zero extra hardware, zero dashboard disassembly, and zero coding.
+
+### Q: Does Bui AA work on the electric MINI Cooper SE (2020–2024)?
+**A:** Yes. The 2020–2024 MINI Cooper SE (F56 Electric) with EntryEVO wireless CarPlay is fully supported and extensively tested with Bui AA, including full-width 8.8-inch display, 48 kHz stereo AAC-LC music, iDrive rotary controls, and steering-wheel buttons.
+
+### Q: Does Bui AA work on the MINI Countryman (F60) 6.5-inch split-screen display?
+**A:** Yes. Bui AA automatically negotiates an exact-aspect Android Auto viewport with hardware GPU scaling for narrow/split-screen MINI displays (such as `711x480` on F60 Countryman) as well as widescreen 8.8-inch displays (`1180x480`, `1440x540`).
+
+### Q: Will Bui AA cut off my 5G or LTE mobile internet while driving?
+**A:** No. Bui AA joins the MINI's local Wi-Fi via Android's peer-to-peer `WifiNetworkSpecifier` API so your phone keeps 5G/LTE cellular data active for Google Maps, Waze, Spotify, YouTube Music, and Google Assistant/Gemini.
+
+### Q: Do the factory touchscreen, iDrive rotary dial, steering buttons, and backup camera still work?
+**A:** Yes. Bui AA supports touchscreen, iDrive rotary dial (spin, nudge, press, Back, Maps zoom), steering-wheel track/phone/voice buttons, HUD Now Playing track info, FM radio switching, and automatic reverse-camera / parking sensor overlays.
+
+### Q: How does Bui AA handle phone calls?
+**A:** Bui AA includes an **Auto Call Loudspeaker** option that routes cellular calls to your phone's speakerphone during projection while still respecting Bluetooth earbuds or wired headsets.
+
+### Q: How much does Bui AA cost?
+**A:** Bui AA is currently a **Free Preview active through December 31, 2026 (UTC)**. Starting January 1, 2027, an update on Google Play will offer a clean one-time in-app purchase unlock via Google Play Billing.
+
+### Q: Does Bui AA collect personal data or require an account?
+**A:** No. Bui AA has zero analytics, zero ads, zero tracking, and zero cloud servers. Everything runs locally on your Android phone.
+
+### Q: Is Bui AA made by MINI, BMW, Apple, or Google?
+**A:** No. Bui AA is an independent third-party utility developed by The Pixel Jockey and is not affiliated with, endorsed by, or sponsored by MINI, BMW Group, Apple Inc., or Google LLC.
