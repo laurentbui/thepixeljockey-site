@@ -4,7 +4,7 @@
 - **Package ID:** `com.buiaa.bridge`
 - **Developer:** The Pixel Jockey (`https://thepixeljockey.cloud`, `thepixeljockey@proton.me`)
 - **Platform:** Android 10 (API 29) through Android 16/17 (targetSdk 36)
-- **Latest Release:** v1.1.20 (versionCode 35, December 8, 2026)
+- **Latest Release:** v1.1.21 (versionCode 36, December 8, 2026)
 - **Google Play URL:** https://play.google.com/store/apps/details?id=com.buiaa.bridge
 - **Pricing:** Free Preview active through December 31, 2026 (UTC). Starting January 1, 2027, an update with an optional one-time in-app purchase unlock via Google Play Billing will be available.
 - **Privacy:** 100% local on-device execution. Zero telemetry, zero analytics, zero ads, zero cloud accounts.
@@ -105,7 +105,8 @@ On the MINI screen, open **Communication** (or **My MINI**) -> **Manage Mobile D
 
 ## 7. Recent Version History Highlights
 
-- **v1.1.20 (Build 35, Dec 8, 2026):** Added interactive "Having trouble connecting?" live diagnostic checklist popup (VPN, Bluetooth, Wi-Fi, MAC, Unrestricted battery, Head Unit Server, Companion link), instant VPN/firewall `EPERM` fast-fail detection, Android 16/17 `ObservingDevicePresenceRequest` + `onDevicePresenceEvent` Companion Auto-Wake upgrade, clearer cold-start BT audio recovery guidance, and simplified Home Pair / Connect button UX (shows Pair Car only when unpaired, Connect/Reconnect once paired, moves Pair New Car to Settings & Diagnostics).
+- **v1.1.21 (Build 36, Dec 8, 2026):** Simplified the Home Pair / Connect button UX (shows Pair Car only when unpaired, switches to Connect / Reconnect once paired so users don't accidentally wipe their saved car, and moves Pair New Car into Settings & Diagnostics).
+- **v1.1.20 (Build 35, Dec 8, 2026):** Added interactive "Having trouble connecting?" live diagnostic checklist popup (VPN, Bluetooth, Wi-Fi, MAC, Unrestricted battery, Head Unit Server, Companion link), instant VPN/firewall `EPERM` fast-fail detection, Android 16/17 `ObservingDevicePresenceRequest` + `onDevicePresenceEvent` Companion Auto-Wake upgrade, and clearer cold-start BT audio recovery guidance.
 - **v1.1.19 (Build 34, Dec 8, 2026):** Fixed backup camera / PDC exit dropping back to the MINI menu (`changeModes(UNBORROW)` reply-flush ordering + settled reclaim), fixed Waze & Google Maps launching in Light Mode with a live Map & UI Night Mode selector (Auto / Always Dark / Always Light), and added automatic Harman NBT EVO head-unit detection & SDP pairing diagnostics.
 - **v1.1.18 (Build 33, Dec 7, 2026):** Added Step 7 (Allow Background Usage) to the Setup Guide with a live Unrestricted battery check and explicit instructions to click on the words "Allow background usage" -> Unrestricted.
 - **v1.1.16 (Build 31, Dec 7, 2026):** Automatic Bluetooth recovery nudge when CarPlay BT closes during a slow Wi-Fi join; always logs BT close timestamps and received byte totals.

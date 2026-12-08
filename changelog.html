@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bui AA Changelog — MINI Cooper Wireless Android Auto Releases | The Pixel Jockey</title>
-  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), Wireless Android Auto for 2018–2024 MINI Coopers, from v1.0.8 through v1.1.20." />
+  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), Wireless Android Auto for 2018–2024 MINI Coopers, from v1.0.8 through v1.1.21." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://thepixeljockey.cloud/changelog.html" />
   <link rel="alternate" type="text/markdown" title="Bui AA Full LLM Documentation" href="https://thepixeljockey.cloud/llms-full.txt" />
   <meta property="og:title" content="Bui AA Changelog — MINI Cooper Wireless Android Auto Releases" />
-  <meta property="og:description" content="Full version history for Bui AA (v1.0.8 through v1.1.20) including interactive Connection Troubleshooter, VPN EPERM detection, Android 16/17 auto-wake, backup camera return fix, Waze/Maps Night Mode, and stereo AAC-LC audio." />
+  <meta property="og:description" content="Full version history for Bui AA (v1.0.8 through v1.1.21) including simplified Home Pair/Connect UX, interactive Connection Troubleshooter, VPN EPERM detection, Android 16/17 auto-wake, backup camera return fix, Waze/Maps Night Mode, and stereo AAC-LC audio." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://thepixeljockey.cloud/changelog.html" />
   <meta property="og:image" content="https://thepixeljockey.cloud/assets/og-card.png" />
@@ -51,15 +51,27 @@
     <div class="page-banner">
       <h1>Release Changelog</h1>
       <div class="page-meta">
-        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.20</strong> (Dec 8, 2026)
+        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.21</strong> (Dec 8, 2026)
       </div>
     </div>
 
     <div class="release-list">
 
-      <article class="release-card latest" id="v1-1-20">
+      <article class="release-card latest" id="v1-1-21">
         <div class="release-header">
-          <span class="ver-badge">v1.1.20 &middot; Latest</span>
+          <span class="ver-badge">v1.1.21 &middot; Latest</span>
+          <span class="release-date">December 8, 2026 &middot; Build 36</span>
+        </div>
+        <h2 class="release-title">Simpler Home Pair &amp; Connect Button</h2>
+        <ul>
+          <li><strong>Adaptive Home Primary Button:</strong> Automatically shows <em>Pair Car</em> when no vehicle is paired yet, then switches to <em>Connect to &lt;car&gt;</em> / <em>Reconnect</em> once paired (and <em>Connected &check;</em> while streaming) so daily drivers never accidentally erase their saved car.</li>
+          <li><strong>Decluttered Home &amp; Settings:</strong> Removed the duplicate <em>Pair Car</em> button from the Home secondary row and moved <em>Pair New Car</em> into Settings &amp; Diagnostics next to <em>What&rsquo;s New</em>.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-20">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.20</span>
           <span class="release-date">December 8, 2026 &middot; Build 35</span>
         </div>
         <h2 class="release-title">Interactive Connection Troubleshooter, VPN Detection &amp; Android 16/17 Auto-Wake</h2>
@@ -68,7 +80,6 @@
           <li><strong>Instant VPN / Firewall (<code>EPERM</code>) Detection:</strong> Fails fast instead of stalling for 25 seconds when an active VPN, Samsung Secure Wi-Fi, AdGuard, or <em>&ldquo;Block connections without VPN&rdquo;</em> blocks local car Wi-Fi socket binding, showing exact instructions to exclude Bui AA or disable the VPN.</li>
           <li><strong>Android 16 &amp; 17 Companion Auto-Wake Upgrade:</strong> Migrated to <code>ObservingDevicePresenceRequest</code> (by association ID) and <code>onDevicePresenceEvent</code> for more reliable hands-free startup wakeups on Pixel, Samsung, and Android 16/17 phones.</li>
           <li><strong>Clearer Cold-Start Bluetooth Audio Guidance:</strong> When opening Bui AA after the car already fell back to Bluetooth audio mode, tells you to switch to Apple CarPlay on the MINI (or toggle Bluetooth) instead of asking you to unpair &amp; re-pair.</li>
-          <li><strong>Simplified Home Pair / Connect Button:</strong> Shows <em>Pair Car</em> when no vehicle is paired yet, automatically switches to <em>Connect to &lt;car&gt;</em> / <em>Reconnect</em> once paired (so you never accidentally wipe your saved car), and moves <em>Pair New Car</em> into Settings &amp; Diagnostics.</li>
         </ul>
       </article>
 
