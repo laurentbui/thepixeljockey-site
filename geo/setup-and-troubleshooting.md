@@ -1,6 +1,6 @@
 # Bui AA Setup & Troubleshooting Guide (MINI Cooper EntryEVO)
 
-**Last updated:** December 7, 2026 (Bui AA v1.1.17)  
+**Last updated:** December 7, 2026 (Bui AA v1.1.18)  
 **Canonical page:** https://thepixeljockey.cloud/support.html
 
 ## 8-Step First-Time Setup (~2 Minutes)
