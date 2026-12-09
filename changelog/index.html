@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bui AA Changelog — MINI Cooper Wireless Android Auto Releases | The Pixel Jockey</title>
-  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), Wireless Android Auto for 2019–2024 MINI Coopers, from v1.0.8 through v1.1.23." />
+  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), Wireless Android Auto for 2019–2024 MINI Coopers, from v1.0.8 through v1.1.24." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://thepixeljockey.cloud/changelog.html" />
   <link rel="alternate" type="text/markdown" title="Bui AA Full LLM Documentation" href="https://thepixeljockey.cloud/llms-full.txt" />
   <meta property="og:title" content="Bui AA Changelog — MINI Cooper Wireless Android Auto Releases" />
-  <meta property="og:description" content="Full version history for Bui AA (v1.0.8 through v1.1.23) including on-demand car audio, CarPlay button &amp; Reverse/PDC return fixes, Software Video Encoder compatibility, interactive Connection Troubleshooter, VPN EPERM detection, Waze/Maps Night Mode, and stereo AAC-LC audio." />
+  <meta property="og:description" content="Full version history for Bui AA (v1.0.8 through v1.1.24) including Android Auto Exit button fix, 300% voice boost, on-demand car audio, Reverse/PDC return fixes, Software Video Encoder compatibility, Connection Troubleshooter, VPN EPERM detection, Waze/Maps Night Mode, and stereo AAC-LC audio." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://thepixeljockey.cloud/changelog.html" />
   <meta property="og:image" content="https://thepixeljockey.cloud/assets/og-card.png" />
@@ -51,23 +51,37 @@
     <div class="page-banner">
       <h1>Release Changelog</h1>
       <div class="page-meta">
-        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.23</strong> (Dec 9, 2026)
+        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.24</strong> (Dec 9, 2026)
       </div>
     </div>
 
     <div class="release-list">
 
-      <article class="release-card latest" id="v1-1-23">
+      <article class="release-card latest" id="v1-1-24">
         <div class="release-header">
-          <span class="ver-badge">v1.1.23 &middot; Latest</span>
-          <span class="release-date">December 9, 2026 &middot; Build 38</span>
+          <span class="ver-badge">v1.1.24 &middot; Latest</span>
+          <span class="release-date">December 9, 2026 &middot; Build 39</span>
         </div>
-        <h2 class="release-title">On-Demand Car Audio, AA Exit Button &amp; 300% Voice Boost</h2>
+        <h2 class="release-title">AA Exit Button, 300% Voice Boost &amp; Notification Shortcut</h2>
         <ul>
-          <li><strong>On-Demand Car Audio:</strong> Bui AA no longer steals your MINI&rsquo;s FM/DAB radio on connect when Android Auto&rsquo;s <em>&ldquo;Start music automatically&rdquo;</em> is off &mdash; it claims car audio on demand only when music, navigation prompts, or Assistant plays, and hands audio cleanly back to the vehicle when focus is released.</li>
           <li><strong>Android Auto Exit Button Fix:</strong> Tapping <em>Exit</em> inside Android Auto now cleanly returns to your MINI&rsquo;s native menu / FM radio instead of showing a black screen, and tapping Apple CarPlay resumes Android Auto immediately.</li>
           <li><strong>300% Voice &amp; Gemini Boost (Soft-Limited):</strong> Raised the Voice &amp; Navigation slider ceiling from 150% to 300% with a smooth soft-clipping limiter so quiet Gemini / Google Assistant and navigation responses come through loud and clear.</li>
-          <li><strong>Hide Persistent Notification Shortcut &amp; Call Diagnostics:</strong> Added a 1-tap <em>Hide Persistent Notification</em> shortcut in Settings &amp; Diagnostics (+ FAQ guide), improved call speakerphone diagnostics &amp; 1.8 s re-check, fixed ignition-off H.264 codec teardown, extended the passive Bluetooth reconnect window to 4.5 s, and standardized supported vehicles to <strong>2019&ndash;2024 MINI EntryEVO / EntryNav2</strong>.</li>
+          <li><strong>Hide Persistent Notification Shortcut:</strong> Added a 1-tap <em>Hide Persistent Notification &rarr; Manage</em> button in Settings &amp; Diagnostics (+ FAQ guide) so you can silence or minimize the standby status-bar icon without affecting auto-reconnect.</li>
+          <li><strong>Call Speakerphone Diagnostics:</strong> Added a 1.8 s follow-up check &amp; active communication-device logging, plus clearer FAQ guidance on Android 14&ndash;17 call audio routing.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-23">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.23</span>
+          <span class="release-date">December 9, 2026 &middot; Build 38</span>
+        </div>
+        <h2 class="release-title">On-Demand Car Audio (No Radio Hijack) &amp; Stability Fixes</h2>
+        <ul>
+          <li><strong>On-Demand Car Audio:</strong> Bui AA no longer steals your MINI&rsquo;s FM/DAB radio on connect when Android Auto&rsquo;s <em>&ldquo;Start music automatically&rdquo;</em> is off &mdash; it claims car audio on demand only when music, navigation prompts, or Assistant plays, and hands audio cleanly back to the vehicle when focus is released.</li>
+          <li><strong>Clean Ignition-Off Codec Teardown:</strong> Stops H.264 encoder/decoder immediately when the vehicle closes the screen socket instead of briefly restarting codecs during disconnect.</li>
+          <li><strong>Bluetooth Reconnect Grace Window:</strong> Extended passive ACL wait from 3.0 s to 4.5 s to avoid outbound wake collisions on slower head units.</li>
+          <li><strong>Updated Compatibility Scope:</strong> Standardized supported vehicles to <strong>2019&ndash;2024 MINI EntryEVO / EntryNav2</strong> (documenting Harman NBT EVO and early 2018 EntryEVO firmware limitations).</li>
         </ul>
       </article>
 
