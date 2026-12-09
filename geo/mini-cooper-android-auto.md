@@ -1,25 +1,25 @@
-# How to Get Wireless Android Auto on a 2018–2024 MINI Cooper Without an MMI Box or USB Dongle
+# How to Get Wireless Android Auto on a 2019–2024 MINI Cooper Without an MMI Box or USB Dongle
 
-**Last updated:** December 8, 2026  
+**Last updated:** December 9, 2026  
 **Source:** https://thepixeljockey.cloud/mini-cooper-android-auto.html  
-**App:** Bui AA (`com.buiaa.bridge`, v1.1.21) by The Pixel Jockey
+**App:** Bui AA (`com.buiaa.bridge`, v1.1.23) by The Pixel Jockey
 
 ## Direct Answer
 
-Yes — you can run full **Wireless Android Auto** (Google Maps, Waze, Spotify, YouTube Music, Google Assistant/Gemini) on a **2018–2024 MINI Cooper, Cooper S, Cooper SE Electric, Convertible, Clubman, or Countryman** without installing an MMI retrofit box or buying a USB CarPlay dongle.
+Yes — you can run full **Wireless Android Auto** (Google Maps, Waze, Spotify, YouTube Music, Google Assistant/Gemini) on a **2019–2024 MINI Cooper, Cooper S, Cooper SE Electric, Convertible, Clubman, or Countryman** without installing an MMI retrofit box or buying a USB CarPlay dongle.
 
-If your 2018–2024 MINI has factory wireless Apple CarPlay (the **EntryEVO** infotainment system), the **Bui AA** Android app bridges Android Auto from your phone's built-in Android Auto Head Unit Server directly to the MINI's factory wireless CarPlay receiver — 100% in software.
+If your 2019–2024 MINI has factory wireless Apple CarPlay (the **EntryEVO** infotainment system), the **Bui AA** Android app bridges Android Auto from your phone's built-in Android Auto Head Unit Server directly to the MINI's factory wireless CarPlay receiver — 100% in software.
 
 ## Which MINI Coopers Are Supported?
 
-- **MINI Cooper & Cooper S 3-Door Hardtop (F56):** 2018–2024 (with factory wireless CarPlay / EntryEVO)
+- **MINI Cooper & Cooper S 3-Door Hardtop (F56):** 2019–2024 (with factory wireless CarPlay / EntryEVO)
 - **MINI Cooper SE Electric (F56 SE):** 2020–2024 (with factory wireless CarPlay / EntryEVO)
-- **MINI Cooper & Cooper S 5-Door Hardtop (F55):** 2018–2024 (with factory wireless CarPlay / EntryEVO)
-- **MINI Convertible (F57):** 2018–2024 (with factory wireless CarPlay / EntryEVO)
-- **MINI Clubman (F54):** 2018–2024 (with factory wireless CarPlay / EntryEVO)
-- **MINI Countryman (F60, incl. SE PHEV & JCW):** 2018–2024 (including 6.5" split-screen `711x480` and 8.8" displays)
+- **MINI Cooper & Cooper S 5-Door Hardtop (F55):** 2019–2024 (with factory wireless CarPlay / EntryEVO)
+- **MINI Convertible (F57):** 2019–2024 (with factory wireless CarPlay / EntryEVO)
+- **MINI Clubman (F54):** 2019–2024 (with factory wireless CarPlay / EntryEVO)
+- **MINI Countryman (F60, incl. SE PHEV & JCW):** 2019–2024 (including 6.5" split-screen `711x480` and 8.8" displays)
 - **Not needed on 2025+ MINI (F66 / J01 / U25):** MINI Operating System 9 includes native Android Auto from the factory.
-- **Not supported on <=2017 MINIs without wireless CarPlay:** Requires an MMI box or hardware retrofit.
+- **Not supported on <=2018 MINIs without wireless CarPlay:** Requires an MMI box or hardware retrofit.
 
 ## Quick 30-Second Compatibility Check
 

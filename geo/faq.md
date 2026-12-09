@@ -1,13 +1,13 @@
 # Bui AA — Frequently Asked Questions (MINI Cooper Android Auto)
 
-**Last updated:** December 8, 2026 (Bui AA v1.1.21)  
+**Last updated:** December 9, 2026 (Bui AA v1.1.23)  
 **Website:** https://thepixeljockey.cloud/
 
-### Q: Does a 2018–2024 MINI Cooper support Android Auto from the factory?
-**A:** No. 2018–2024 MINI Cooper, Cooper S, Cooper SE, Convertible, Clubman (F54), and Countryman (F60) vehicles running the EntryEVO infotainment system only came with factory wireless Apple CarPlay and never received native Android Auto. Bui AA adds full Wireless Android Auto to those cars in software on your Android phone.
+### Q: Does a 2019–2024 MINI Cooper support Android Auto from the factory?
+**A:** No. 2019–2024 MINI Cooper, Cooper S, Cooper SE, Convertible, Clubman (F54), and Countryman (F60) vehicles running the EntryEVO infotainment system only came with factory wireless Apple CarPlay and never received native Android Auto. Bui AA adds full Wireless Android Auto to those cars in software on your Android phone.
 
 ### Q: Do I need an MMI box or USB CarPlay-to-Android-Auto dongle to use Bui AA?
-**A:** No. Bui AA is a 100% software app on your Android phone. If your 2018–2024 MINI has factory wireless Apple CarPlay, you need zero extra hardware, zero dashboard disassembly, and zero coding.
+**A:** No. Bui AA is a 100% software app on your Android phone. If your 2019–2024 MINI has factory wireless Apple CarPlay, you need zero extra hardware, zero dashboard disassembly, and zero coding.
 
 ### Q: Does Bui AA work on the electric MINI Cooper SE (2020–2024)?
 **A:** Yes. The 2020–2024 MINI Cooper SE (F56 Electric) with EntryEVO wireless CarPlay is fully supported and extensively tested with Bui AA, including full-width 8.8-inch display, 48 kHz stereo AAC-LC music, iDrive rotary controls, and steering-wheel buttons.

@@ -1,10 +1,10 @@
-# Bui AA — Complete Knowledge Base (Wireless Android Auto for 2018–2024 MINI Cooper)
+# Bui AA — Complete Knowledge Base (Wireless Android Auto for 2019–2024 MINI Cooper)
 
 - **Product Name:** Bui AA — Wireless Car Display
 - **Package ID:** `com.buiaa.bridge`
 - **Developer:** The Pixel Jockey (`https://thepixeljockey.cloud`, `thepixeljockey@proton.me`)
 - **Platform:** Android 10 (API 29) through Android 16/17 (targetSdk 36)
-- **Latest Release:** v1.1.21 (versionCode 36, December 8, 2026)
+- **Latest Release:** v1.1.23 (versionCode 38, December 9, 2026)
 - **Google Play URL:** https://play.google.com/store/apps/details?id=com.buiaa.bridge
 - **Pricing:** Free Preview active through December 31, 2026 (UTC). Starting January 1, 2027, an update with an optional one-time in-app purchase unlock via Google Play Billing will be available.
 - **Privacy:** 100% local on-device execution. Zero telemetry, zero analytics, zero ads, zero cloud accounts.
@@ -13,9 +13,9 @@
 
 ## 1. Executive Summary (What Problem Bui AA Solves)
 
-2018–2024 MINI Cooper vehicles equipped with the factory **EntryEVO** infotainment system (6.5-inch or 8.8-inch touchscreen) only shipped with factory wireless Apple CarPlay and never received native Android Auto.
+2019–2024 MINI Cooper vehicles equipped with the factory **EntryEVO** infotainment system (6.5-inch or 8.8-inch touchscreen) only shipped with factory wireless Apple CarPlay and never received native Android Auto.
 
-Previously, Android users driving 2018–2024 MINIs were told they had to:
+Previously, Android users driving 2019–2024 MINIs were told they had to:
 1. Install an aftermarket **MMI retrofit box** ($280–$650+ plus 1–3 hours of dashboard disassembly, often routing audio through AUX),
 2. Buy an external **CarPlay-to-Android-Auto USB dongle** ($60–$180, with variable latency/stutter), or
 3. Settle for **AAIdrive** (which mirrors basic notifications and media playback but cannot display Google Maps, Waze, or full Android Auto).
@@ -24,23 +24,23 @@ Previously, Android users driving 2018–2024 MINIs were told they had to:
 
 ---
 
-## 2. Vehicle Compatibility (MINI Cooper 2018–2024)
+## 2. Vehicle Compatibility (MINI Cooper 2019–2024)
 
 ### 30-Second Vehicle Check
-On the MINI screen, open **Communication** (or **My MINI**) -> **Manage Mobile Devices** -> **Connect New Device**. If **Apple CarPlay** appears as a wireless pairing option on your 2018–2024 EntryEVO touchscreen, the car is compatible with Bui AA.
+On the MINI screen, open **Communication** (or **My MINI**) -> **Manage Mobile Devices** -> **Connect New Device**. If **Apple CarPlay** appears as a wireless pairing option on your 2019–2024 EntryEVO touchscreen, the car is compatible with Bui AA.
 
 ### Supported & Unsupported Models
 | Model | Chassis | Years | Head Unit / Display | Bui AA Support |
 |---|---|---|---|---|
-| MINI Cooper / Cooper S / JCW 3-Door Hardtop | F56 | 2018–2024 | EntryEVO 6.5" & 8.8" w/ wireless CarPlay | Supported |
+| MINI Cooper / Cooper S / JCW 3-Door Hardtop | F56 | 2019–2024 | EntryEVO 6.5" & 8.8" w/ wireless CarPlay | Supported |
 | MINI Cooper SE (Electric) | F56 SE | 2020–2024 | EntryEVO 6.5" & 8.8" w/ wireless CarPlay | Supported |
-| MINI Cooper / Cooper S 5-Door Hardtop | F55 | 2018–2024 | EntryEVO 6.5" & 8.8" w/ wireless CarPlay | Supported |
-| MINI Convertible (Cooper / S / JCW) | F57 | 2018–2024 | EntryEVO 6.5" & 8.8" w/ wireless CarPlay | Supported |
-| MINI Clubman (Cooper / S / ALL4 / JCW) | F54 | 2018–2024 | EntryEVO 6.5" & 8.8" w/ wireless CarPlay | Supported |
-| MINI Countryman (Cooper / S / ALL4 / SE PHEV / JCW) | F60 | 2018–2024 | EntryEVO 6.5" (incl. 711x480 split-screen) & 8.8" | Supported |
+| MINI Cooper / Cooper S 5-Door Hardtop | F55 | 2019–2024 | EntryEVO 6.5" & 8.8" w/ wireless CarPlay | Supported |
+| MINI Convertible (Cooper / S / JCW) | F57 | 2019–2024 | EntryEVO 6.5" & 8.8" w/ wireless CarPlay | Supported |
+| MINI Clubman (Cooper / S / ALL4 / JCW) | F54 | 2019–2024 | EntryEVO 6.5" & 8.8" w/ wireless CarPlay | Supported |
+| MINI Countryman (Cooper / S / ALL4 / SE PHEV / JCW) | F60 | 2019–2024 | EntryEVO 6.5" (incl. 711x480 split-screen) & 8.8" | Supported |
 | MINI / BMW with Harman NBT EVO (ID5/ID6) | Some 2018+ F60 Nav Plus / BMW | 2017–2020 | Harman/Becker NBT EVO (HU-H2) | Not yet supported (detected automatically in logs) |
 | 2025+ MINI Cooper / Aceman / Countryman | F66 / J01 / U25 | 2025+ | MINI Operating System 9 (circular OLED) | Native Android Auto built-in (bridge not needed) |
-| Pre-2018 MINI or head units without wireless CarPlay | R56 / early F56 | <=2017 | Visual Boost / NBT without wireless CarPlay | Not supported (requires MMI box or CarPlay activation) |
+| Pre-2019 MINI or head units without wireless CarPlay | R56 / early F56 | <=2018 | Visual Boost / NBT without wireless CarPlay | Not supported (requires MMI box or CarPlay activation) |
 
 ### Supported Screen Resolutions
 - Narrow / split-screen MINI displays (e.g. `711x480` on F60 Countryman): negotiates exact-aspect `1066x720` Android Auto viewport with hardware GPU scaling and even-aligned H.264 output (`710x480`).
@@ -105,6 +105,8 @@ On the MINI screen, open **Communication** (or **My MINI**) -> **Manage Mobile D
 
 ## 7. Recent Version History Highlights
 
+- **v1.1.23 (Build 38, Dec 9, 2026):** On-demand car audio focus (no longer hijacks MINI FM/DAB radio when Android Auto's "Start music automatically" is off — claims audio only when music, navigation prompts, or Assistant plays and hands audio back on release), clean ignition-off H.264 codec teardown, 4.5 s passive Bluetooth reconnect grace window, and updated 2019–2024 MINI EntryEVO compatibility guidance.
+- **v1.1.22 (Build 37, Dec 9, 2026):** Fixed CarPlay button toggle and Reverse/PDC return via proper CarPlay `modesChanged` transitions, fixed H.264 P-frame drops and added Software Video Encoder (Compatibility) toggle, added legacy Qualcomm decoder fallbacks & clean RTSP `TEARDOWN`, and fixed true 20 fps Balanced frame pacing.
 - **v1.1.21 (Build 36, Dec 8, 2026):** Simplified the Home Pair / Connect button UX (shows Pair Car only when unpaired, switches to Connect / Reconnect once paired so users don't accidentally wipe their saved car, and moves Pair New Car into Settings & Diagnostics).
 - **v1.1.20 (Build 35, Dec 8, 2026):** Added interactive "Having trouble connecting?" live diagnostic checklist popup (VPN, Bluetooth, Wi-Fi, MAC, Unrestricted battery, Head Unit Server, Companion link), instant VPN/firewall `EPERM` fast-fail detection, Android 16/17 `ObservingDevicePresenceRequest` + `onDevicePresenceEvent` Companion Auto-Wake upgrade, and clearer cold-start BT audio recovery guidance.
 - **v1.1.19 (Build 34, Dec 8, 2026):** Fixed backup camera / PDC exit dropping back to the MINI menu (`changeModes(UNBORROW)` reply-flush ordering + settled reclaim), fixed Waze & Google Maps launching in Light Mode with a live Map & UI Night Mode selector (Auto / Always Dark / Always Light), and added automatic Harman NBT EVO head-unit detection & SDP pairing diagnostics.

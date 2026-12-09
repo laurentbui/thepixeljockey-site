@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bui AA Changelog — MINI Cooper Wireless Android Auto Releases | The Pixel Jockey</title>
-  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), Wireless Android Auto for 2018–2024 MINI Coopers, from v1.0.8 through v1.1.21." />
+  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), Wireless Android Auto for 2019–2024 MINI Coopers, from v1.0.8 through v1.1.23." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://thepixeljockey.cloud/changelog.html" />
   <link rel="alternate" type="text/markdown" title="Bui AA Full LLM Documentation" href="https://thepixeljockey.cloud/llms-full.txt" />
   <meta property="og:title" content="Bui AA Changelog — MINI Cooper Wireless Android Auto Releases" />
-  <meta property="og:description" content="Full version history for Bui AA (v1.0.8 through v1.1.21) including simplified Home Pair/Connect UX, interactive Connection Troubleshooter, VPN EPERM detection, Android 16/17 auto-wake, backup camera return fix, Waze/Maps Night Mode, and stereo AAC-LC audio." />
+  <meta property="og:description" content="Full version history for Bui AA (v1.0.8 through v1.1.23) including on-demand car audio, CarPlay button &amp; Reverse/PDC return fixes, Software Video Encoder compatibility, interactive Connection Troubleshooter, VPN EPERM detection, Waze/Maps Night Mode, and stereo AAC-LC audio." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://thepixeljockey.cloud/changelog.html" />
   <meta property="og:image" content="https://thepixeljockey.cloud/assets/og-card.png" />
@@ -51,15 +51,43 @@
     <div class="page-banner">
       <h1>Release Changelog</h1>
       <div class="page-meta">
-        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.21</strong> (Dec 8, 2026)
+        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.23</strong> (Dec 9, 2026)
       </div>
     </div>
 
     <div class="release-list">
 
-      <article class="release-card latest" id="v1-1-21">
+      <article class="release-card latest" id="v1-1-23">
         <div class="release-header">
-          <span class="ver-badge">v1.1.21 &middot; Latest</span>
+          <span class="ver-badge">v1.1.23 &middot; Latest</span>
+          <span class="release-date">December 9, 2026 &middot; Build 38</span>
+        </div>
+        <h2 class="release-title">On-Demand Car Audio (No Radio Hijack) &amp; Stability Fixes</h2>
+        <ul>
+          <li><strong>On-Demand Car Audio:</strong> Bui AA no longer steals your MINI&rsquo;s FM/DAB radio on connect when Android Auto&rsquo;s <em>&ldquo;Start music automatically&rdquo;</em> is off &mdash; it claims car audio on demand only when music, navigation prompts, or Assistant plays, and hands audio cleanly back to the vehicle when focus is released.</li>
+          <li><strong>Clean Ignition-Off Codec Teardown:</strong> Stops H.264 encoder/decoder immediately when the vehicle closes the screen socket instead of briefly restarting codecs during disconnect.</li>
+          <li><strong>Bluetooth Reconnect Grace Window:</strong> Extended passive ACL wait from 3.0 s to 4.5 s to avoid outbound wake collisions on slower head units.</li>
+          <li><strong>Updated Compatibility Scope:</strong> Standardized supported vehicles to <strong>2019&ndash;2024 MINI EntryEVO / EntryNav2</strong> (documenting Harman NBT EVO and early 2018 EntryEVO firmware limitations).</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-22">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.22</span>
+          <span class="release-date">December 9, 2026 &middot; Build 37</span>
+        </div>
+        <h2 class="release-title">CarPlay Button Toggle, Reverse Return &amp; Garbled Video Fixes</h2>
+        <ul>
+          <li><strong>CarPlay Button &amp; Reverse / PDC Return Fix:</strong> Properly sends CarPlay <code>modesChanged</code> updates whenever the car takes or borrows the display so pressing the CarPlay button and exiting Reverse / parking sensors returns straight to Android Auto.</li>
+          <li><strong>Garbled / Green Video Fix &amp; Software Encoder Mode:</strong> Fixed H.264 P-frame queue drops and added a <em>Software Video Encoder (Compatibility)</em> toggle in Settings &amp; Diagnostics for Tensor G3 / Pixel 8 Pro and other affected devices.</li>
+          <li><strong>Legacy Qualcomm Fallbacks &amp; Clean Disconnect:</strong> Added automatic H.264 decoder compatibility fallbacks and clean RTSP <code>TEARDOWN</code> on manual Stop/Disconnect.</li>
+          <li><strong>True 20 fps Balanced Pacing:</strong> Fixed Balanced mode frame pacing (true 20 fps instead of 14 fps) and stopped the troubleshooting popup from interrupting healthy connections.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-21">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.21</span>
           <span class="release-date">December 8, 2026 &middot; Build 36</span>
         </div>
         <h2 class="release-title">Simpler Home Pair &amp; Connect Button</h2>
