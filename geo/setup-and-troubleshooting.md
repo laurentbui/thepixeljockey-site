@@ -49,5 +49,5 @@
 ### Waze or Google Maps opens in Light Mode instead of Dark Mode
 - Check **Settings & Diagnostics -> Map & UI Night Mode** (**Auto**, **Always Dark**, or **Always Light** — updates live while driving).
 
-### Support & Encrypted Diagnostic Logs
-- Tap **Share Log** (or **Share Encrypted Diagnostic Log** in Settings & Diagnostics) in Bui AA to email your end-to-end encrypted `.builog` file (Wi-Fi passwords excluded, readable only by Bui AA Support) to `thepixeljockey@proton.me`.
+### Support & Logs
+- Tap **Share Log** in Bui AA to email your diagnostic report (Wi-Fi passwords excluded) to `thepixeljockey@proton.me`.

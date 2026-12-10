@@ -5,9 +5,9 @@
 ## Primary Pages
 - [Home & Overview](https://thepixeljockey.cloud/): Overview of Bui AA, compatible MINI models (F54/F55/F56/F57/F60/Cooper SE), comparison vs. MMI boxes/USB dongles/AAIdrive, features, and Free Preview details.
 - [MINI Cooper Android Auto Compatibility Guide](https://thepixeljockey.cloud/mini-cooper-android-auto.html): Detailed 2019–2024 MINI model & year compatibility table, 30-second compatibility check, Android phone requirements, and MMI box comparison.
-- [Setup & Troubleshooting Support](https://thepixeljockey.cloud/support.html): Guided 8-step first-time setup walkthrough (including Unrestricted background usage), troubleshooting FAQ, battery modes, and encrypted diagnostic log instructions.
+- [Setup & Troubleshooting Support](https://thepixeljockey.cloud/support.html): Guided 8-step first-time setup walkthrough (including Unrestricted background usage), troubleshooting FAQ, battery modes, and diagnostic log instructions.
 - [Full Release Changelog](https://thepixeljockey.cloud/changelog.html): Complete release history from v1.0.8 through v1.1.26.
-- [Privacy Policy](https://thepixeljockey.cloud/privacy.html): Zero telemetry, zero ads, zero tracking, 100% local on-device execution, and end-to-end encrypted diagnostic logs.
+- [Privacy Policy](https://thepixeljockey.cloud/privacy.html): Zero telemetry, zero ads, zero tracking, 100% local on-device execution.
 - [Terms of Use](https://thepixeljockey.cloud/terms.html): Free Preview (active through December 31, 2026) and independence notice.
 
 ## Structured GEO / LLM Knowledge Base (Markdown)

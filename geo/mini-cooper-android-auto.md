@@ -42,7 +42,7 @@ If **Apple CarPlay** appears as an option, your MINI is compatible with Bui AA.
 - Instrument cluster / HUD Now Playing track metadata
 - Automatic backup camera, parking sensor, and FM radio switching
 - Phone 5G/LTE mobile data remains active while connected to the MINI's local Wi-Fi
-- 100% local on-device processing (zero telemetry, zero ads, zero cloud accounts, encrypted `.builog` support diagnostics)
+- 100% local on-device processing (zero telemetry, zero ads, zero cloud accounts)
 
 ## Download
 

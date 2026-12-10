@@ -7,7 +7,7 @@
 - **Latest Release:** v1.1.26 (versionCode 41, December 10, 2026)
 - **Google Play URL:** https://play.google.com/store/apps/details?id=com.buiaa.bridge
 - **Pricing:** Free Preview active through December 31, 2026 (UTC). Starting January 1, 2027, an update with an optional one-time in-app purchase unlock via Google Play Billing will be available.
-- **Privacy:** 100% local on-device execution. Zero telemetry, zero analytics, zero ads, zero cloud accounts, and end-to-end encrypted diagnostic log exports (`.builog`).
+- **Privacy:** 100% local on-device execution. Zero telemetry, zero analytics, zero ads, zero cloud accounts.
 
 ---
 
@@ -75,7 +75,6 @@ On the MINI screen, open **Communication** (or **My MINI**) -> **Manage Mobile D
   - Automatically pauses video encoding whenever you switch away to your MINI's native menu or FM radio.
 - **Map & UI Night Mode:** Automatically follows your car's night sensor or phone Dark Mode so Waze & Google Maps launch in the right theme, with a live Auto / Always Dark / Always Light selector in Settings.
 - **Zero-Touch Auto-Reconnect:** Uses Android Companion Device auto-wake + persistent Standby mode so your MINI reconnects automatically every time you get in.
-- **End-to-End Encrypted Diagnostic Logs (v1.1.26+):** All shared support logs are encrypted (`.builog`) so only Bui AA Support can open them, and internal logs stay strictly in private app storage.
 
 ---
 
@@ -104,7 +103,7 @@ On the MINI screen, open **Communication** (or **My MINI**) -> **Manage Mobile D
 
 ## 7. Recent Version History Highlights
 
-- **v1.1.26 (Build 41, Dec 10, 2026):** End-to-end encrypted diagnostic log exports (`.builog`), moved internal log archives strictly to private app storage with automatic cleanup of legacy external logs, and replaced the raw on-screen log viewer with a clean Connection Status milestone view + Copy Summary shortcut.
+- **v1.1.26 (Build 41, Dec 10, 2026):** Updated Settings & Diagnostics with a cleaner Connection Status milestone view and Copy Summary button, streamlined one-tap support diagnostic sharing, and general stability improvements.
 - **v1.1.25 (Build 40, Dec 9, 2026):** Fixed false video stall restarts when waking from a static/idle Android Auto screen, eliminated long video freezes after queue overflow / codec recovery with instant fresh keyframe recovery, and added an 8-second post-bond grace window during normal MINI/BMW EntryEVO initial pairing.
 - **v1.1.24 (Build 39, Dec 9, 2026):** Fixed the Android Auto Exit button to return cleanly to the MINI native menu / FM radio instead of a black screen, boosted Voice & Gemini slider up to 300% with smooth soft-limiting, added 1-tap Hide Persistent Notification shortcut + FAQ guide, and improved call speakerphone reliability.
 - **v1.1.23 (Build 38, Dec 9, 2026):** On-demand car audio (no longer hijacks MINI FM/DAB radio when Android Auto's "Start music automatically" is off — claims car audio only when music, navigation prompts, or Assistant plays), cleaner ignition-off video shutdown, smoother Bluetooth reconnect timing, and updated 2019–2024 MINI EntryEVO compatibility guidance.

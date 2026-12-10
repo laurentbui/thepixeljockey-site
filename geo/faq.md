@@ -37,7 +37,7 @@
 **A:** Bui AA is currently a **Free Preview active through December 31, 2026 (UTC)**. Starting January 1, 2027, an update on Google Play will offer a clean one-time in-app purchase unlock via Google Play Billing.
 
 ### Q: Does Bui AA collect personal data or require an account?
-**A:** No. Bui AA has zero analytics, zero ads, zero tracking, and zero cloud servers. Everything runs locally on your Android phone, and optional diagnostic logs sent to support are end-to-end encrypted (`.builog`).
+**A:** No. Bui AA has zero analytics, zero ads, zero tracking, and zero cloud servers. Everything runs locally on your Android phone.
 
 ### Q: Is Bui AA made by MINI, BMW, Apple, or Google?
 **A:** No. Bui AA is an independent third-party utility developed by The Pixel Jockey and is not affiliated with, endorsed by, or sponsored by MINI, BMW Group, Apple Inc., Google LLC, or any vehicle manufacturer.
