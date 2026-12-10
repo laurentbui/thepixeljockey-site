@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bui AA Changelog — MINI Cooper Wireless Android Auto Releases | The Pixel Jockey</title>
-  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), Wireless Android Auto for 2019–2024 MINI Coopers, from v1.0.8 through v1.1.25." />
+  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), Wireless Android Auto for 2019–2024 MINI Coopers, from v1.0.8 through v1.1.26." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://thepixeljockey.cloud/changelog.html" />
   <link rel="alternate" type="text/markdown" title="Bui AA Full LLM Documentation" href="https://thepixeljockey.cloud/llms-full.txt" />
   <meta property="og:title" content="Bui AA Changelog — MINI Cooper Wireless Android Auto Releases" />
-  <meta property="og:description" content="Full version history for Bui AA (v1.0.8 through v1.1.25) including instant video IDR recovery, static-screen watchdog fix, Android Auto Exit button fix, 300% voice boost, on-demand car audio, Reverse/PDC return fixes, Software Video Encoder compatibility, Connection Troubleshooter, VPN EPERM detection, Waze/Maps Night Mode, and stereo AAC-LC audio." />
+  <meta property="og:description" content="Full version history for Bui AA (v1.0.8 through v1.1.26) including encrypted diagnostic logs, instant video recovery, static-screen watchdog fix, Android Auto Exit button fix, 300% voice boost, on-demand car audio, Reverse/PDC return fixes, Software Video Encoder compatibility, Connection Troubleshooter, VPN detection, Waze/Maps Night Mode, and 48 kHz stereo Hi-Fi audio." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://thepixeljockey.cloud/changelog.html" />
   <meta property="og:image" content="https://thepixeljockey.cloud/assets/og-card.png" />
@@ -51,21 +51,34 @@
     <div class="page-banner">
       <h1>Release Changelog</h1>
       <div class="page-meta">
-        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.25</strong> (Dec 9, 2026)
+        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.26</strong> (Dec 10, 2026)
       </div>
     </div>
 
     <div class="release-list">
 
-      <article class="release-card latest" id="v1-1-25">
+      <article class="release-card latest" id="v1-1-26">
         <div class="release-header">
-          <span class="ver-badge">v1.1.25 &middot; Latest</span>
+          <span class="ver-badge">v1.1.26 &middot; Latest</span>
+          <span class="release-date">December 10, 2026 &middot; Build 41</span>
+        </div>
+        <h2 class="release-title">Encrypted Diagnostic Logs &amp; Privacy Hardening</h2>
+        <ul>
+          <li><strong>End-to-End Encrypted Diagnostic Exports:</strong> Diagnostic logs shared with support are now encrypted into <code>.builog</code> files so only Bui AA Support can open them.</li>
+          <li><strong>Private Log Storage &amp; Cleanup:</strong> Internal diagnostic archives are now stored strictly inside app-private storage, and any legacy plaintext logs on external storage are cleaned up automatically.</li>
+          <li><strong>Cleaner Connection Status View:</strong> Replaced the raw technical trace in Settings &amp; Diagnostics with a human-readable <em>Connection Status</em> milestone timeline and <em>Copy Summary</em> button.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-25">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.25</span>
           <span class="release-date">December 9, 2026 &middot; Build 40</span>
         </div>
         <h2 class="release-title">Instant Video Recovery, Static-Screen &amp; Pairing Fixes</h2>
         <ul>
           <li><strong>Static-Screen Stall Watchdog Fix:</strong> Waking an idle Android Auto screen (tapping the display or a clock tick after sitting static) no longer triggers false video pipeline restarts.</li>
-          <li><strong>Instant Upstream IDR Recovery (No 60 s Freeze):</strong> After an encoder queue overflow or codec recovery, Bui AA now pulses Android Auto video focus (<code>NATIVE &rarr; PROJECTED</code>) to force an immediate fresh H.264 IDR keyframe instead of waiting up to 60 s or rebuilding healthy codecs every 4.5 s.</li>
+          <li><strong>Instant Video Keyframe Recovery (No 60 s Freeze):</strong> After an encoder queue overflow or codec recovery, Bui AA now requests an immediate fresh video keyframe instead of waiting up to 60 s or rebuilding healthy codecs repeatedly.</li>
           <li><strong>Clean EntryEVO Post-Bond Pairing Grace:</strong> Waits 8 s for normal MINI/BMW EntryEVO post-bond Bluetooth reconnect before showing the &ldquo;car closed Bluetooth after pairing&rdquo; warning, eliminating false troubleshooting popups during successful first-time pairing.</li>
         </ul>
       </article>
@@ -80,7 +93,7 @@
           <li><strong>Android Auto Exit Button Fix:</strong> Tapping <em>Exit</em> inside Android Auto now cleanly returns to your MINI&rsquo;s native menu / FM radio instead of showing a black screen, and tapping Apple CarPlay resumes Android Auto immediately.</li>
           <li><strong>300% Voice &amp; Gemini Boost (Soft-Limited):</strong> Raised the Voice &amp; Navigation slider ceiling from 150% to 300% with a smooth soft-clipping limiter so quiet Gemini / Google Assistant and navigation responses come through loud and clear.</li>
           <li><strong>Hide Persistent Notification Shortcut:</strong> Added a 1-tap <em>Hide Persistent Notification &rarr; Manage</em> button in Settings &amp; Diagnostics (+ FAQ guide) so you can silence or minimize the standby status-bar icon without affecting auto-reconnect.</li>
-          <li><strong>Call Speakerphone Diagnostics:</strong> Added a 1.8 s follow-up check &amp; active communication-device logging, plus clearer FAQ guidance on Android 14&ndash;17 call audio routing.</li>
+          <li><strong>Call Speakerphone Reliability:</strong> Added a follow-up speakerphone re-check plus clearer FAQ guidance on Android 14&ndash;17 call audio routing.</li>
         </ul>
       </article>
 
@@ -91,9 +104,9 @@
         </div>
         <h2 class="release-title">On-Demand Car Audio (No Radio Hijack) &amp; Stability Fixes</h2>
         <ul>
-          <li><strong>On-Demand Car Audio:</strong> Bui AA no longer steals your MINI&rsquo;s FM/DAB radio on connect when Android Auto&rsquo;s <em>&ldquo;Start music automatically&rdquo;</em> is off &mdash; it claims car audio on demand only when music, navigation prompts, or Assistant plays, and hands audio cleanly back to the vehicle when focus is released.</li>
-          <li><strong>Clean Ignition-Off Codec Teardown:</strong> Stops H.264 encoder/decoder immediately when the vehicle closes the screen socket instead of briefly restarting codecs during disconnect.</li>
-          <li><strong>Bluetooth Reconnect Grace Window:</strong> Extended passive ACL wait from 3.0 s to 4.5 s to avoid outbound wake collisions on slower head units.</li>
+          <li><strong>On-Demand Car Audio:</strong> Bui AA no longer steals your MINI&rsquo;s FM/DAB radio on connect when Android Auto&rsquo;s <em>&ldquo;Start music automatically&rdquo;</em> is off &mdash; it claims car audio on demand only when music, navigation prompts, or Assistant plays, and hands audio cleanly back to the vehicle when playback stops.</li>
+          <li><strong>Clean Ignition-Off Video Teardown:</strong> Stops video encoding immediately when the vehicle disconnects instead of briefly restarting during shutdown.</li>
+          <li><strong>Bluetooth Reconnect Grace Window:</strong> Extended passive Bluetooth reconnect grace timing to avoid wake collisions on slower head units.</li>
           <li><strong>Updated Compatibility Scope:</strong> Standardized supported vehicles to <strong>2019&ndash;2024 MINI EntryEVO / EntryNav2</strong> (documenting Harman NBT EVO and early 2018 EntryEVO firmware limitations).</li>
         </ul>
       </article>
@@ -105,9 +118,9 @@
         </div>
         <h2 class="release-title">CarPlay Button Toggle, Reverse Return &amp; Garbled Video Fixes</h2>
         <ul>
-          <li><strong>CarPlay Button &amp; Reverse / PDC Return Fix:</strong> Properly sends CarPlay <code>modesChanged</code> updates whenever the car takes or borrows the display so pressing the CarPlay button and exiting Reverse / parking sensors returns straight to Android Auto.</li>
-          <li><strong>Garbled / Green Video Fix &amp; Software Encoder Mode:</strong> Fixed H.264 P-frame queue drops and added a <em>Software Video Encoder (Compatibility)</em> toggle in Settings &amp; Diagnostics for Tensor G3 / Pixel 8 Pro and other affected devices.</li>
-          <li><strong>Legacy Qualcomm Fallbacks &amp; Clean Disconnect:</strong> Added automatic H.264 decoder compatibility fallbacks and clean RTSP <code>TEARDOWN</code> on manual Stop/Disconnect.</li>
+          <li><strong>CarPlay Button &amp; Reverse / PDC Return Fix:</strong> Properly updates display ownership whenever the car takes or borrows the screen so pressing the CarPlay button and exiting Reverse / parking sensors returns straight to Android Auto.</li>
+          <li><strong>Garbled / Green Video Fix &amp; Software Encoder Mode:</strong> Fixed video frame queue drops and added a <em>Software Video Encoder (Compatibility)</em> toggle in Settings &amp; Diagnostics for Pixel 8 Pro and other affected devices.</li>
+          <li><strong>Legacy Device Fallbacks &amp; Clean Disconnect:</strong> Added automatic video decoder compatibility fallbacks and cleaner session teardown on manual Stop/Disconnect.</li>
           <li><strong>True 20 fps Balanced Pacing:</strong> Fixed Balanced mode frame pacing (true 20 fps instead of 14 fps) and stopped the troubleshooting popup from interrupting healthy connections.</li>
         </ul>
       </article>
@@ -131,9 +144,9 @@
         </div>
         <h2 class="release-title">Interactive Connection Troubleshooter, VPN Detection &amp; Android 16/17 Auto-Wake</h2>
         <ul>
-          <li><strong>Smart &ldquo;Having Trouble Connecting?&rdquo; Popup:</strong> Automatically appears after ~12 seconds if an active connect/pair attempt stalls (or within ~2.5 seconds on a Step error) — asks Yes/No first and then runs live checks for active VPN/firewall blocks, leftover Bluetooth car pairings, Wi-Fi, Bluetooth MAC, Unrestricted background battery, Android Auto Head Unit Server, and Companion Auto-Wake with direct 1-tap fix buttons.</li>
-          <li><strong>Instant VPN / Firewall (<code>EPERM</code>) Detection:</strong> Fails fast instead of stalling for 25 seconds when an active VPN, Samsung Secure Wi-Fi, AdGuard, or <em>&ldquo;Block connections without VPN&rdquo;</em> blocks local car Wi-Fi socket binding, showing exact instructions to exclude Bui AA or disable the VPN.</li>
-          <li><strong>Android 16 &amp; 17 Companion Auto-Wake Upgrade:</strong> Migrated to <code>ObservingDevicePresenceRequest</code> (by association ID) and <code>onDevicePresenceEvent</code> for more reliable hands-free startup wakeups on Pixel, Samsung, and Android 16/17 phones.</li>
+          <li><strong>Smart &ldquo;Having Trouble Connecting?&rdquo; Popup:</strong> Automatically appears if an active connect/pair attempt stalls or hits an error &mdash; asks Yes/No first and then runs live checks for active VPN/firewall blocks, leftover Bluetooth car pairings, Wi-Fi, Bluetooth MAC, Unrestricted background battery, Android Auto Head Unit Server, and Companion Auto-Wake with direct 1-tap fix buttons.</li>
+          <li><strong>Instant VPN / Firewall Block Detection:</strong> Fails fast instead of stalling when an active VPN, Samsung Secure Wi-Fi, AdGuard, or <em>&ldquo;Block connections without VPN&rdquo;</em> blocks local car Wi-Fi, showing exact instructions to exclude Bui AA or disable the VPN.</li>
+          <li><strong>Android 16 &amp; 17 Companion Auto-Wake Upgrade:</strong> Upgraded Companion Device presence monitoring for more reliable hands-free startup wakeups on Pixel, Samsung, and Android 16/17 phones.</li>
           <li><strong>Clearer Cold-Start Bluetooth Audio Guidance:</strong> When opening Bui AA after the car already fell back to Bluetooth audio mode, tells you to switch to Apple CarPlay on the MINI (or toggle Bluetooth) instead of asking you to unpair &amp; re-pair.</li>
         </ul>
       </article>
@@ -145,10 +158,10 @@
         </div>
         <h2 class="release-title">Backup Camera Return, Dark Mode &amp; NBT EVO Diagnostics</h2>
         <ul>
-          <li><strong>Backup Camera / PDC Return Fix:</strong> Fixed a timing race where Bui AA sent <code>modesChanged</code> before flushing the <code>200 OK</code> reply to <code>changeModes(UNBORROW)</code> and before EntryEVO finished dismissing the backup camera overlay. Bui AA now flushes <code>200 OK</code> first, pushes a fresh keyframe, and re-asserts display ownership once the camera overlay settles (automatically cancelled if you shift back into reverse).</li>
-          <li><strong>Waze &amp; Google Maps Dark Mode Fix:</strong> Stopped hardcoding daytime (<code>is_night=false</code>) on Android Auto's night sensor. Bui AA now forwards the car's CarPlay <code>nightMode</code> when reported (initial <code>GET /info</code> and live <code>setNightMode</code> events) and falls back to your phone's system Dark Mode.</li>
+          <li><strong>Backup Camera / PDC Return Fix:</strong> Fixed a timing race after backup camera / parking sensors close so Bui AA smoothly reclaims the MINI display instead of dropping back to the native menu.</li>
+          <li><strong>Waze &amp; Google Maps Dark Mode Fix:</strong> Now forwards your car&rsquo;s night sensor when reported (or falls back to your phone&rsquo;s Dark Mode) so Waze and Google Maps automatically use the right day/night theme.</li>
           <li><strong>Map &amp; UI Night Mode Setting:</strong> Added an <strong>Auto / Always Dark / Always Light</strong> selector in Settings &amp; Diagnostics that switches Waze, Google Maps, and Android Auto live while driving.</li>
-          <li><strong>Harman NBT EVO &amp; Pairing Diagnostics:</strong> Automatically detects Harman/Becker NBT EVO head units when a vehicle disconnects 1&ndash;20 seconds after pairing without opening CarPlay RFCOMM, always logs active SDP listeners on wizard pairing runs, and adds FAQ guidance for Harman NBT EVO vs. EntryEVO and Dark Mode.</li>
+          <li><strong>Harman NBT EVO &amp; Pairing Diagnostics:</strong> Automatically detects Harman/Becker NBT EVO head units when a vehicle disconnects shortly after pairing without opening CarPlay, and adds FAQ guidance for Harman NBT EVO vs. EntryEVO and Dark Mode.</li>
         </ul>
       </article>
 
@@ -172,8 +185,8 @@
         </div>
         <h2 class="release-title">Automatic Recovery After Slow Wi-Fi Handoffs</h2>
         <ul>
-          <li><strong>Post-Join Bluetooth Auto-Recovery:</strong> If the vehicle times out and closes the CarPlay Bluetooth link during a slow Wi-Fi join before <code>0x4E0D WirelessLinkUpdate</code> can be sent, Bui AA now automatically nudges the vehicle over Bluetooth to re-open CarPlay Bluetooth and start RTSP immediately — eliminating 25-second stalls and Bluetooth audio fallbacks.</li>
-          <li><strong>Complete Bluetooth Close Diagnostics:</strong> Always logs CarPlay Bluetooth socket close timestamps and total received bytes (even after Wi-Fi credentials were received) so slow handoff timing is always visible in diagnostic logs.</li>
+          <li><strong>Post-Join Bluetooth Auto-Recovery:</strong> Automatically nudges your vehicle over Bluetooth if the session times out during a slow Wi-Fi join, eliminating connection stalls and Bluetooth audio fallbacks.</li>
+          <li><strong>Expanded Handoff Diagnostics:</strong> Improved timing diagnostics for slow Wi-Fi handoffs.</li>
         </ul>
       </article>
 
@@ -184,9 +197,9 @@
         </div>
         <h2 class="release-title">CarPlay Bluetooth Discovery Priority &amp; Link Diagnostics</h2>
         <ul>
-          <li><strong>Prioritized CarPlay EIR Discovery UUIDs:</strong> Registers <code>CarPlay</code> (<code>2d8d2466-...</code>) and <code>Wireless iAP v2</code> (<code>02030302-...</code>) ahead of <code>Wireless iAP</code> so CarPlay claims Android's 5-slot custom Bluetooth EIR table even when Fast Pair and smartwatch/fitness companion apps (like Polar Flow or Garmin) are running.</li>
-          <li><strong>Raw Bluetooth Link-Layer Diagnostics:</strong> Logs bounded hex previews for initial incoming Bluetooth iAP2 frames, unparsed byte spans, bad-checksum packets, unexpected control frames, and total received byte counts on close to pinpoint head-unit handshake edge cases.</li>
-          <li><strong>Updated Bluetooth Audio Fallback Guidance:</strong> Added tips in the in-app FAQ and Support guide for smartwatch/fitness apps competing for Android's custom Bluetooth EIR slots.</li>
+          <li><strong>Prioritized Wireless CarPlay Discovery:</strong> Prioritizes CarPlay Bluetooth discovery so Bui AA stays advertised reliably even when Fast Pair and smartwatch/fitness companion apps (like Polar Flow or Garmin) are running.</li>
+          <li><strong>Expanded Link Diagnostics:</strong> Improved pairing diagnostics to pinpoint head-unit handshake edge cases.</li>
+          <li><strong>Updated Bluetooth Audio Fallback Guidance:</strong> Added tips in the in-app FAQ and Support guide for smartwatch/fitness apps competing for Bluetooth service slots.</li>
         </ul>
       </article>
 
@@ -197,10 +210,10 @@
         </div>
         <h2 class="release-title">Major Battery Savings &amp; First-Launch What's New Popup</h2>
         <ul>
-          <li><strong>Battery &amp; Video Mode in Settings:</strong> Choose between <strong>Balanced</strong> (20 fps default, native resolution, ~33% less video GPU/encoder load), <strong>Battery Saver</strong> (15 fps, 720p cap on wide/high-res screens, standard Wi-Fi power-save), or <strong>Quality</strong> (30 fps, native resolution).</li>
-          <li><strong>Fixed 100% CPU Spin Loop While Waiting:</strong> Fixed a reconnect backoff bug when waiting for Android Auto Head Unit Server (<code>:5277</code>) and reduced waiting-banner encoding by 5&times; (10 fps &rarr; 2 fps).</li>
-          <li><strong>Smart Screen-Pause:</strong> Automatically pauses GPU crop, H.264 re-encoding, and Wi-Fi video TX whenever you switch away to your car's native menu or radio, resuming instantaneously when you switch back.</li>
-          <li><strong>Lower CPU, Heat &amp; GC Overhead:</strong> Reused compacting TLS/AAP framing buffers (~5 MB/s less garbage), cached encoded silence packets during quiet periods, and replaced 200 ms iAP2 polling threads with on-demand wakeups.</li>
+          <li><strong>Battery &amp; Video Mode in Settings:</strong> Choose between <strong>Balanced</strong> (20 fps default, native resolution, ~33% less video power), <strong>Battery Saver</strong> (15 fps, 720p cap on wide/high-res screens, standard Wi-Fi power-save), or <strong>Quality</strong> (30 fps, native resolution).</li>
+          <li><strong>Fixed Idle CPU Usage While Waiting:</strong> Eliminated unnecessary CPU churn while waiting for Android Auto Head Unit Server and reduced waiting-screen encoding by 5&times;.</li>
+          <li><strong>Smart Screen-Pause:</strong> Automatically pauses video encoding whenever you switch away to your car's native menu or radio, resuming instantaneously when you switch back.</li>
+          <li><strong>Lower CPU, Heat &amp; Memory Overhead:</strong> Reduced per-frame memory allocations and optimized idle audio/link handling to keep phones cooler on long drives.</li>
           <li><strong>What's New Popup:</strong> Shows release highlights once automatically after app updates (and reopens anytime by tapping the version pill on Home or <em>What's New</em> in Settings).</li>
         </ul>
       </article>
@@ -212,10 +225,10 @@
         </div>
         <h2 class="release-title">Black-Screen Recovery, Voice Audio &amp; Display Toggle Fixes</h2>
         <ul>
-          <li><strong>Black-Screen Freeze Fix &amp; Auto-Recovery:</strong> Moved video frame callbacks onto a dedicated thread with an automatic stall watchdog that recycles the hardware pipeline and requests a fresh keyframe if frames stall while audio keeps playing.</li>
-          <li><strong>Steering-Wheel Voice Button Audio Fix:</strong> Prevented transient voice-chime audio borrows from leaving music muted after using Google Assistant / Gemini, plus added automatic media audio recovery if music starts while audio is idle.</li>
-          <li><strong>Reliable Display Activation:</strong> Handled EntryEVO startup <code>eNOTIFICATION_NO_USER_INPUT</code> cleanly and re-asserted display reclaim as soon as the first live projection frame is transmitted.</li>
-          <li><strong>Stereo AAC Resilience &amp; Cleaner Logs:</strong> Added an automatic Stereo AAC setup retry before falling back to Mono OPUS and filtered non-vehicle Bluetooth noise out of diagnostic logs.</li>
+          <li><strong>Black-Screen Freeze Fix &amp; Auto-Recovery:</strong> Added an automatic stall watchdog that recycles the video pipeline and requests a fresh keyframe if frames stall while audio keeps playing.</li>
+          <li><strong>Steering-Wheel Voice Button Audio Fix:</strong> Prevented transient voice-chime audio handoffs from leaving music muted after using Google Assistant / Gemini, plus automatic media audio recovery.</li>
+          <li><strong>Reliable Display Activation:</strong> Improved startup display reclaim so Android Auto appears reliably as soon as the first live frame is ready.</li>
+          <li><strong>Stereo Audio Resilience &amp; Cleaner Logs:</strong> Added automatic stereo audio setup retry and filtered non-vehicle Bluetooth noise out of diagnostics.</li>
         </ul>
       </article>
 
@@ -226,9 +239,9 @@
         </div>
         <h2 class="release-title">FM Audio Source Switching &amp; Media Auto-Resume Fixes</h2>
         <ul>
-          <li><strong>Clean FM / Car Radio Switching:</strong> Properly handles CarPlay <code>MainAudio</code> handoffs so switching to FM radio keeps navigation on screen without disconnecting CarPlay, pauses Spotify cleanly, and seamlessly reclaims audio when you switch back or tap Play.</li>
-          <li><strong>Spotify / Media Auto-Resume:</strong> Sends initial Android Auto audio focus gain on startup and suppresses MINI/BMW EntryEVO's synthetic startup <code>PAUSE</code> HID pulse during the first 4 seconds so <em>Start music automatically</em> works reliably.</li>
-          <li><strong>Faster Timeout Recovery:</strong> Early RTSP setup timeouts now trigger fast 1-second in-session retries instead of resetting Wi-Fi and Bluetooth.</li>
+          <li><strong>Clean FM / Car Radio Switching:</strong> Switching to FM radio keeps navigation on screen without disconnecting, pauses music cleanly, and seamlessly reclaims audio when you switch back or tap Play.</li>
+          <li><strong>Spotify / Media Auto-Resume:</strong> Improved startup audio focus handling so Android Auto's <em>Start music automatically</em> works reliably on MINI/BMW EntryEVO.</li>
+          <li><strong>Faster Timeout Recovery:</strong> Early display setup timeouts now trigger fast in-session retries without resetting Wi-Fi or Bluetooth.</li>
         </ul>
       </article>
 
@@ -239,8 +252,8 @@
         </div>
         <h2 class="release-title">Car Alert / Parking Camera Arbitration &amp; Native 1080p Ultrawide Support</h2>
         <ul>
-          <li><strong>Fixed Sudden Disconnects on Car Popups &amp; Reverse Overlays:</strong> Corrected CarPlay <code>changeModes</code> <code>transferType</code> handling so Bui AA yields smoothly when the car borrows the screen for urgent alerts or parking sensors and cleanly reclaims Android Auto when finished.</li>
-          <li><strong>High-Resolution &amp; Ultrawide Display Support:</strong> Automatically negotiates native 1080p Android Auto viewports with exact aspect ratio and adaptive H.264 Level 4 / 3.5 Mbps encoding on larger screens (such as <code>1440&times;540</code>, <code>1920&times;720</code>, and <code>1920&times;1080</code>).</li>
+          <li><strong>Fixed Sudden Disconnects on Car Popups &amp; Reverse Overlays:</strong> Bui AA now yields smoothly when the car borrows the screen for urgent alerts or parking sensors and cleanly reclaims Android Auto when finished.</li>
+          <li><strong>High-Resolution &amp; Ultrawide Display Support:</strong> Automatically adapts Android Auto projection up to 1080p on wider and higher-resolution factory displays.</li>
         </ul>
       </article>
 
@@ -249,10 +262,10 @@
           <span class="ver-badge">v1.1.9</span>
           <span class="release-date">December 5, 2026 &middot; Build 24</span>
         </div>
-        <h2 class="release-title">Split-Screen MINI Display Fix (711&times;480) &amp; First-Frame Recovery</h2>
+        <h2 class="release-title">Split-Screen MINI Display Fix &amp; First-Frame Recovery</h2>
         <ul>
-          <li><strong>Fixed Black Screen on Narrow / Split-Screen MINI Displays:</strong> Displays narrower than 800 px (such as <code>711&times;480</code> on F60 Countryman split-screen) now negotiate an exact-aspect <code>1066&times;720</code> Android Auto viewport with hardware GPU downscaling and even-aligned H.264 dimensions (<code>710&times;480</code>).</li>
-          <li><strong>First-Frame VideoFocus Nudge:</strong> Automatically re-requests projection video focus if Android Auto delays emitting its first frame after <code>MEDIA_START</code>.</li>
+          <li><strong>Fixed Black Screen on Narrow / Split-Screen MINI Displays:</strong> 6.5&Prime; split-screen MINI displays (such as F60 Countryman) now scale with exact aspect ratio and crisp hardware-accelerated video.</li>
+          <li><strong>First-Frame Recovery:</strong> Automatically nudges Android Auto if the first video frame is delayed on connect.</li>
         </ul>
       </article>
 
@@ -263,8 +276,8 @@
         </div>
         <h2 class="release-title">MINI EntryEVO Input &amp; 60-Second Drop Recovery</h2>
         <ul>
-          <li><strong>Fixed Unresponsive Touch/Knob &amp; ~60s Drops:</strong> Proactively kickstarts Wi-Fi iAP2 authentication (<code>DETECT</code>) if the head unit stays quiet after an early RTSP retry, and performs a clean reconnect if Wi-Fi iAP2 remains unauthenticated.</li>
-          <li><strong>Cleaner Reconnects &amp; Pairing Feedback:</strong> Stopped duplicate Bluetooth post-join messages during RTSP retries, showed clear Apple CarPlay mode instructions when a car disconnects immediately in plain Bluetooth audio mode, and added detailed mode-change diagnostics.</li>
+          <li><strong>Fixed Unresponsive Touch/Knob &amp; ~60s Drops:</strong> Improved wireless link authentication recovery after early retries so touch and rotary controls stay responsive.</li>
+          <li><strong>Cleaner Reconnects &amp; Pairing Feedback:</strong> Eliminated duplicate reconnect signals and added clear Apple CarPlay mode instructions if a car connects in plain Bluetooth audio mode.</li>
         </ul>
       </article>
 
@@ -273,12 +286,12 @@
           <span class="ver-badge">v1.1.7</span>
           <span class="release-date">December 4, 2026 &middot; Build 22</span>
         </div>
-        <h2 class="release-title">True 48 kHz Stereo AAC-LC Audio, HUD Metadata, Reverse Cam &amp; Steering Controls</h2>
+        <h2 class="release-title">True 48 kHz Stereo Hi-Fi Audio, HUD Metadata, Reverse Cam &amp; Steering Controls</h2>
         <ul>
-          <li><strong>True 48 kHz Stereo AAC-LC Hi-Fi Music:</strong> Streams 256 kbps stereo AAC-LC over CarPlay <code>102:media</code> with RTCP clock sync, click-free edge fades, and automatic fallback to mono OPUS (with an A/B toggle in Settings).</li>
+          <li><strong>True 48 kHz Stereo Hi-Fi Music:</strong> Streams crisp 48 kHz stereo music with smooth clock sync, click-free edge fades, and automatic standard mono fallback (with a toggle in Settings).</li>
           <li><strong>Car HUD &amp; Main Menu Metadata:</strong> Forwards Now Playing song title, artist, album, and playback state to the vehicle's instrument cluster / HUD and main menu.</li>
-          <li><strong>Reverse Camera Auto-Resume &amp; Steering-Wheel Controls:</strong> Automatically reclaims display and keyframe after reverse camera exits, and dynamically parses vehicle HID descriptors for Next/Prev track and Phone buttons.</li>
-          <li><strong>Gemini Chime &amp; Thermal Improvements:</strong> Buffers voice chimes before sending <code>modesChanged</code>, relaxes H.264 keyframe interval from 1 s to 5 s, replaces audio spin-waits with <code>LockSupport.parkNanos</code>, and improves BMW i3 / NBT EVO pairing compatibility.</li>
+          <li><strong>Reverse Camera Auto-Resume &amp; Steering-Wheel Controls:</strong> Automatically reclaims the display after reverse camera exits and supports steering-wheel Next/Prev track and Phone buttons.</li>
+          <li><strong>Gemini Chime &amp; Thermal Improvements:</strong> Buffers voice chimes cleanly, optimizes keyframe cadence and audio thread scheduling, and improves head-unit pairing compatibility.</li>
         </ul>
       </article>
 
@@ -287,10 +300,10 @@
           <span class="ver-badge">v1.1.6a</span>
           <span class="release-date">December 4, 2026 &middot; Build 21</span>
         </div>
-        <h2 class="release-title">Stereo AAC-LC Preview &amp; Anti-Choppiness Power Locks</h2>
+        <h2 class="release-title">Stereo Hi-Fi Preview &amp; Anti-Choppiness Power Locks</h2>
         <ul>
           <li>Added active-drive CPU wake lock and low-latency Wi-Fi lock to eliminate screen-off audio choppiness on Samsung and Pixel devices.</li>
-          <li>Introduced 48 kHz stereo AAC-LC (<code>102:media</code>) audio streaming, improved jitter-buffer underrun recovery with 4 ms edge fades, and added 30-second live audio jitter stats to logs.</li>
+          <li>Introduced 48 kHz stereo Hi-Fi music streaming and smoother audio buffer recovery with edge fades.</li>
         </ul>
       </article>
 
@@ -301,8 +314,8 @@
         </div>
         <h2 class="release-title">Automatic MINI / BMW New-Car Pairing Discovery Fix</h2>
         <ul>
-          <li>Restored active Bluetooth discovery and automatic PIN bonding during <strong>Pair Car</strong> / Step 7 so Bui AA immediately detects vehicles waiting on <em>Connect New Device &rarr; Apple CarPlay</em>.</li>
-          <li>Updated Step 7 and in-app FAQ pairing instructions to match MINI/BMW EntryEVO's exact menu sequence.</li>
+          <li>Restored active Bluetooth discovery and automatic PIN bonding during <strong>Pair Car</strong> so Bui AA immediately detects vehicles waiting on <em>Connect New Device &rarr; Apple CarPlay</em>.</li>
+          <li>Updated setup wizard and in-app FAQ pairing instructions to match MINI/BMW EntryEVO's exact menu sequence.</li>
         </ul>
       </article>
 
@@ -313,8 +326,8 @@
         </div>
         <h2 class="release-title">Gemini / Google Assistant Listening Chime Fix</h2>
         <ul>
-          <li>Buffered voice and system audio cues across the microphone <code>default &harr; speechRecognition</code> stream switch so the Gemini / Assistant listening "ding" is never dropped.</li>
-          <li>Reduced voice cue priming from 80 ms to 20 ms with zero-padded tail flushing for crisp, immediate chimes.</li>
+          <li>Buffered voice and system audio cues across microphone activation so the Gemini / Assistant listening &ldquo;ding&rdquo; is never dropped.</li>
+          <li>Reduced voice cue startup latency for crisp, immediate chimes.</li>
         </ul>
       </article>
 
@@ -325,8 +338,8 @@
         </div>
         <h2 class="release-title">Anti-Skip Audio Engine &amp; Full Native Rotary Knob Navigation</h2>
         <ul>
-          <li><strong>Zero-Allocation Circular PCM Ring Buffer:</strong> Replaced heap-copying audio buffers with a 1.5-second circular ring buffer, <code>URGENT_AUDIO</code> thread priority, higher media flow control, and a larger jitter cushion to eliminate skipping on Qobuz, YouTube Music, and Spotify.</li>
-          <li><strong>Native Rotary Controller Support:</strong> Added native Android Auto relative rotary events (<code>KEYCODE_ROTARY_CONTROLLER</code>) so spinning the MINI/BMW iDrive knob cycles smoothly across all Coolwalk panes (including Maps on the far right) and zooms Maps.</li>
+          <li><strong>Zero-Allocation Audio Buffer:</strong> Upgraded the audio pipeline with high-priority playback and a larger jitter cushion to eliminate skipping on Qobuz, YouTube Music, and Spotify.</li>
+          <li><strong>Native Rotary Controller Support:</strong> Added full native Android Auto rotary dial events so spinning the MINI/BMW iDrive knob cycles smoothly across all Coolwalk panes (including Maps on the far right) and zooms Maps.</li>
         </ul>
       </article>
 
@@ -335,10 +348,10 @@
           <span class="ver-badge">v1.1.3</span>
           <span class="release-date">December 3, 2026 &middot; Build 17</span>
         </div>
-        <h2 class="release-title">Pure White &amp; Royal-Blue UI Redesign + 7 Single-Task Setup Screens</h2>
+        <h2 class="release-title">Pure White &amp; Royal-Blue UI Redesign + Single-Task Setup Screens</h2>
         <ul>
           <li>Redesigned the entire app to a high-contrast pure white (<code>#FFFFFF</code>) and royal-blue (<code>#0F53FF</code>) Material 3 interface.</li>
-          <li>Split the guided Setup Wizard into <strong>7 focused, single-task screens</strong> (1. Forget Phone BT &rarr; 2. Forget Car BT &rarr; 3. Find MAC &rarr; 4. Enter MAC &rarr; 5. Unlock AA Dev Mode &rarr; 6. Start AA Server &rarr; 7. Pair MINI CarPlay).</li>
+          <li>Split the guided Setup Wizard into focused, single-task screens covering Bluetooth cleanup, MAC setup, Android Auto server startup, and MINI CarPlay pairing.</li>
         </ul>
       </article>
 
@@ -349,7 +362,7 @@
         </div>
         <h2 class="release-title">Prioritized Multi-Car Reconnect &amp; Clearer Pairing Guidance</h2>
         <ul>
-          <li>Added smart multi-car priority ordering (MINI &rarr; BMW &rarr; other OEM head units) with sequential probing when multiple cars are bonded on the phone.</li>
+          <li>Added smart multi-car priority ordering (MINI &rarr; BMW &rarr; other OEM head units) when multiple cars are bonded on the phone.</li>
           <li>Added clearer Bluetooth audio mode recovery guidance pointing users to <em>Manage Mobile Devices &rarr; Apple CarPlay</em>.</li>
         </ul>
       </article>
@@ -361,7 +374,7 @@
         </div>
         <h2 class="release-title">Separate Live Music, Voice/Navigation &amp; Ducking Audio Mixer</h2>
         <ul>
-          <li>Added live independent sliders right on the Connect screen for <strong>Music &amp; Media (0%&ndash;100%)</strong>, <strong>Voice &amp; Navigation (0%&ndash;150% boost)</strong>, and <strong>Music Level During Voice (0%&ndash;100% ducking)</strong>.</li>
+          <li>Added live independent sliders right on the Connect screen for <strong>Music &amp; Media</strong>, <strong>Voice &amp; Navigation</strong>, and <strong>Music Level During Voice (ducking)</strong>.</li>
           <li>Moved the <strong>Share Log</strong> button right into the Connect tab header for one-tap troubleshooting.</li>
         </ul>
       </article>
@@ -383,10 +396,10 @@
           <span class="ver-badge">v1.0.11</span>
           <span class="release-date">December 2, 2026 &middot; Build 13</span>
         </div>
-        <h2 class="release-title">Connection Stability &amp; Fast RTSP Reconnect Fixes</h2>
+        <h2 class="release-title">Connection Stability &amp; Fast Reconnect Fixes</h2>
         <ul>
-          <li>Fixed an RTSP lock deadlock between Wi-Fi vehicle authentication and audio stream setup that could drop the display after ~10 seconds.</li>
-          <li>Added 5-second per-request RTSP timeouts, accurate EOF disconnect handling, and fast (~1 s) in-session RTSP retries on early drops without resetting Wi-Fi or Bluetooth.</li>
+          <li>Fixed a startup lock race between Wi-Fi vehicle authentication and audio stream setup that could drop the display after ~10 seconds.</li>
+          <li>Added per-request timeouts, accurate disconnect handling, and fast in-session retries on early drops without resetting Wi-Fi or Bluetooth.</li>
         </ul>
       </article>
 
@@ -397,8 +410,8 @@
         </div>
         <h2 class="release-title">Early Preview Stability &amp; Diagnostic Polish</h2>
         <ul>
-          <li>Improved Bluetooth outbound wake guards, non-CarPlay iAP2 daemon filtering, and automatic standby recovery after drives end.</li>
-          <li>Expanded on-device diagnostic log archiving and vehicle/display metadata reporting.</li>
+          <li>Improved Bluetooth outbound wake guards and automatic standby recovery after drives end.</li>
+          <li>Expanded on-device diagnostic archiving and vehicle/display metadata reporting.</li>
         </ul>
       </article>
 
@@ -409,7 +422,7 @@
         </div>
         <h2 class="release-title">Initial Google Play Free Preview Release</h2>
         <ul>
-          <li>First public Free Preview release of Bui AA (active through December 31, 2026): zero-dongle wireless Bluetooth iAP2 + direct Wi-Fi handoff (keeping 5G/LTE data active), hardware H.264 video projection, full-duplex audio &amp; microphone passthrough, touch/rotary input, Companion Device auto-wake, and Auto Call Loudspeaker.</li>
+          <li>First public Free Preview release of Bui AA (active through December 31, 2026): zero-dongle wireless Bluetooth + direct Wi-Fi handoff (keeping 5G/LTE data active), hardware-accelerated video projection, full-duplex audio &amp; microphone passthrough, touch/rotary input, Companion Device auto-wake, and Auto Call Loudspeaker.</li>
         </ul>
       </article>
 
@@ -418,7 +431,7 @@
     <div class="card-tonal" style="margin-bottom: 12px;">
       <h2 style="margin-top: 0;">Have Feedback or Found a Bug?</h2>
       <p style="margin-bottom: 14px;">
-        Tap <strong>Share Log</strong> inside Bui AA right after a drive or pairing attempt and send it to
+        Tap <strong>Share Log</strong> inside Bui AA right after a drive or pairing attempt to send an encrypted <code>.builog</code> file to
         <a href="mailto:thepixeljockey@proton.me?subject=Bui%20AA%20Feedback">thepixeljockey@proton.me</a>
         with your car model and phone model.
       </p>

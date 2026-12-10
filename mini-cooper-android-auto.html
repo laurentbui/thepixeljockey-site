@@ -48,7 +48,7 @@
         "headline": "How to Get Wireless Android Auto on a 2019–2024 MINI Cooper Without an MMI Box or USB Dongle",
         "description": "Complete model-by-model compatibility guide for running Wireless Android Auto on 2019–2024 MINI Cooper, Cooper S, Cooper SE, Clubman (F54), Convertible (F57), and Countryman (F60) EntryEVO displays using Bui AA.",
         "datePublished": "2026-12-07",
-        "dateModified": "2026-12-09",
+        "dateModified": "2026-12-10",
         "author": {
           "@type": "Organization",
           "name": "The Pixel Jockey",
@@ -80,7 +80,7 @@
             "name": "Does Bui AA work on the electric MINI Cooper SE (2020–2024)?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. The 2020–2024 MINI Cooper SE (F56 Electric) uses the EntryEVO head unit with factory wireless CarPlay and is one of the primary tested vehicles for Bui AA, supporting full-width 8.8-inch displays, rotary controls, steering buttons, and 48 kHz stereo AAC-LC audio."
+              "text": "Yes. The 2020–2024 MINI Cooper SE (F56 Electric) uses the EntryEVO head unit with factory wireless CarPlay and is one of the primary tested vehicles for Bui AA, supporting full-width 8.8-inch displays, rotary controls, steering buttons, and 48 kHz stereo Hi-Fi audio."
             }
           },
           {
@@ -88,7 +88,7 @@
             "name": "Does Bui AA work on the MINI Countryman (F60) split-screen 6.5-inch display?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Bui AA automatically negotiates an exact-aspect Android Auto viewport with hardware GPU scaling for narrow and split-screen MINI displays (such as 711x480 on F60 Countryman) as well as full-width 8.8-inch screens (1180x480 and 1440x540)."
+              "text": "Yes. Bui AA automatically adapts its Android Auto layout and aspect ratio for narrow and split-screen MINI displays (such as 6.5-inch split-screen on F60 Countryman) as well as full-width 8.8-inch screens."
             }
           },
           {
@@ -130,7 +130,7 @@
       <div class="breadcrumbs"><a href="/">Home</a> &rsaquo; MINI Cooper Android Auto Compatibility</div>
       <h1>Wireless Android Auto on 2019&ndash;2024 MINI Coopers (No MMI Box or Dongle)</h1>
       <div class="page-meta">
-        Compatibility guide for <strong>MINI F54, F55, F56, F57, F60 &amp; Cooper SE</strong> (EntryEVO) &middot; Updated December 9, 2026 (<strong>Bui AA v1.1.25</strong>)
+        Compatibility guide for <strong>MINI F54, F55, F56, F57, F60 &amp; Cooper SE</strong> (EntryEVO) &middot; Updated December 10, 2026 (<strong>Bui AA v1.1.26</strong>)
       </div>
     </div>
 
@@ -202,7 +202,7 @@
               <td><strong>MINI Countryman (Cooper / S / ALL4 / SE PHEV / JCW)</strong></td>
               <td>F60</td>
               <td>2019&ndash;2024</td>
-              <td>EntryEVO (6.5&Prime; split-screen <code>711&times;480</code> &amp; 8.8&Prime;)</td>
+              <td>EntryEVO (6.5&Prime; split-screen &amp; 8.8&Prime;)</td>
               <td><span class="status-pill status-yes">Supported</span></td>
             </tr>
             <tr>
@@ -271,7 +271,7 @@
             </tr>
             <tr class="highlight-row">
               <td><strong>Music Audio Quality</strong></td>
-              <td>48 kHz Stereo AAC-LC (256 kbps)</td>
+              <td>48 kHz Stereo Hi-Fi Audio</td>
               <td>AUX input (often needs coding)</td>
               <td>Varies by adapter</td>
               <td>Standard BT audio</td>
@@ -301,11 +301,11 @@
         </table>
       </div>
 
-      <h2>How Bui AA Works Under the Hood</h2>
+      <h2>How Bui AA Connects to Your MINI</h2>
       <ol>
-        <li><strong>Automatic Bluetooth Handshake:</strong> When you enter your MINI, Companion Device auto-wake arms Bui AA, completes the wireless accessory handshake over Bluetooth, and receives your MINI's private Wi-Fi credentials.</li>
-        <li><strong>Direct Local Wi-Fi (5G Stays Active):</strong> Bui AA connects to your MINI's 5 GHz Wi-Fi AP via Android's <code>WifiNetworkSpecifier</code> API, keeping cellular 5G/LTE online for navigation, Spotify, and voice.</li>
-        <li><strong>Hardware-Accelerated Projection &amp; Hi-Fi Audio:</strong> Bui AA connects locally to Android Auto's built-in Head Unit Server (<code>127.0.0.1:5277</code>), hardware-encodes H.264 video tailored to your exact MINI screen resolution (including split-screen 6.5&Prime; and full-width 8.8&Prime;), streams 48 kHz stereo AAC-LC audio, and maps touchscreen, iDrive rotary dial, and steering-wheel controls in real time.</li>
+        <li><strong>Automatic Wireless Handshake:</strong> When you enter your MINI, Companion Device auto-wake arms Bui AA and links automatically over Bluetooth.</li>
+        <li><strong>Direct Local Wi-Fi (5G Stays Active):</strong> Bui AA connects directly to your MINI's local Wi-Fi for display projection while keeping cellular 5G/LTE online for navigation, Spotify, and voice.</li>
+        <li><strong>Hardware-Accelerated Projection &amp; Hi-Fi Audio:</strong> Bui AA streams Android Auto from your phone's built-in Head Unit Server straight to your MINI's exact display size (including split-screen 6.5&Prime; and full-width 8.8&Prime;), with 48 kHz stereo Hi-Fi audio and full touchscreen, iDrive rotary dial, and steering-wheel controls.</li>
       </ol>
 
       <h2>Frequently Asked Questions</h2>
@@ -323,15 +323,15 @@
         <p>
           Yes. The 2020&ndash;2024 MINI Cooper SE (F56 Electric) uses the EntryEVO head unit with factory wireless
           CarPlay and is one of the primary tested vehicles for Bui AA, supporting full-width 8.8-inch displays, rotary
-          controls, steering buttons, and 48 kHz stereo AAC-LC audio.
+          controls, steering buttons, and 48 kHz stereo Hi-Fi audio.
         </p>
       </details>
       <details>
         <summary>Does Bui AA work on the MINI Countryman (F60) split-screen 6.5-inch display?</summary>
         <p>
-          Yes. Bui AA automatically negotiates an exact-aspect Android Auto viewport with hardware GPU scaling for
-          narrow and split-screen MINI displays (such as <code>711&times;480</code> on F60 Countryman) as well as
-          full-width 8.8-inch screens (<code>1180&times;480</code> and <code>1440&times;540</code>).
+          Yes. Bui AA automatically adapts its Android Auto layout and aspect ratio for
+          narrow and split-screen MINI displays (such as 6.5-inch split-screen on F60 Countryman) as well as
+          full-width 8.8-inch screens.
         </p>
       </details>
       <details>

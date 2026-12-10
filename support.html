@@ -51,7 +51,7 @@
             "name": "Why does my MINI connect in Bluetooth audio mode instead of Apple CarPlay?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Open Manage Mobile Devices on your MINI and switch your phone to Apple CarPlay. If Apple CarPlay is not listed, remove the pairing on both phone and car, temporarily force-stop smartwatch/fitness Bluetooth apps like Polar Flow or Garmin (Android only allows 5 custom Bluetooth EIR slots), toggle Bluetooth off and on, and re-pair via Step 7."
+              "text": "Open Manage Mobile Devices on your MINI and switch your phone to Apple CarPlay. If Apple CarPlay is not listed, remove the pairing on both phone and car, temporarily force-stop smartwatch/fitness Bluetooth apps like Polar Flow or Garmin (Android has a limited number of simultaneous Bluetooth service slots), toggle Bluetooth off and on, and re-pair via Step 8."
             }
           },
           {
@@ -59,7 +59,7 @@
             "name": "Will joining the MINI Wi-Fi disconnect my phone's 5G or LTE internet?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Bui AA uses Android's peer-to-peer WifiNetworkSpecifier API so projection runs on local vehicle Wi-Fi while 5G/LTE cellular data stays active for navigation, music, and voice."
+              "text": "No. Bui AA connects directly to the car's local Wi-Fi for display projection while 5G/LTE cellular data stays active for navigation, music, and voice."
             }
           }
         ]
@@ -92,7 +92,7 @@
     <div class="page-banner">
       <h1>Setup &amp; Support</h1>
       <div class="page-meta">
-        Need help with Bui AA? Email <a href="mailto:thepixeljockey@proton.me?subject=Bui%20AA%20Support">thepixeljockey@proton.me</a> &middot; <a href="/changelog.html">See Latest Changelog (v1.1.25)</a>
+        Need help with Bui AA? Email <a href="mailto:thepixeljockey@proton.me?subject=Bui%20AA%20Support">thepixeljockey@proton.me</a> &middot; <a href="/changelog.html">See Latest Changelog (v1.1.26)</a>
       </div>
     </div>
 
@@ -121,7 +121,7 @@
         </p>
         <ul>
           <li><strong>Make sure Wi-Fi is turned ON</strong> on your phone (even when using 5G/LTE, Bui AA needs Wi-Fi enabled to link to the car display).</li>
-          <li><strong>Turn OFF Mobile Hotspot</strong> (tethering blocks Android's peer-to-peer Wi-Fi specifier).</li>
+          <li><strong>Turn OFF Mobile Hotspot</strong> (tethering prevents Android from joining the car's direct Wi-Fi link).</li>
           <li><strong>Do not manually save the car's Wi-Fi network</strong> in Android Wi-Fi settings — if it's listed under Saved Networks, forget it and let Bui AA manage it automatically.</li>
           <li>If it still refuses to join right after an OS update, <strong>reboot your phone</strong> and restart Android Auto's Head Unit Server.</li>
         </ul>
@@ -145,8 +145,7 @@
           remove the pairing on <strong>both</strong> the phone and the car, then re-run Step 8 in Bui AA.
         </p>
         <p>
-          <strong>Tip for smartwatch &amp; fitness app users:</strong> Android's Bluetooth stack only allows 5 custom
-          128-bit EIR UUID slots system-wide. If you run companion apps like Polar Flow, Garmin, or Fitbit and your car
+          <strong>Tip for smartwatch &amp; fitness app users:</strong> Android has a limited number of simultaneous Bluetooth service slots system-wide. If you run companion apps like Polar Flow, Garmin, or Fitbit and your car
           still doesn't show Apple CarPlay during pairing, try temporarily force-stopping those apps and toggling
           Bluetooth OFF &rarr; ON before pairing.
         </p>
@@ -174,7 +173,7 @@
           <strong>Rotary knob:</strong> Spin the dial clockwise/counter-clockwise to move smoothly across every control in the active pane (and zoom Google Maps when focused on the map). Nudge the knob Left/Right/Up/Down to jump between sections (app dock &harr; media card &harr; Maps), press center to select, and press Back to go back.
         </p>
         <p>
-          <strong>Voice &amp; Music Audio Mixer:</strong> Right on Bui AA's Connect tab, adjust <em>Music &amp; Media (0&ndash;100%)</em>, <em>Voice &amp; Navigation (0&ndash;150% boost)</em>, and <em>Music Level During Voice (ducking)</em> live while driving — no reconnect needed.
+          <strong>Voice &amp; Music Audio Mixer:</strong> Right on Bui AA's Connect tab, adjust <em>Music &amp; Media (0&ndash;100%)</em>, <em>Voice &amp; Navigation (0&ndash;300% boost)</em>, and <em>Music Level During Voice (ducking)</em> live while driving — no reconnect needed.
         </p>
       </details>
 
@@ -190,16 +189,15 @@
       <details>
         <summary>Will joining the vehicle Wi-Fi disconnect my phone's 5G / LTE internet?</summary>
         <p>
-          No. Bui AA uses Android's peer-to-peer <code>WifiNetworkSpecifier</code> API, which binds only the vehicle
-          projection traffic to the car's local Wi-Fi while leaving your phone's cellular 5G/LTE data active for maps,
+          No. Bui AA connects directly to your car's local Wi-Fi for display projection while leaving your phone's cellular 5G/LTE data active for maps,
           streaming music, and voice assistants.
         </p>
       </details>
 
       <details>
-        <summary>Car shows a black screen for ~10 seconds and then &ldquo;Unable to connect&rdquo; (VPN / EPERM)</summary>
+        <summary>Car shows a black screen for ~10 seconds and then &ldquo;Unable to connect&rdquo; (VPN / Firewall Block)</summary>
         <p>
-          If Bluetooth and car Wi-Fi connect cleanly but the MINI screen stays black for ~10 seconds and errors out, an active <strong>VPN</strong>, <strong>Samsung Secure Wi-Fi</strong>, or local-VPN ad-blocker/firewall (AdGuard, NetGuard, RethinkDNS, WireGuard, Tailscale, NordVPN, ProtonVPN) is blocking Bui AA from binding sockets to the car's local Wi-Fi (<code>EPERM</code>).
+          If Bluetooth and car Wi-Fi connect cleanly but the MINI screen stays black for ~10 seconds and errors out, an active <strong>VPN</strong>, <strong>Samsung Secure Wi-Fi</strong>, or local-VPN ad-blocker/firewall (AdGuard, NetGuard, RethinkDNS, WireGuard, Tailscale, NordVPN, ProtonVPN) is blocking Bui AA from reaching the car's local Wi-Fi display.
         </p>
         <p>
           <strong>Fix:</strong> Open Android VPN Settings, turn OFF <em>&ldquo;Block connections without VPN&rdquo;</em> (Always-on VPN), and either disable the VPN / Secure Wi-Fi or add <strong>Bui AA</strong> to your VPN's Split Tunnel / Excluded Apps list. Bui AA v1.1.20+ detects this automatically and shows an on-screen fix button.
@@ -245,10 +243,10 @@
         </p>
       </details>
 
-      <h2>How to Send a Diagnostic Log</h2>
+      <h2>How to Send an Encrypted Diagnostic Log</h2>
       <p>
-        If something didn't connect as expected, tap <strong>Share Log</strong> right in the header of Bui AA and pick
-        your email app. Bui AA automatically attaches your latest trip log (with Wi-Fi passwords excluded) and
+        If something didn't connect as expected, tap <strong>Share Log</strong> right in the header of Bui AA (or <strong>Share Encrypted Diagnostic Log</strong> in Settings &amp; Diagnostics) and pick
+        your email app. Bui AA automatically attaches an end-to-end encrypted <code>.builog</code> file (Wi-Fi passwords excluded, readable only by Bui AA Support) and
         pre-addresses the email to <a href="mailto:thepixeljockey@proton.me">thepixeljockey@proton.me</a>.
       </p>
       <p>Include your vehicle make/model/year and phone model if possible — it helps us diagnose issues much faster!</p>

@@ -1,14 +1,14 @@
 # How to Get Wireless Android Auto on a 2019–2024 MINI Cooper Without an MMI Box or USB Dongle
 
-**Last updated:** December 9, 2026  
+**Last updated:** December 10, 2026  
 **Source:** https://thepixeljockey.cloud/mini-cooper-android-auto.html  
-**App:** Bui AA (`com.buiaa.bridge`, v1.1.25) by The Pixel Jockey
+**App:** Bui AA (`com.buiaa.bridge`, v1.1.26) by The Pixel Jockey
 
 ## Direct Answer
 
 Yes — you can run full **Wireless Android Auto** (Google Maps, Waze, Spotify, YouTube Music, Google Assistant/Gemini) on a **2019–2024 MINI Cooper, Cooper S, Cooper SE Electric, Convertible, Clubman, or Countryman** without installing an MMI retrofit box or buying a USB CarPlay dongle.
 
-If your 2019–2024 MINI has factory wireless Apple CarPlay (the **EntryEVO** infotainment system), the **Bui AA** Android app bridges Android Auto from your phone's built-in Android Auto Head Unit Server directly to the MINI's factory wireless CarPlay receiver — 100% in software.
+If your 2019–2024 MINI has factory wireless Apple CarPlay (the **EntryEVO** infotainment system), the **Bui AA** Android app bridges Android Auto from your phone's built-in Android Auto Head Unit Server directly to the MINI's factory wireless display — 100% in software.
 
 ## Which MINI Coopers Are Supported?
 
@@ -17,7 +17,7 @@ If your 2019–2024 MINI has factory wireless Apple CarPlay (the **EntryEVO** in
 - **MINI Cooper & Cooper S 5-Door Hardtop (F55):** 2019–2024 (with factory wireless CarPlay / EntryEVO)
 - **MINI Convertible (F57):** 2019–2024 (with factory wireless CarPlay / EntryEVO)
 - **MINI Clubman (F54):** 2019–2024 (with factory wireless CarPlay / EntryEVO)
-- **MINI Countryman (F60, incl. SE PHEV & JCW):** 2019–2024 (including 6.5" split-screen `711x480` and 8.8" displays)
+- **MINI Countryman (F60, incl. SE PHEV & JCW):** 2019–2024 (including 6.5" split-screen and 8.8" displays)
 - **Not needed on 2025+ MINI (F66 / J01 / U25):** MINI Operating System 9 includes native Android Auto from the factory.
 - **Not supported on <=2018 MINIs without wireless CarPlay:** Requires an MMI box or hardware retrofit.
 
@@ -30,7 +30,7 @@ If **Apple CarPlay** appears as an option, your MINI is compatible with Bui AA.
 
 | Method | Hardware Required | Dash Removal | Google Maps & Waze | Audio Quality | Cost |
 |---|---|---|---|---|---|
-| **Bui AA (Android App)** | None | No | Yes (Wireless AA) | 48 kHz Stereo AAC-LC | Free Preview through Dec 31, 2026 |
+| **Bui AA (Android App)** | None | No | Yes (Wireless AA) | 48 kHz Stereo Hi-Fi Audio | Free Preview through Dec 31, 2026 |
 | **MMI Retrofit Box** | Box + wiring harness | Yes (1–3 hrs) | Yes | Often AUX-routed | $280–$650+ |
 | **CarPlay-to-AA USB Dongle** | External USB adapter | No | Yes | Varies | $60–$180 |
 | **AAIdrive** | None | No | No (Media/Notifications only) | Standard Bluetooth | Free |
@@ -42,7 +42,7 @@ If **Apple CarPlay** appears as an option, your MINI is compatible with Bui AA.
 - Instrument cluster / HUD Now Playing track metadata
 - Automatic backup camera, parking sensor, and FM radio switching
 - Phone 5G/LTE mobile data remains active while connected to the MINI's local Wi-Fi
-- 100% local on-device processing (zero telemetry, zero ads, zero cloud accounts)
+- 100% local on-device processing (zero telemetry, zero ads, zero cloud accounts, encrypted `.builog` support diagnostics)
 
 ## Download
 

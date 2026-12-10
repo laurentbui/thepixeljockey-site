@@ -54,8 +54,8 @@
         "applicationCategory": "MapsAndNavigationApplication",
         "applicationSubCategory": "Automotive Infotainment Bridge",
         "operatingSystem": "Android 10 or higher",
-        "softwareVersion": "1.1.25",
-        "dateModified": "2026-12-09",
+        "softwareVersion": "1.1.26",
+        "dateModified": "2026-12-10",
         "url": "https://thepixeljockey.cloud/",
         "downloadUrl": "https://play.google.com/store/apps/details?id=com.buiaa.bridge",
         "installUrl": "https://play.google.com/store/apps/details?id=com.buiaa.bridge",
@@ -79,11 +79,11 @@
           "Wireless Android Auto on 2019–2024 MINI Cooper EntryEVO displays with factory wireless CarPlay",
           "Zero extra hardware — no MMI box, no USB CarPlay dongle, no dashboard teardown",
           "Direct vehicle Wi-Fi projection while keeping phone 5G/LTE cellular data active",
-          "Hardware H.264 video up to 1080p including 6.5-inch split-screen and 8.8-inch displays",
-          "48 kHz stereo AAC-LC audio with live Music/Voice mixer and ducking",
+          "Hardware-accelerated video up to 1080p including 6.5-inch split-screen and 8.8-inch displays",
+          "48 kHz stereo Hi-Fi audio with live Music/Voice mixer (up to 300% voice boost) and ducking",
           "Full touchscreen, iDrive rotary knob, steering-wheel controls, HUD metadata, and reverse camera handoff",
           "Battery and video frame-rate modes (Balanced 20 fps, Battery Saver 15 fps, Quality 30 fps)",
-          "100% local execution with zero analytics, zero ads, and zero cloud accounts"
+          "100% local execution with zero analytics, zero ads, zero cloud accounts, and encrypted diagnostic logs"
         ]
       },
       {
@@ -166,7 +166,7 @@
             "name": "Will Bui AA disconnect my phone's 5G or LTE mobile internet?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Bui AA joins your MINI's direct CarPlay Wi-Fi using Android's peer-to-peer WifiNetworkSpecifier API, so projection runs over local Wi-Fi while your phone keeps 5G/LTE cellular data active for Google Maps, Waze, Spotify, YouTube Music, and Google Assistant/Gemini."
+              "text": "No. Bui AA joins your MINI's direct local Wi-Fi for display projection while your phone keeps 5G/LTE cellular data active for Google Maps, Waze, Spotify, YouTube Music, and Google Assistant/Gemini."
             }
           }
         ]
@@ -201,7 +201,7 @@
         <div class="hero-grid">
           <img class="hero-icon" src="/assets/bui-aa-icon.png" alt="Bui AA App Icon" />
           <div>
-            <span class="pill">v1.1.25 &middot; Free Preview Active through Dec 31, 2026</span>
+            <span class="pill">v1.1.26 &middot; Free Preview Active through Dec 31, 2026</span>
             <h1>Wireless Android Auto for MINI Cooper (2019&ndash;2024)</h1>
             <p>
               Run full <strong>Wireless Android Auto</strong> — Google Maps, Waze, Spotify, YouTube Music, and Gemini —
@@ -327,7 +327,7 @@
               <td><strong>None (100% phone app)</strong></td>
               <td><strong>No</strong></td>
               <td><span class="status-pill status-yes">Yes &middot; Wireless</span></td>
-              <td>48 kHz Stereo AAC-LC</td>
+              <td>48 kHz Stereo Hi-Fi</td>
               <td><strong>Free Preview</strong> (through Dec 31, 2026)</td>
             </tr>
             <tr>
@@ -370,8 +370,8 @@
           <p>Handles the Bluetooth handshake and joins your MINI's direct CarPlay Wi-Fi while keeping your phone's 5G/LTE cellular internet active for Google Maps, Waze, Spotify, and voice.</p>
         </article>
         <article class="card">
-          <h3>48 kHz Stereo AAC-LC &amp; Audio Mixer</h3>
-          <p>Streams crisp 256 kbps stereo AAC-LC music (with automatic OPUS fallback), roof-mic voice passthrough, live Music &amp; Voice/Navigation sliders with ducking, and Auto Call Loudspeaker.</p>
+          <h3>48 kHz Stereo Hi-Fi &amp; Audio Mixer</h3>
+          <p>Streams crisp 48 kHz stereo Hi-Fi music with on-demand car audio (no FM radio hijack), roof-mic voice passthrough, live Music &amp; Voice/Navigation sliders (up to 300% voice boost) with ducking, and Auto Call Loudspeaker.</p>
         </article>
         <article class="card">
           <h3>Touch, Rotary Knob &amp; Steering Controls</h3>
@@ -379,15 +379,15 @@
         </article>
         <article class="card">
           <h3>Split-Screen, 6.5&Prime;, 8.8&Prime; &amp; Battery Modes</h3>
-          <p>Adapts from F60 split-screen (<code>711&times;480</code>) and widescreen (<code>1180&times;480</code>) up to 1080p displays, with <strong>Balanced (20 fps)</strong>, <strong>Battery Saver (15 fps + 720p cap)</strong>, and <strong>Quality (30 fps)</strong> power profiles.</p>
+          <p>Adapts seamlessly from 6.5&Prime; split-screen and 8.8&Prime; widescreen up to 1080p factory displays, with <strong>Balanced (20 fps)</strong>, <strong>Battery Saver (15 fps + 720p cap)</strong>, and <strong>Quality (30 fps)</strong> power profiles.</p>
         </article>
         <article class="card">
           <h3>Automatic Reconnect &amp; Reverse Camera</h3>
           <p>Uses Android's Companion Device auto-wake so your MINI reconnects automatically when you get in — and resumes cleanly after backup camera, parking sensors, and car alerts.</p>
         </article>
         <article class="card">
-          <h3>100% Local &amp; Private</h3>
-          <p>Zero analytics, zero ads, zero tracking, and zero cloud servers. Paired vehicle settings stay strictly on-device and are excluded from cloud backup.</p>
+          <h3>100% Local, Private &amp; Encrypted</h3>
+          <p>Zero analytics, zero ads, zero tracking, and zero cloud servers. Paired vehicle settings stay strictly on-device, and optional support logs are end-to-end encrypted (<code>.builog</code>).</p>
         </article>
       </div>
     </section>
@@ -411,7 +411,7 @@
         <div class="card">
           <span class="badge-num">3</span>
           <h3>Start Android Auto Head Unit Server (Steps 5&ndash;6)</h3>
-          <p>Unlock Android Auto Developer Mode (tap <em>Version</em> 10&times; once) and tap <strong>&vellip; &rarr; Start head unit server</strong> on port <code>5277</code>.</p>
+          <p>Unlock Android Auto Developer Mode (tap <em>Version</em> 10&times; once) and tap <strong>&vellip; &rarr; Start head unit server</strong>.</p>
         </div>
         <div class="card">
           <span class="badge-num">4</span>
@@ -453,7 +453,7 @@
       <details>
         <summary>Will Bui AA disconnect my phone's 5G or LTE mobile internet?</summary>
         <p>
-          No. Bui AA joins your MINI's direct CarPlay Wi-Fi using Android's peer-to-peer <code>WifiNetworkSpecifier</code> API, so projection runs over local Wi-Fi while your phone keeps 5G/LTE cellular data active for Google Maps, Waze, Spotify, YouTube Music, and Google Assistant/Gemini.
+          No. Bui AA joins your MINI's direct local Wi-Fi for display projection while your phone keeps 5G/LTE cellular data active for Google Maps, Waze, Spotify, YouTube Music, and Google Assistant/Gemini.
         </p>
       </details>
     </section>
@@ -461,15 +461,15 @@
     <section aria-labelledby="latest-heading">
       <div class="card">
         <div class="release-header">
-          <span class="ver-badge">Latest &middot; v1.1.25</span>
-          <span class="release-date">December 9, 2026</span>
+          <span class="ver-badge">Latest &middot; v1.1.26</span>
+          <span class="release-date">December 10, 2026</span>
         </div>
-        <h2 id="latest-heading" style="margin: 0 0 8px; font-size: 1.35rem;">What's New in v1.1.25 — Instant Video Recovery, Static-Screen &amp; Pairing Fixes</h2>
+        <h2 id="latest-heading" style="margin: 0 0 8px; font-size: 1.35rem;">What's New in v1.1.26 — Encrypted Diagnostic Logs &amp; Privacy Hardening</h2>
         <p style="margin-bottom: 14px;">
-          Eliminates false video stall restarts when waking from a static Android Auto screen, replaces 60-second video freezes after queue overflow with an instant <strong>NATIVE &rarr; PROJECTED</strong> IDR recovery pulse, and prevents premature Bluetooth pairing popups during normal MINI/BMW EntryEVO initial pairing &mdash; building on v1.1.24&rsquo;s Exit button fix &amp; 300% voice boost and v1.1.23&rsquo;s on-demand car audio.
+          Shared diagnostic logs are now end-to-end encrypted (<code>.builog</code>) so only Bui AA Support can read them, internal log archives move strictly into private app storage with automatic legacy cleanup, and Settings &amp; Diagnostics now shows a clean Connection Status milestone view &mdash; building on v1.1.25&rsquo;s instant video recovery &amp; static-screen fix, v1.1.24&rsquo;s Exit button fix &amp; 300% voice boost, and v1.1.23&rsquo;s on-demand car audio.
         </p>
         <div class="cta-row" style="margin-top: 0;">
-          <a class="btn btn-primary" href="/changelog.html">View Full Changelog (v1.0.8 &ndash; v1.1.25)</a>
+          <a class="btn btn-primary" href="/changelog.html">View Full Changelog (v1.0.8 &ndash; v1.1.26)</a>
         </div>
       </div>
     </section>
@@ -478,7 +478,7 @@
       <div class="card-tonal">
         <h2 id="preview-heading" style="margin-top:0;">Free Preview &amp; Pricing Transparency</h2>
         <p style="margin-bottom:14px;">
-          Bui AA (currently <strong>v1.1.25</strong>) is distributed as a <strong>Free Preview active through December 31, 2026</strong> (UTC).
+          Bui AA (currently <strong>v1.1.26</strong>) is distributed as a <strong>Free Preview active through December 31, 2026</strong> (UTC).
           Starting January 1, 2027, this preview version will prompt you to update on Google Play to the full release,
           which will offer a clean one-time in-app purchase unlock via Google Play Billing so you keep the same app
           installation and settings.

@@ -4,10 +4,10 @@
 - **Package ID:** `com.buiaa.bridge`
 - **Developer:** The Pixel Jockey (`https://thepixeljockey.cloud`, `thepixeljockey@proton.me`)
 - **Platform:** Android 10 (API 29) through Android 16/17 (targetSdk 36)
-- **Latest Release:** v1.1.25 (versionCode 40, December 9, 2026)
+- **Latest Release:** v1.1.26 (versionCode 41, December 10, 2026)
 - **Google Play URL:** https://play.google.com/store/apps/details?id=com.buiaa.bridge
 - **Pricing:** Free Preview active through December 31, 2026 (UTC). Starting January 1, 2027, an update with an optional one-time in-app purchase unlock via Google Play Billing will be available.
-- **Privacy:** 100% local on-device execution. Zero telemetry, zero analytics, zero ads, zero cloud accounts.
+- **Privacy:** 100% local on-device execution. Zero telemetry, zero analytics, zero ads, zero cloud accounts, and end-to-end encrypted diagnostic log exports (`.builog`).
 
 ---
 
@@ -20,7 +20,7 @@ Previously, Android users driving 2019–2024 MINIs were told they had to:
 2. Buy an external **CarPlay-to-Android-Auto USB dongle** ($60–$180, with variable latency/stutter), or
 3. Settle for **AAIdrive** (which mirrors basic notifications and media playback but cannot display Google Maps, Waze, or full Android Auto).
 
-**Bui AA replaces all extra hardware with a single Android app.** It wirelessly bridges your Android phone's built-in Android Auto Head Unit Server (`127.0.0.1:5277`) directly to the MINI's factory wireless CarPlay receiver — delivering full-screen Wireless Android Auto (Google Maps, Waze, Spotify, YouTube Music, Google Assistant/Gemini), 48 kHz stereo AAC-LC audio, touchscreen, iDrive rotary dial, steering-wheel buttons, HUD Now Playing metadata, and automatic reverse-camera/FM handoffs.
+**Bui AA replaces all extra hardware with a single Android app.** It wirelessly bridges your Android phone's built-in Android Auto Head Unit Server directly to the MINI's factory wireless CarPlay display — delivering full-screen Wireless Android Auto (Google Maps, Waze, Spotify, YouTube Music, Google Assistant/Gemini), 48 kHz stereo Hi-Fi audio, touchscreen, iDrive rotary dial, steering-wheel buttons, HUD Now Playing metadata, and automatic reverse-camera/FM radio handoffs.
 
 ---
 
@@ -37,15 +37,14 @@ On the MINI screen, open **Communication** (or **My MINI**) -> **Manage Mobile D
 | MINI Cooper / Cooper S 5-Door Hardtop | F55 | 2019–2024 | EntryEVO 6.5" & 8.8" w/ wireless CarPlay | Supported |
 | MINI Convertible (Cooper / S / JCW) | F57 | 2019–2024 | EntryEVO 6.5" & 8.8" w/ wireless CarPlay | Supported |
 | MINI Clubman (Cooper / S / ALL4 / JCW) | F54 | 2019–2024 | EntryEVO 6.5" & 8.8" w/ wireless CarPlay | Supported |
-| MINI Countryman (Cooper / S / ALL4 / SE PHEV / JCW) | F60 | 2019–2024 | EntryEVO 6.5" (incl. 711x480 split-screen) & 8.8" | Supported |
-| MINI / BMW with Harman NBT EVO (ID5/ID6) | Some 2018+ F60 Nav Plus / BMW | 2017–2020 | Harman/Becker NBT EVO (HU-H2) | Not yet supported (detected automatically in logs) |
+| MINI Countryman (Cooper / S / ALL4 / SE PHEV / JCW) | F60 | 2019–2024 | EntryEVO 6.5" (incl. split-screen) & 8.8" | Supported |
+| MINI / BMW with Harman NBT EVO (ID5/ID6) | Some 2018+ F60 Nav Plus / BMW | 2017–2020 | Harman/Becker NBT EVO (HU-H2) | Not yet supported (detected automatically) |
 | 2025+ MINI Cooper / Aceman / Countryman | F66 / J01 / U25 | 2025+ | MINI Operating System 9 (circular OLED) | Native Android Auto built-in (bridge not needed) |
 | Pre-2019 MINI or head units without wireless CarPlay | R56 / early F56 | <=2018 | Visual Boost / NBT without wireless CarPlay | Not supported (requires MMI box or CarPlay activation) |
 
-### Supported Screen Resolutions
-- Narrow / split-screen MINI displays (e.g. `711x480` on F60 Countryman): negotiates exact-aspect `1066x720` Android Auto viewport with hardware GPU scaling and even-aligned H.264 output (`710x480`).
-- Standard 8.8" EntryEVO widescreen (`1180x480`): native GPU-cropped 1280x720 -> 1180x480 hardware H.264 pipeline.
-- High-resolution & ultrawide displays (`1440x540`, `1920x720`, `1920x1080`): adaptive 1080p Android Auto viewport with H.264 Level 4 encoding.
+### Supported Displays
+- 6.5-inch & split-screen MINI displays (including F60 Countryman split-screen): automatic exact-aspect scaling with sharp, full-frame Android Auto layout.
+- 8.8-inch EntryEVO widescreen and higher-resolution / ultrawide factory displays up to 1080p: adaptive high-resolution hardware-accelerated projection.
 
 ---
 
@@ -56,26 +55,27 @@ On the MINI screen, open **Communication** (or **My MINI**) -> **Manage Mobile D
 | Extra Hardware Needed | None (phone app only) | Hardware module + harness | External USB adapter | None |
 | Dashboard Teardown | No | Yes (1–3 hours) | No | No |
 | Full Android Auto (Google Maps / Waze) | Yes (Wireless) | Yes | Yes | No (Notifications/Media only) |
-| Audio Quality | 48 kHz Stereo AAC-LC (256 kbps) + OPUS fallback | Often AUX-routed | Varies | Standard BT |
+| Audio Quality | 48 kHz Stereo Hi-Fi Audio | Often AUX-routed | Varies | Standard BT |
 | Factory iDrive Rotary Dial & Steering Controls | Full native support | Supported | Partial / varies | BMW Apps only |
 | Backup Camera & FM Radio Switching | Automatic handoff & resume | Supported | Sometimes manual | Native |
 | Typical Cost | Free Preview (through Dec 31, 2026) | $280–$650+ | $60–$180 | Free |
 
 ---
 
-## 4. Key Technical Architecture & Features
+## 4. Key Features
 
-- **Bluetooth + Direct Wi-Fi (5G/LTE Kept Active):** Completes the wireless accessory handshake over Bluetooth, obtains the vehicle's private 5 GHz Wi-Fi credentials, and binds projection traffic via Android's `WifiNetworkSpecifier` API so cellular 5G/LTE remains fully active for maps, streaming music, and voice.
-- **Hardware Video Pipeline:** Decodes Android Auto H.264 output from localhost Head Unit Server (`127.0.0.1:5277`), crops/scales on GPU (`EGL`/`GLES`), and hardware-encodes H.264 tailored to the exact car screen geometry with automatic stall recovery.
-- **48 kHz Stereo AAC-LC Audio + Live Mixer:** Streams 256 kbps 48 kHz stereo AAC-LC over CarPlay `102:media` with RTCP clock sync, zero-allocation PCM ring buffer, click-free edge fades, and automatic mono OPUS fallback. Includes live Music (0–100%), Voice/Navigation (0–150% boost), and Music Ducking sliders plus Auto Call Loudspeaker.
-- **Native Vehicle Controls & Integration:** Full touchscreen, iDrive rotary dial (spin, directional nudge, center press, Back, Maps zoom), dynamic HID parsing for steering-wheel Next/Prev/Play/Phone buttons, vehicle HUD/main-menu Now Playing metadata, clean FM radio `MainAudio` handoffs, and reverse-camera / parking-alert screen arbitration.
+- **Direct Wireless Connection (5G/LTE Kept Active):** Connects directly to your MINI's wireless display while keeping your phone's 5G/LTE cellular data active for Google Maps, Waze, Spotify, YouTube Music, and Google Assistant/Gemini.
+- **Hardware-Accelerated Video:** Delivers smooth, low-latency Android Auto projection tailored to your MINI's exact screen shape (including split-screen 6.5" and widescreen 8.8"), with automatic recovery and an optional Software Video Encoder compatibility toggle.
+- **48 kHz Stereo Hi-Fi Audio + Live Mixer:** Crisp 48 kHz stereo music playback with on-demand car audio (never hijacks your MINI's FM/DAB radio when auto-play is off), roof-mic voice input, live Music (0–100%), Voice/Navigation (0–300% boost with soft-limiting), and Music Ducking sliders plus Auto Call Loudspeaker.
+- **Native Vehicle Controls & Integration:** Full touchscreen, iDrive rotary dial (spin, directional nudge, center press, Back, Maps zoom), steering-wheel Next/Prev/Play/Phone buttons, vehicle HUD/main-menu Now Playing metadata, clean FM radio switching, and automatic reverse-camera / parking-sensor return.
 - **Battery & Video Modes (Settings):**
-  - `Balanced` (default): 20 fps, native resolution (~33% less GPU/encoder load).
+  - `Balanced` (default): 20 fps, native resolution (~33% less video power).
   - `Battery Saver`: 15 fps, 720p cap on high-res screens, standard Wi-Fi power-save.
-  - `Quality`: 30 fps, native resolution, low-latency Wi-Fi lock.
-  - Automatic screen-pause stops H.264 re-encoding whenever the user switches to the car's native menu or FM radio.
-- **Map & UI Night Mode (v1.1.19+):** Forwards the vehicle's CarPlay night sensor (or falls back to the phone's Dark Mode) to Android Auto so Waze & Google Maps launch in Dark Mode automatically, with a live Auto / Always Dark / Always Light selector in Settings.
-- **Zero-Touch Auto-Reconnect:** Uses Android Companion Device presence APIs (`BuiCompanionService`) + persistent Standby foreground service + automatic post-join Bluetooth recovery (v1.1.16) if a slow Wi-Fi join causes the car's BT session to time out.
+  - `Quality`: 30 fps, native resolution, maximum smoothness.
+  - Automatically pauses video encoding whenever you switch away to your MINI's native menu or FM radio.
+- **Map & UI Night Mode:** Automatically follows your car's night sensor or phone Dark Mode so Waze & Google Maps launch in the right theme, with a live Auto / Always Dark / Always Light selector in Settings.
+- **Zero-Touch Auto-Reconnect:** Uses Android Companion Device auto-wake + persistent Standby mode so your MINI reconnects automatically every time you get in.
+- **End-to-End Encrypted Diagnostic Logs (v1.1.26+):** All shared support logs are encrypted (`.builog`) so only Bui AA Support can open them, and internal logs stay strictly in private app storage.
 
 ---
 
@@ -96,31 +96,31 @@ On the MINI screen, open **Communication** (or **My MINI**) -> **Manage Mobile D
 
 - **Stays on "Waiting for Projection":** Android Auto Head Unit Server stopped (happens after phone reboot). Restart it via Android Auto Settings -> top-right menu -> Start head unit server; Bui AA detects it within 2 seconds.
 - **Pairing drops after 10–15 seconds:** Turn Wi-Fi ON, turn Mobile Hotspot OFF, and remove any manually saved MINI Wi-Fi network from Android Saved Networks.
-- **Car connects in Bluetooth audio mode instead of CarPlay:** Check Manage Mobile Devices -> select phone -> Apple CarPlay. If Apple CarPlay is not listed, unpair both sides and re-pair via Step 8. Because Android's Bluetooth stack only allows 5 custom 128-bit EIR UUID slots system-wide, users running smartwatch/fitness Bluetooth apps (e.g., Polar Flow, Garmin, Fitbit) should update to Bui AA v1.1.15+ (which registers CarPlay marker UUIDs first) and, if needed, temporarily force-stop those companion apps and toggle Bluetooth off/on before pairing.
-- **Slow Wi-Fi join stalls RTSP or drops back to Bluetooth:** Fixed in v1.1.16 with automatic post-join Bluetooth recovery nudge.
-- **Car shows a black screen for ~10 seconds then "Unable to connect" (`EPERM`):** An active VPN, Samsung Secure Wi-Fi, or VPN-based ad-blocker/firewall (AdGuard, NetGuard, WireGuard, Tailscale, etc.) — especially with "Block connections without VPN" enabled — is blocking Bui AA from binding sockets to the car's local Wi-Fi. Turn it off or exclude Bui AA in Split Tunnel (detected automatically in v1.1.20+).
-- **Car bonds then disconnects after ~5–7 seconds without opening CarPlay:** Typically indicates a **Harman/Becker NBT EVO** head unit (some 2018+ F60 8.8" Navigation Plus and BMW ID5/ID6 units) rather than Magneti Marelli EntryEVO. Bui AA v1.1.19+ detects Harman NBT EVO hardware automatically in the pairing status and diagnostic log.
+- **Car connects in Bluetooth audio mode instead of CarPlay:** Check Manage Mobile Devices -> select phone -> Apple CarPlay. If Apple CarPlay is not listed, unpair both sides and re-pair via Step 8. Because Android has a limited number of simultaneous Bluetooth service slots, users running smartwatch/fitness companion apps (e.g., Polar Flow, Garmin, Fitbit) should update to the latest Bui AA and, if needed, temporarily force-stop those apps and toggle Bluetooth off/on before pairing.
+- **Car shows a black screen for ~10 seconds then "Unable to connect":** An active VPN, Samsung Secure Wi-Fi, or VPN-based ad-blocker/firewall (AdGuard, NetGuard, WireGuard, Tailscale, NordVPN, ProtonVPN, etc.) — especially with "Block connections without VPN" enabled — is blocking Bui AA from reaching the car's local Wi-Fi. Turn it off or exclude Bui AA in Split Tunnel; Bui AA detects this automatically in its interactive Connection Troubleshooter.
+- **Car bonds then disconnects after ~5–7 seconds without opening CarPlay:** Typically indicates a **Harman/Becker NBT EVO** head unit (some 2018+ F60 8.8" Navigation Plus and BMW ID5/ID6 units) rather than Magneti Marelli EntryEVO. Bui AA detects Harman NBT EVO hardware automatically in pairing diagnostics.
 
 ---
 
 ## 7. Recent Version History Highlights
 
-- **v1.1.25 (Build 40, Dec 9, 2026):** Fixed false video stall restarts when waking from a static Android Auto screen, added automatic `VIDEO_FOCUS_NATIVE -> PROJECTED` IDR pulse to eliminate 60-second video freezes after queue overflow / codec recovery (without thrashing healthy codecs while waiting for an IDR), and added an 8-second post-bond Bluetooth reconnect grace window for normal MINI/BMW EntryEVO initial pairing.
-- **v1.1.24 (Build 39, Dec 9, 2026):** Fixed the Android Auto Exit button to return cleanly to the MINI native menu / FM radio instead of a black screen, boosted Voice & Gemini slider up to 300% with smooth soft-limiting, added 1-tap Hide Persistent Notification shortcut + FAQ guide, and improved call speakerphone diagnostics & 1.8 s re-check.
-- **v1.1.23 (Build 38, Dec 9, 2026):** On-demand car audio focus (no longer hijacks MINI FM/DAB radio when Android Auto's "Start music automatically" is off — claims audio only when music, navigation prompts, or Assistant plays and hands audio back on release), clean ignition-off H.264 codec teardown, 4.5 s passive Bluetooth reconnect grace window, and updated 2019–2024 MINI EntryEVO compatibility guidance.
-- **v1.1.22 (Build 37, Dec 9, 2026):** Fixed CarPlay button toggle and Reverse/PDC return via proper CarPlay `modesChanged` transitions, fixed H.264 P-frame drops and added Software Video Encoder (Compatibility) toggle, added legacy Qualcomm decoder fallbacks & clean RTSP `TEARDOWN`, and fixed true 20 fps Balanced frame pacing.
-- **v1.1.21 (Build 36, Dec 8, 2026):** Simplified the Home Pair / Connect button UX (shows Pair Car only when unpaired, switches to Connect / Reconnect once paired so users don't accidentally wipe their saved car, and moves Pair New Car into Settings & Diagnostics).
-- **v1.1.20 (Build 35, Dec 8, 2026):** Added interactive "Having trouble connecting?" live diagnostic checklist popup (VPN, Bluetooth, Wi-Fi, MAC, Unrestricted battery, Head Unit Server, Companion link), instant VPN/firewall `EPERM` fast-fail detection, Android 16/17 `ObservingDevicePresenceRequest` + `onDevicePresenceEvent` Companion Auto-Wake upgrade, and clearer cold-start BT audio recovery guidance.
-- **v1.1.19 (Build 34, Dec 8, 2026):** Fixed backup camera / PDC exit dropping back to the MINI menu (`changeModes(UNBORROW)` reply-flush ordering + settled reclaim), fixed Waze & Google Maps launching in Light Mode with a live Map & UI Night Mode selector (Auto / Always Dark / Always Light), and added automatic Harman NBT EVO head-unit detection & SDP pairing diagnostics.
+- **v1.1.26 (Build 41, Dec 10, 2026):** End-to-end encrypted diagnostic log exports (`.builog`), moved internal log archives strictly to private app storage with automatic cleanup of legacy external logs, and replaced the raw on-screen log viewer with a clean Connection Status milestone view + Copy Summary shortcut.
+- **v1.1.25 (Build 40, Dec 9, 2026):** Fixed false video stall restarts when waking from a static/idle Android Auto screen, eliminated long video freezes after queue overflow / codec recovery with instant fresh keyframe recovery, and added an 8-second post-bond grace window during normal MINI/BMW EntryEVO initial pairing.
+- **v1.1.24 (Build 39, Dec 9, 2026):** Fixed the Android Auto Exit button to return cleanly to the MINI native menu / FM radio instead of a black screen, boosted Voice & Gemini slider up to 300% with smooth soft-limiting, added 1-tap Hide Persistent Notification shortcut + FAQ guide, and improved call speakerphone reliability.
+- **v1.1.23 (Build 38, Dec 9, 2026):** On-demand car audio (no longer hijacks MINI FM/DAB radio when Android Auto's "Start music automatically" is off — claims car audio only when music, navigation prompts, or Assistant plays), cleaner ignition-off video shutdown, smoother Bluetooth reconnect timing, and updated 2019–2024 MINI EntryEVO compatibility guidance.
+- **v1.1.22 (Build 37, Dec 9, 2026):** Fixed CarPlay button toggle and Reverse/PDC camera return, fixed garbled/green video and added a Software Video Encoder (Compatibility) toggle for Pixel 8 Pro and other devices, added legacy device video fallbacks & clean disconnect, and fixed true 20 fps Balanced frame pacing.
+- **v1.1.21 (Build 36, Dec 8, 2026):** Simplified the Home Pair / Connect button UX (shows Pair Car only when unpaired, switches to Connect / Reconnect once paired so users don't accidentally erase their saved car).
+- **v1.1.20 (Build 35, Dec 8, 2026):** Added interactive "Having trouble connecting?" live diagnostic checklist popup with 1-tap fix buttons, instant VPN/firewall block fast-fail detection, Android 16/17 Companion Auto-Wake upgrade, and clearer cold-start Bluetooth audio recovery guidance.
+- **v1.1.19 (Build 34, Dec 8, 2026):** Fixed backup camera / PDC exit dropping back to the MINI menu, fixed Waze & Google Maps launching in Light Mode with a live Map & UI Night Mode selector (Auto / Always Dark / Always Light), and added automatic Harman NBT EVO head-unit detection.
 - **v1.1.18 (Build 33, Dec 7, 2026):** Added Step 7 (Allow Background Usage) to the Setup Guide with a live Unrestricted battery check and explicit instructions to click on the words "Allow background usage" -> Unrestricted.
-- **v1.1.16 (Build 31, Dec 7, 2026):** Automatic Bluetooth recovery nudge when CarPlay BT closes during a slow Wi-Fi join; always logs BT close timestamps and received byte totals.
-- **v1.1.15 (Build 30, Dec 7, 2026):** Prioritized CarPlay marker UUIDs ahead of Wireless iAP to win Android's 5-slot custom EIR table; added bounded raw-hex Bluetooth iAP2 link diagnostics.
-- **v1.1.14 (Build 29, Dec 7, 2026):** Battery & Video Modes (Balanced 20 fps / Battery Saver 15 fps / Quality 30 fps), fixed Head Unit Server wait CPU spin loop, smart screen-pause on native menu/radio, reduced TLS/AAP memory churn, first-launch What's New popup.
-- **v1.1.13 (Build 28, Dec 6, 2026):** Black-screen freeze watchdog & auto-recovery, steering-wheel voice button audio fix, EntryEVO startup display reclaim fix, Stereo AAC retry.
+- **v1.1.16 (Build 31, Dec 7, 2026):** Automatic Bluetooth recovery when a slow Wi-Fi join causes the car's Bluetooth session to time out.
+- **v1.1.15 (Build 30, Dec 7, 2026):** Prioritized wireless CarPlay Bluetooth discovery so Bui AA stays advertised reliably alongside smartwatch/fitness companion apps.
+- **v1.1.14 (Build 29, Dec 7, 2026):** Battery & Video Modes (Balanced 20 fps / Battery Saver 15 fps / Quality 30 fps), fixed waiting-screen CPU usage, smart screen-pause on native menu/radio, lower memory/CPU overhead, and first-launch What's New popup.
+- **v1.1.13 (Build 28, Dec 6, 2026):** Black-screen freeze auto-recovery, steering-wheel voice button audio fix, startup display reclaim fix, and Stereo Hi-Fi audio resilience.
 - **v1.1.12 (Build 27, Dec 6, 2026):** Clean FM radio switching and Spotify/media auto-resume fixes.
-- **v1.1.10–v1.1.11 (Builds 25–26, Dec 5, 2026):** Car popup/reverse overlay `changeModes` arbitration fix and native 1080p ultrawide support.
-- **v1.1.9 (Build 24, Dec 5, 2026):** Narrow/split-screen MINI display fix (`711x480` on F60 Countryman).
-- **v1.1.7 (Build 22, Dec 4, 2026):** True 48 kHz stereo AAC-LC audio, car HUD Now Playing metadata, reverse camera auto-resume, dynamic steering-wheel HID controls.
+- **v1.1.10–v1.1.11 (Builds 25–26, Dec 5, 2026):** Car popup/reverse overlay handling fix and native 1080p ultrawide support.
+- **v1.1.9 (Build 24, Dec 5, 2026):** Narrow/split-screen MINI display fix (F60 Countryman 6.5" split-screen).
+- **v1.1.7 (Build 22, Dec 4, 2026):** True 48 kHz stereo Hi-Fi audio, car HUD Now Playing metadata, reverse camera auto-resume, and steering-wheel controls.
 
 ---
 

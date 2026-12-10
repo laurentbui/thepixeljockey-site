@@ -1,6 +1,6 @@
 # Bui AA Setup & Troubleshooting Guide (MINI Cooper EntryEVO)
 
-**Last updated:** December 9, 2026 (Bui AA v1.1.25)  
+**Last updated:** December 10, 2026 (Bui AA v1.1.26)  
 **Canonical page:** https://thepixeljockey.cloud/support.html
 
 ## 8-Step First-Time Setup (~2 Minutes)
@@ -19,7 +19,7 @@
 ### Pairing starts, then fails or drops after 10–15 seconds
 - Confirm Wi-Fi is turned ON on your phone.
 - Turn OFF Mobile Hotspot / tethering.
-- Remove any manually saved MINI Wi-Fi SSID from Android Saved Wi-Fi Networks.
+- Remove any manually saved MINI Wi-Fi network from Android Saved Wi-Fi Networks.
 - If this occurs right after an Android OS update, reboot the phone and restart Head Unit Server.
 
 ### Screen stays on "Waiting for Projection"
@@ -28,26 +28,26 @@
 
 ### MINI connects in Bluetooth audio mode instead of CarPlay
 - On the MINI, open Manage Mobile Devices -> select your phone -> switch to Apple CarPlay.
-- If Apple CarPlay is not listed, delete the pairing on BOTH phone and MINI, update to Bui AA v1.1.15+, and re-pair via Step 8.
-- Smartwatch/fitness app tip: Android's Bluetooth stack only allows 5 custom 128-bit EIR UUID slots system-wide. If you use companion apps like Polar Flow, Garmin, or Fitbit, temporarily force-stop them and toggle Bluetooth OFF -> ON once before pairing so CarPlay stays advertised.
+- If Apple CarPlay is not listed, delete the pairing on BOTH phone and MINI, update to the latest Bui AA, and re-pair via Step 8.
+- Smartwatch/fitness app tip: Android has a limited number of simultaneous Bluetooth service slots system-wide. If you use companion apps like Polar Flow, Garmin, or Fitbit, temporarily force-stop them and toggle Bluetooth OFF -> ON once before pairing so CarPlay stays advertised.
 
 ### Battery usage & frame-rate modes
 - Open Settings & Diagnostics -> Battery & Video Mode:
-  - **Balanced (20 fps, default):** ~33% less GPU/encoder load at native resolution.
+  - **Balanced (20 fps, default):** ~33% less video power at native resolution.
   - **Battery Saver (15 fps):** 720p cap on high-res displays + Wi-Fi power-save.
   - **Quality (30 fps):** Full 30 fps native resolution.
-- Bui AA automatically pauses H.264 re-encoding when you switch away to the MINI's native menu or FM radio.
+- Bui AA automatically pauses video encoding when you switch away to the MINI's native menu or FM radio.
 
-### Black screen for ~10 seconds then "Unable to connect" (VPN / EPERM)
+### Black screen for ~10 seconds then "Unable to connect" (VPN / Firewall Block)
 - Turn OFF any active VPN, Samsung Secure Wi-Fi, or VPN-based ad-blocker/firewall (AdGuard, NetGuard, RethinkDNS, WireGuard, Tailscale, etc.), and turn OFF **"Block connections without VPN"** in Android VPN settings — or exclude Bui AA in your VPN's Split Tunnel list.
-- Bui AA v1.1.20+ detects `EPERM` automatically and opens a "Having trouble connecting?" interactive diagnostic checklist with 1-tap fix buttons.
+- Bui AA detects this automatically and opens a "Having trouble connecting?" interactive diagnostic checklist with 1-tap fix buttons.
 
 ### Car pairs, then disconnects after ~5–7 seconds without opening CarPlay
 - If your vehicle bonds and drops Bluetooth 5–7 seconds later without opening CarPlay, it likely uses a **Harman/Becker NBT EVO** head unit (found on some 2018+ F60 Countryman 8.8" Navigation Plus and BMW ID5/ID6 vehicles) rather than Magneti Marelli EntryEVO.
-- Bui AA v1.1.19+ automatically detects Harman NBT EVO hardware in pairing status and diagnostic logs.
+- Bui AA automatically detects Harman NBT EVO hardware in pairing diagnostics.
 
 ### Waze or Google Maps opens in Light Mode instead of Dark Mode
-- Update to Bui AA v1.1.19+ and check **Settings & Diagnostics -> Map & UI Night Mode** (**Auto**, **Always Dark**, or **Always Light** — updates live while driving).
+- Check **Settings & Diagnostics -> Map & UI Night Mode** (**Auto**, **Always Dark**, or **Always Light** — updates live while driving).
 
-### Support & Logs
-- Tap **Share Log** in Bui AA to email your diagnostic report (Wi-Fi passwords excluded) to `thepixeljockey@proton.me`.
+### Support & Encrypted Diagnostic Logs
+- Tap **Share Log** (or **Share Encrypted Diagnostic Log** in Settings & Diagnostics) in Bui AA to email your end-to-end encrypted `.builog` file (Wi-Fi passwords excluded, readable only by Bui AA Support) to `thepixeljockey@proton.me`.
