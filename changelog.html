@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bui AA Changelog — MINI Cooper Wireless Android Auto Releases | The Pixel Jockey</title>
-  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), Wireless Android Auto for 2019–2024 MINI Coopers, from v1.0.8 through v1.1.26." />
+  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), Wireless Android Auto for 2019–2024 MINI Coopers, from v1.0.8 through v1.1.27." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://thepixeljockey.cloud/changelog.html" />
   <link rel="alternate" type="text/markdown" title="Bui AA Full LLM Documentation" href="https://thepixeljockey.cloud/llms-full.txt" />
   <meta property="og:title" content="Bui AA Changelog — MINI Cooper Wireless Android Auto Releases" />
-  <meta property="og:description" content="Full version history for Bui AA (v1.0.8 through v1.1.26) including instant video recovery, static-screen watchdog fix, Android Auto Exit button fix, 300% voice boost, on-demand car audio, Reverse/PDC return fixes, Software Video Encoder compatibility, Connection Troubleshooter, VPN detection, Waze/Maps Night Mode, and 48 kHz stereo Hi-Fi audio." />
+  <meta property="og:description" content="Full version history for Bui AA (v1.0.8 through v1.1.27) including BMW / Harman NBT EVO Pairing (Beta), resilient drive keepalive, instant video recovery, static-screen watchdog fix, Android Auto Exit button fix, 300% voice boost, on-demand car audio, Reverse/PDC return fixes, Software Video Encoder compatibility, Connection Troubleshooter, VPN detection, Waze/Maps Night Mode, and 48 kHz stereo Hi-Fi audio." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://thepixeljockey.cloud/changelog.html" />
   <meta property="og:image" content="https://thepixeljockey.cloud/assets/og-card.png" />
@@ -51,15 +51,29 @@
     <div class="page-banner">
       <h1>Release Changelog</h1>
       <div class="page-meta">
-        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.26</strong> (Dec 10, 2026)
+        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.27</strong> (Dec 11, 2026)
       </div>
     </div>
 
     <div class="release-list">
 
-      <article class="release-card latest" id="v1-1-26">
+      <article class="release-card latest" id="v1-1-27">
         <div class="release-header">
-          <span class="ver-badge">v1.1.26 &middot; Latest</span>
+          <span class="ver-badge">v1.1.27 &middot; Latest</span>
+          <span class="release-date">December 11, 2026 &middot; Build 42</span>
+        </div>
+        <h2 class="release-title">BMW / Harman NBT EVO Pairing (Beta) &amp; Connection Stability</h2>
+        <ul>
+          <li><strong>BMW / Harman NBT EVO Pairing (Beta):</strong> Added a 1-tap <em>Pair BMW / Harman NBT EVO (Beta)</em> button in Settings &amp; Diagnostics for BMW ID5/ID6 and 2018 MINI Harman NBT EVO head units, arming discoverable Telephone-first pairing and starting wireless projection automatically after bonding.</li>
+          <li><strong>Resilient Active-Drive Connections:</strong> Tolerates a brief transient Wi-Fi or head-unit timeout without dropping an active drive, and cleans up disconnected sessions instantaneously.</li>
+          <li><strong>Startup Screen-Takeover Fix:</strong> Automatically reclaims the car display if the head unit briefly bounces back to its native menu right as live video starts.</li>
+          <li><strong>Smoother Cold-Start Reconnects:</strong> Gives your car a brief passive grace window on app launch and closes non-projection Bluetooth wakes cleanly before showing a Bluetooth audio warning.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-26">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.26</span>
           <span class="release-date">December 10, 2026 &middot; Build 41</span>
         </div>
         <h2 class="release-title">Diagnostics &amp; Stability Improvements</h2>
