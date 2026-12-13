@@ -1,8 +1,8 @@
 # How to Get Wireless Android Auto on a 2019–2024 MINI Cooper Without an MMI Box or USB Dongle
 
-**Last updated:** December 10, 2026  
+**Last updated:** December 12, 2026  
 **Source:** https://thepixeljockey.cloud/mini-cooper-android-auto.html  
-**App:** Bui AA (`com.buiaa.bridge`, v1.1.28) by The Pixel Jockey
+**App:** Bui AA (`com.buiaa.bridge`, v1.1.29) by The Pixel Jockey
 
 ## Direct Answer
 
