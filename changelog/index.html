@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bui AA Changelog — MINI Cooper Wireless Android Auto Releases | The Pixel Jockey</title>
-  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), Wireless Android Auto for 2019–2024 MINI Coopers, from v1.0.8 through v1.1.30." />
+  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), Wireless Android Auto for 2019–2024 MINI Coopers, from v1.0.8 through v1.1.31." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://thepixeljockey.cloud/changelog.html" />
   <link rel="alternate" type="text/markdown" title="Bui AA Full LLM Documentation" href="https://thepixeljockey.cloud/llms-full.txt" />
   <meta property="og:title" content="Bui AA Changelog — MINI Cooper Wireless Android Auto Releases" />
-  <meta property="og:description" content="Full version history for Bui AA (v1.0.8 through v1.1.30) including independent video recovery watchdog &amp; automatic software encoder fallback, Stereo Hi-Fi packet-retransmit recovery &amp; audio sync fix, small-screen 711×480 layout fix, Car Display Scaling, BMW / Harman NBT EVO Pairing (Beta), resilient drive keepalive, instant video recovery, Android Auto Exit button fix, 300% voice boost, on-demand car audio, Connection Troubleshooter, Waze/Maps Night Mode, and 48 kHz stereo Hi-Fi audio." />
+  <meta property="og:description" content="Full version history for Bui AA (v1.0.8 through v1.1.31) including floating pill navigation &amp; dedicated Settings/Diagnostics tabs, comprehensive stability &amp; leak fixes, independent video recovery watchdog &amp; automatic software encoder fallback, Stereo Hi-Fi packet-retransmit recovery &amp; audio sync fix, small-screen 711×480 layout fix, Car Display Scaling, BMW / Harman NBT EVO Pairing (Beta), resilient drive keepalive, instant video recovery, Android Auto Exit button fix, 300% voice boost, on-demand car audio, Connection Troubleshooter, Waze/Maps Night Mode, and 48 kHz stereo Hi-Fi audio." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://thepixeljockey.cloud/changelog.html" />
   <meta property="og:image" content="https://thepixeljockey.cloud/assets/og-card.png" />
@@ -51,15 +51,29 @@
     <div class="page-banner">
       <h1>Release Changelog</h1>
       <div class="page-meta">
-        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.30</strong> (Dec 13, 2026)
+        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.31</strong> (Dec 14, 2026)
       </div>
     </div>
 
     <div class="release-list">
 
-      <article class="release-card latest" id="v1-1-30">
+      <article class="release-card latest" id="v1-1-31">
         <div class="release-header">
-          <span class="ver-badge">v1.1.30 &middot; Latest</span>
+          <span class="ver-badge">v1.1.31 &middot; Latest</span>
+          <span class="release-date">December 14, 2026 &middot; Build 46</span>
+        </div>
+        <h2 class="release-title">Floating Pill Navigation, Dedicated Settings &amp; Stability Pass</h2>
+        <ul>
+          <li><strong>Floating Pill Navigation (4 Tabs):</strong> Redesigned bottom navigation into a sleek floating pill bar with 4 dedicated tabs &mdash; <em>Connect</em>, <em>Settings</em>, <em>Diagnostics</em>, and <em>Help &amp; FAQ</em> &mdash; with smooth edge-to-edge scrolling.</li>
+          <li><strong>Dedicated Settings &amp; Diagnostics:</strong> Grouped Audio/Voice mixer, Auto Call Loudspeaker, Stereo Hi-Fi, Battery &amp; Video Mode, Night Mode, Display Scaling, and Vehicle controls cleanly under <em>Settings</em>, and added a 1-tap <em>Run Connection Check</em> card in <em>Diagnostics</em>.</li>
+          <li><strong>Live Night Mode &amp; Resource Leak Fixes:</strong> Fixed a main-thread network crash when toggling Night Mode while driving, eliminated wake-lock, Wi-Fi-lock, Bluetooth socket, and speakerphone leaks across disconnect/reconnect cycles, and stopped Android 12+ clipboard toast spam in the Setup Wizard.</li>
+          <li><strong>Performance &amp; Protocol Hardening:</strong> Moved diagnostic log writes and encrypted log export off the main thread, reduced per-frame video/audio allocations, and hardened binary plist, protobuf, HID descriptor, TLS handshake, and watchdog recovery handling.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-30">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.30</span>
           <span class="release-date">December 13, 2026 &middot; Build 45</span>
         </div>
         <h2 class="release-title">Independent Video Recovery Watchdog &amp; Auto Encoder Fallback</h2>
