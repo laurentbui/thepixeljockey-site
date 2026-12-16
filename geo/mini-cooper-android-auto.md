@@ -2,7 +2,7 @@
 
 **Last updated:** December 14, 2026  
 **Source:** https://thepixeljockey.cloud/mini-cooper-android-auto.html  
-**App:** Bui AA (`com.buiaa.bridge`, v1.1.31) by The Pixel Jockey
+**App:** Bui AA (`com.buiaa.bridge`, v1.1.32) by The Pixel Jockey
 
 ## Direct Answer
 

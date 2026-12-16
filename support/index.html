@@ -69,6 +69,7 @@
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="/">
@@ -81,18 +82,18 @@
       <nav class="nav" aria-label="Primary">
         <a href="/">Home</a>
         <a href="/mini-cooper-android-auto.html">MINI Compatibility</a>
-        <a class="active" href="/support.html">Setup &amp; Support</a>
+        <a class="active" aria-current="page" href="/support.html">Setup &amp; Support</a>
         <a href="/changelog.html">Changelog</a>
         <a href="/privacy.html">Privacy</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
+  <main id="main-content" class="container">
     <div class="page-banner">
       <h1>Setup &amp; Support</h1>
       <div class="page-meta">
-        Need help with Bui AA? Email <a href="mailto:thepixeljockey@proton.me?subject=Bui%20AA%20Support">thepixeljockey@proton.me</a> &middot; <a href="/changelog.html">See Latest Changelog (v1.1.31)</a>
+        Need help with Bui AA? Email <a href="mailto:thepixeljockey@proton.me?subject=Bui%20AA%20Support">thepixeljockey@proton.me</a> &middot; <a href="/changelog.html">See Latest Changelog (v1.1.32)</a>
       </div>
     </div>
 
@@ -227,11 +228,15 @@
       </details>
 
       <details>
-        <summary>How does phone call audio work while projecting?</summary>
+        <summary>How do phone calls work? Why do calls transfer to my Galaxy Watch, or why are Contacts / Recent calls unavailable?</summary>
         <p>
-          Leave <strong>Auto Call Loudspeaker</strong> enabled in Bui AA to automatically route cellular calls to your
-          phone's speakerphone during projection (while still respecting Bluetooth earbuds or wired headsets).
+          Android isolates cellular call audio away from Android Auto (normally expecting car Bluetooth HFP, which MINI Wireless CarPlay disconnects).
         </p>
+        <ul>
+          <li><strong>Auto Call Loudspeaker:</strong> Leave this ON in Bui AA Settings to request phone speakerphone for calls while still respecting Bluetooth earbuds and wired headsets (v1.1.32+ also recognizes wrist smartwatches).</li>
+          <li><strong>Calls transferring to a Galaxy Watch / Pixel Watch:</strong> Because car HFP is off during CarPlay, your phone may route answered calls to your smartwatch instead. On Samsung, open <em>Settings &rarr; Connections &rarr; Bluetooth &rarr; gear icon next to Galaxy Watch &rarr; turn OFF &ldquo;Calls&rdquo;</em> (or automate with Samsung Modes &amp; Routines while driving).</li>
+          <li><strong>Contacts / Recent calls not available:</strong> In Android Auto&rsquo;s Phone app, check <em>Settings &rarr; Apps &rarr; Android Auto &rarr; Permissions</em> and ensure <strong>Contacts</strong>, <strong>Call logs</strong>, and <strong>Phone</strong> are set to Allow. (Note: the MINI&rsquo;s built-in Telephone menu outside Android Auto is unavailable during CarPlay — use Android Auto&rsquo;s Phone app or voice commands instead.)</li>
+        </ul>
       </details>
 
       <details>
