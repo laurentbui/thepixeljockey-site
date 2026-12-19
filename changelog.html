@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bui AA Changelog — MINI Cooper Wireless Android Auto Releases | The Pixel Jockey</title>
-  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), Wireless Android Auto for 2019–2024 MINI Coopers, from v1.0.8 through v1.1.33." />
+  <meta name="description" content="Complete release history and changelog for Bui AA (com.buiaa.bridge), Wireless Android Auto for 2019–2024 MINI Coopers, from v1.0.8 through v1.1.34." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://thepixeljockey.cloud/changelog.html" />
   <link rel="alternate" type="text/markdown" title="Bui AA Full LLM Documentation" href="https://thepixeljockey.cloud/llms-full.txt" />
   <meta property="og:title" content="Bui AA Changelog — MINI Cooper Wireless Android Auto Releases" />
-  <meta property="og:description" content="Full version history for Bui AA (v1.0.8 through v1.1.33) including the guided OPPO / OnePlus Bluetooth HCI Diagnostic tool, expanded Bluetooth telemetry, BMW / Harman NBT EVO Beta pairing fixes, the new B AA Teal/Mint/Navy WCAG 2.1 redesign, floating pill navigation, independent video recovery watchdog, Stereo Hi-Fi packet-retransmit recovery, Car Display Scaling, and 48 kHz stereo Hi-Fi audio." />
+  <meta property="og:description" content="Full version history for Bui AA (v1.0.8 through v1.1.34) including the BMW Harman NBT EVO T13 CarPlay promotion trigger (Beta), guided OPPO / OnePlus Bluetooth HCI Diagnostic tool, expanded Bluetooth telemetry, the new B AA Teal/Mint/Navy WCAG 2.1 redesign, floating pill navigation, independent video recovery watchdog, Stereo Hi-Fi packet-retransmit recovery, Car Display Scaling, and 48 kHz stereo Hi-Fi audio." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://thepixeljockey.cloud/changelog.html" />
   <meta property="og:image" content="https://thepixeljockey.cloud/assets/og-card.png" />
@@ -52,15 +52,28 @@
     <div class="page-banner">
       <h1>Release Changelog</h1>
       <div class="page-meta">
-        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.33</strong> (Dec 17, 2026)
+        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.34</strong> (Dec 19, 2026)
       </div>
     </div>
 
     <div class="release-list">
 
-      <article class="release-card latest" id="v1-1-33">
+      <article class="release-card latest" id="v1-1-34">
         <div class="release-header">
-          <span class="ver-badge">v1.1.33 &middot; Latest</span>
+          <span class="ver-badge">v1.1.34 &middot; Latest</span>
+          <span class="release-date">December 19, 2026 &middot; Build 49</span>
+        </div>
+        <h2 class="release-title">BMW Harman NBT EVO CarPlay Promotion Trigger (Beta) &amp; ColorOS Logkit Tip</h2>
+        <ul>
+          <li><strong>BMW / Harman NBT EVO T13 CarPlay Trigger (Beta):</strong> Upgraded BMW NBT EVO Beta pairing with the proven T13 CarPlay promotion sequence &mdash; registers <em>Wireless iAP</em> first in INSECURE SDP order and fires an immediate 200 ms post-bond parallel CarPlay wake (<code>...decacaff</code> + <code>d31fbf50</code>) before BMW's 5-second cutoff so Harman NBT EVO dials back with CarPlay Wi-Fi credentials.</li>
+          <li><strong>Discoverable Car-Initiated Flow &amp; Reconnect Trigger:</strong> Updated the BMW NBT EVO Beta pairing dialog &amp; live banner to keep your phone in discoverable mode during car-initiated Telephone pairing, and enabled the T13 CarPlay wake on future Harman NBT EVO reconnects.</li>
+          <li><strong>ColorOS 11 Logkit Shortcut:</strong> Added the OPPO ColorOS 11 <code>*#800#</code> Logkit / <code>oem_log</code> Bluetooth packet-capture tip directly inside the OPPO / OnePlus Diagnostic card.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-33">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.33</span>
           <span class="release-date">December 17, 2026 &middot; Build 48</span>
         </div>
         <h2 class="release-title">OPPO / OnePlus Bluetooth Diagnostic Guide &amp; BMW NBT EVO Fixes</h2>
