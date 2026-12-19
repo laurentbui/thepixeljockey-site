@@ -4,9 +4,9 @@
 - **Package ID:** `com.buiaa.bridge`
 - **Developer:** The Pixel Jockey (`https://thepixeljockey.cloud`, `thepixeljockey@proton.me`)
 - **Platform:** Android 10 (API 29) through Android 16/17 (targetSdk 36)
-- **Latest Release:** v1.1.34 (versionCode 49, December 19, 2026)
+- **Latest Release:** v1.2.0 (versionCode 50, December 19, 2026)
 - **Google Play URL:** https://play.google.com/store/apps/details?id=com.buiaa.bridge
-- **Pricing:** Free Preview active through December 31, 2026 (UTC). Starting January 1, 2027, an update with an optional one-time in-app purchase unlock via Google Play Billing will be available.
+- **Pricing:** Free through December 31, 2026 (UTC), followed by a 7-day personal Free Trial starting December 31 (or your install date if downloaded later), then a $50 one-time lifetime unlock (`buiaa_full_unlock`) via Google Play Billing — zero subscriptions, buy anytime, 100% offline driving once unlocked.
 - **Privacy:** 100% local on-device execution. Zero telemetry, zero analytics, zero ads, zero cloud accounts.
 
 ---
@@ -58,7 +58,7 @@ On the MINI screen, open **Communication** (or **My MINI**) -> **Manage Mobile D
 | Audio Quality | 48 kHz Stereo Hi-Fi Audio | Often AUX-routed | Varies | Standard BT |
 | Factory iDrive Rotary Dial & Steering Controls | Full native support | Supported | Partial / varies | BMW Apps only |
 | Backup Camera & FM Radio Switching | Automatic handoff & resume | Supported | Sometimes manual | Native |
-| Typical Cost | Free Preview (through Dec 31, 2026) | $280–$650+ | $60–$180 | Free |
+| Typical Cost | 7-Day Free Trial, then $50 one-time | $280–$650+ | $60–$180 | Free |
 
 ---
 
@@ -103,6 +103,7 @@ On the MINI screen, open **Communication** (or **My MINI**) -> **Manage Mobile D
 
 ## 7. Recent Version History Highlights
 
+- **v1.2.0 (Build 50, Dec 19, 2026):** Added Google Play Billing (v8.3) one-time lifetime unlock (`buiaa_full_unlock`, $50) with instant buy-anytime checkout, 100% offline driving once unlocked, and 1-tap Restore Purchase; added a transparent 7-day personal Free Trial starting December 31, 2026 (or from first install date if downloaded later); and added clean License & Trial status cards on Home, Settings, Paywall, and FAQ.
 - **v1.1.34 (Build 49, Dec 19, 2026):** Upgraded BMW / Harman NBT EVO (Beta) pairing with the proven T13 CarPlay promotion trigger — registers Wireless iAP first in INSECURE SDP order and fires an immediate 200 ms post-bond parallel CarPlay wake (...decacaff + d31fbf50) before BMW's 5-second cutoff so Harman NBT EVO dials back with CarPlay Wi-Fi credentials; kept phones in discoverable mode during car-initiated pairing; enabled the T13 CarPlay wake on future Harman NBT EVO reconnects; and added the OPPO ColorOS 11 *#800# Logkit shortcut to the OPPO / OnePlus Diagnostic card.
 - **v1.1.33 (Build 48, Dec 17, 2026):** Added a guided OPPO / OnePlus Bluetooth HCI Diagnostic card in the Diagnostics tab (with live Developer Options status, clear 5-step capture instructions, and 1-tap Developer Options, Bluetooth toggle, encrypted log share, and support email shortcuts), expanded encrypted Bluetooth diagnostics (adapter discoverability scan mode, vehicle HFP/A2DP profile transitions, allocated RFCOMM channels, local UUID availability probe, and ROM build info), and improved BMW / Harman NBT EVO (Beta) pairing with explicit phone Bluetooth Settings steps and an automatic 5-second post-bond CarPlay nudge.
 - **v1.1.32 (Build 47, Dec 16, 2026):** Refreshed Bui AA with the new geometric B AA icon, WCAG 2.1 AA+ Teal/Mint Aqua/Deep Navy palette, larger readable typography across every screen, and a redesigned glare-free Deep Navy in-car splash screen; added a Guided Pairing stale-bond guard so still-bonded cars prompt the user to Forget in phone Bluetooth first instead of triggering Bluetooth-audio re-bonds; hardened startup 2.4 GHz Wi-Fi keepalive and proactive Wi-Fi iAP2 DETECT retries; and made Auto Call Loudspeaker smartwatch-aware (Galaxy Watch / Pixel Watch) while still respecting Bluetooth earbuds and headsets.

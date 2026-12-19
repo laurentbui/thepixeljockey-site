@@ -2,7 +2,7 @@
 
 **Last updated:** December 14, 2026  
 **Source:** https://thepixeljockey.cloud/mini-cooper-android-auto.html  
-**App:** Bui AA (`com.buiaa.bridge`, v1.1.34) by The Pixel Jockey
+**App:** Bui AA (`com.buiaa.bridge`, v1.2.0) by The Pixel Jockey
 
 ## Direct Answer
 
@@ -30,7 +30,7 @@ If **Apple CarPlay** appears as an option, your MINI is compatible with Bui AA.
 
 | Method | Hardware Required | Dash Removal | Google Maps & Waze | Audio Quality | Cost |
 |---|---|---|---|---|---|
-| **Bui AA (Android App)** | None | No | Yes (Wireless AA) | 48 kHz Stereo Hi-Fi Audio | Free Preview through Dec 31, 2026 |
+| **Bui AA (Android App)** | None | No | Yes (Wireless AA) | 48 kHz Stereo Hi-Fi Audio | 7-Day Free Trial, then $50 one-time |
 | **MMI Retrofit Box** | Box + wiring harness | Yes (1–3 hrs) | Yes | Often AUX-routed | $280–$650+ |
 | **CarPlay-to-AA USB Dongle** | External USB adapter | No | Yes | Varies | $60–$180 |
 | **AAIdrive** | None | No | No (Media/Notifications only) | Standard Bluetooth | Free |
