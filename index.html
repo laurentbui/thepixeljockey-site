@@ -11,7 +11,7 @@
   <link rel="alternate" type="text/markdown" title="Bui AA LLM Summary" href="https://thepixeljockey.cloud/llms.txt" />
   <meta property="og:site_name" content="Bui AA by The Pixel Jockey" />
   <meta property="og:title" content="MINI Cooper Android Auto (2019–2024) — Bui AA Wireless Bridge" />
-  <meta property="og:description" content="Run full Wireless Android Auto (Google Maps, Waze, Spotify, Gemini) on 2019–2024 MINI Cooper, Cooper SE, Clubman &amp; Countryman displays with zero MMI box or USB dongle. Free Preview through Dec 31, 2026, followed by a 7-day free trial and $50 one-time lifetime unlock." />
+  <meta property="og:description" content="Run full Wireless Android Auto (Google Maps, Waze, Spotify, Gemini) on 2019–2024 MINI Cooper, Cooper SE, Clubman &amp; Countryman displays with zero MMI box or USB dongle." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://thepixeljockey.cloud/" />
   <meta property="og:image" content="https://thepixeljockey.cloud/assets/og-card.png" />
@@ -54,8 +54,8 @@
         "applicationCategory": "MapsAndNavigationApplication",
         "applicationSubCategory": "Automotive Infotainment Bridge",
         "operatingSystem": "Android 10 or higher",
-        "softwareVersion": "1.2.0",
-        "dateModified": "2026-12-19",
+        "softwareVersion": "1.2.1",
+        "dateModified": "2026-12-20",
         "url": "https://thepixeljockey.cloud/",
         "downloadUrl": "https://play.google.com/store/apps/details?id=com.buiaa.bridge",
         "installUrl": "https://play.google.com/store/apps/details?id=com.buiaa.bridge",
@@ -67,13 +67,6 @@
         },
         "publisher": {
           "@id": "https://thepixeljockey.cloud/#organization"
-        },
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "description": "Free Preview through December 31, 2026, then 7-day free trial and $50 one-time lifetime unlock via Google Play Billing."
         },
         "featureList": [
           "Wireless Android Auto on 2019–2024 MINI Cooper EntryEVO displays with factory wireless CarPlay",
@@ -202,7 +195,7 @@
         <div class="hero-grid">
           <img class="hero-icon" src="/assets/bui-aa-icon.png" alt="Bui AA App Icon" />
           <div>
-            <span class="pill">v1.2.0 &middot; 7-Day Free Trial + $50 Lifetime Unlock</span>
+            <span class="pill">v1.2.1 &middot; 100% Software Wireless Android Auto</span>
             <h1>Wireless Android Auto for MINI Cooper (2019&ndash;2024)</h1>
             <p>
               Run full <strong>Wireless Android Auto</strong> — Google Maps, Waze, Spotify, YouTube Music, and Gemini —
@@ -319,7 +312,6 @@
               <th>Dash Teardown</th>
               <th>Full Android Auto (Maps / Waze)</th>
               <th>Audio Quality</th>
-              <th>Typical Cost</th>
             </tr>
           </thead>
           <tbody>
@@ -329,7 +321,6 @@
               <td><strong>No</strong></td>
               <td><span class="status-pill status-yes">Yes &middot; Wireless</span></td>
               <td>48 kHz Stereo Hi-Fi</td>
-              <td><strong>7-Day Free Trial</strong>, then $50 one-time</td>
             </tr>
             <tr>
               <td><strong>MMI Retrofit Box</strong> (BimmerTech, RoadTop)</td>
@@ -337,7 +328,6 @@
               <td>Yes (remove dash/trim)</td>
               <td>Yes</td>
               <td>Often AUX-routed</td>
-              <td>$280 &ndash; $650 + install</td>
             </tr>
             <tr>
               <td><strong>CarPlay-to-AA USB Dongle</strong></td>
@@ -345,7 +335,6 @@
               <td>No</td>
               <td>Yes (varies by firmware)</td>
               <td>Varies (can stutter)</td>
-              <td>$60 &ndash; $180</td>
             </tr>
             <tr>
               <td><strong>AAIdrive</strong> (BMW/MINI Apps)</td>
@@ -353,7 +342,6 @@
               <td>No</td>
               <td><span class="status-pill status-no">No (Notifications/Media only)</span></td>
               <td>Standard Bluetooth</td>
-              <td>Free</td>
             </tr>
           </tbody>
         </table>
@@ -462,27 +450,25 @@
     <section aria-labelledby="latest-heading">
       <div class="card">
         <div class="release-header">
-          <span class="ver-badge">Latest &middot; v1.2.0</span>
-          <span class="release-date">December 19, 2026</span>
+          <span class="ver-badge">Latest &middot; v1.2.1</span>
+          <span class="release-date">December 20, 2026</span>
         </div>
-        <h2 id="latest-heading" style="margin: 0 0 10px; font-size: 1.45rem;">What's New in v1.2.0 — Google Play Launch: 7-Day Free Trial &amp; $50 Lifetime Unlock</h2>
+        <h2 id="latest-heading" style="margin: 0 0 10px; font-size: 1.45rem;">What's New in v1.2.1 — Warm-Trip Reconnect &amp; Startup Cycling Fixes</h2>
         <p style="margin-bottom: 16px;">
-          Prepares Bui AA for full Google Play publication with <strong>Google Play Billing (v8.3)</strong>: enjoy Bui AA free through December 31, 2026, followed by a <strong>7-day personal Free Trial</strong> (starting Dec 31 or your install date), and unlock Bui AA permanently at any time with a single <strong>$50 one-time lifetime purchase</strong> (<code>buiaa_full_unlock</code>) — zero subscriptions, 100% offline driving, and 1-tap Restore Purchase across reinstalls and new phones.
+          Eliminates startup cycling on short back-to-back trips when MINI EntryEVO is in warm standby: retries unauthenticated Wi-Fi iAP2 handshakes cleanly on the first attempt, skips redundant waiting-banner encoder thrash when Android Auto Head Unit Server is already running, adds a 22-second ceiling to recover permanently wedged screen sockets automatically, and extends the startup keepalive grace window to 60 seconds.
         </p>
         <div class="cta-row" style="margin-top: 0;">
-          <a class="btn btn-primary" href="/changelog.html">View Full Changelog (v1.0.8 &ndash; v1.2.0)</a>
+          <a class="btn btn-primary" href="/changelog.html">View Full Changelog (v1.0.8 &ndash; v1.2.1)</a>
         </div>
       </div>
     </section>
 
-    <section aria-labelledby="preview-heading">
+    <section aria-labelledby="support-cta-heading">
       <div class="card-tonal">
-        <h2 id="preview-heading" style="margin-top:0;">7-Day Free Trial &amp; Pricing Transparency</h2>
+        <h2 id="support-cta-heading" style="margin-top:0;">Need Help Setting Up Your MINI?</h2>
         <p style="margin-bottom:14px;">
-          Bui AA (currently <strong>v1.2.0</strong>) is free through <strong>December 31, 2026</strong> (UTC), followed by a
-          <strong>7-day personal Free Trial</strong> starting December 31 (or from your first install date if you download later).
-          You can purchase the <strong>$50 one-time lifetime unlock</strong> via Google Play Billing at any time — no subscriptions,
-          no recurring charges, and 100% offline driving once unlocked.
+          Follow our 2-minute 8-step setup walkthrough or send a diagnostic log directly from Bui AA (<strong>v1.2.1</strong>)
+          so we can help you get connected quickly.
         </p>
         <div class="cta-row" style="margin-top:0;">
           <a class="btn btn-primary" href="/support.html">Read Full Setup Guide</a>

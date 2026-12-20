@@ -1,6 +1,6 @@
 # Bui AA — Frequently Asked Questions (MINI Cooper Android Auto)
 
-**Last updated:** December 19, 2026 (Bui AA v1.2.0)  
+**Last updated:** December 20, 2026 (Bui AA v1.2.1)  
 **Website:** https://thepixeljockey.cloud/
 
 ### Q: Does a 2019–2024 MINI Cooper support Android Auto from the factory?
@@ -32,9 +32,6 @@
 
 ### Q: How does Bui AA handle phone calls?
 **A:** Bui AA includes an **Auto Call Loudspeaker** option that routes cellular calls to your phone's speakerphone during projection while still respecting Bluetooth earbuds or wired headsets.
-
-### Q: How much does Bui AA cost?
-**A:** Bui AA is free through **December 31, 2026 (UTC)**, followed by a **7-day personal Free Trial** starting December 31 (or from your install date if downloaded later). You can purchase the **$50 one-time lifetime unlock** (`buiaa_full_unlock`) via Google Play Billing at any time — no subscriptions, 100% offline driving once unlocked, and 1-tap Restore Purchase.
 
 ### Q: Does Bui AA collect personal data or require an account?
 **A:** No. Bui AA has zero analytics, zero ads, zero tracking, and zero cloud servers. Everything runs locally on your Android phone.
