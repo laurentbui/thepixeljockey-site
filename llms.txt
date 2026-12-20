@@ -20,5 +20,5 @@
 ## Download & Contact
 - Google Play Store: https://play.google.com/store/apps/details?id=com.buiaa.bridge
 - Support Email: thepixeljockey@proton.me
-- Current Version: v1.1.36 (Build 51, December 20, 2026)
+- Current Version: v1.1.36 (Build 52, December 20, 2026)
 - Independence Notice: Bui AA is an independent third-party utility and is not affiliated with, endorsed by, or sponsored by MINI, BMW Group, Apple Inc., or Google LLC.
