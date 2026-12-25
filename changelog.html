@@ -52,15 +52,30 @@
     <div class="page-banner">
       <h1>Release Changelog</h1>
       <div class="page-meta">
-        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.37</strong> (Dec 20, 2026)
+        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.1.38</strong> (Dec 25, 2026)
       </div>
     </div>
 
     <div class="release-list">
 
-      <article class="release-card latest" id="v1-1-37">
+      <article class="release-card latest" id="v1-1-38">
         <div class="release-header">
-          <span class="ver-badge">v1.1.37 &middot; Latest</span>
+          <span class="ver-badge">v1.1.38 &middot; Latest</span>
+          <span class="release-date">December 25, 2026 &middot; Build 54</span>
+        </div>
+        <h2 class="release-title">Reverse Camera Return Fix, Uninterrupted USB/FM Nav &amp; 320 kbps Hi-Fi</h2>
+        <ul>
+          <li><strong>Fixed Reverse Camera / PDC Return Crashes:</strong> Stopped resending redundant mid-stream video headers and duplicate display reclaims when exiting reverse camera on MINI EntryEVO, and added automatic mid-drive display reconnect recovery if the car unexpectedly drops the display session.</li>
+          <li><strong>Uninterrupted MINI USB &amp; FM Radio During Navigation:</strong> Google Maps and Waze voice prompts now play over CarPlay's dedicated <em>AltAudio</em> (101) channel while car USB/FM audio is active so your MINI radio or USB music ducks smoothly instead of stopping, and opening AltAudio cleanly at startup prevents EntryEVO startup screen-freeze cycling.</li>
+          <li><strong>Protected Saved Car from Other Household Vehicles:</strong> Connecting to another paired car (such as a spouse's VW or Ford) no longer overwrites your saved MINI or breaks Companion Auto-Wake.</li>
+          <li><strong>320 kbps Stereo Hi-Fi &amp; Cleaner Packet Recovery:</strong> Upgraded Stereo Hi-Fi AAC-LC from 256 kbps to 320 kbps, fixed RTCP 0xD6 packet-retransmit framing, and raised 2.4 GHz audio jitter headroom to reduce Spotify dropouts.</li>
+          <li><strong>OnePlus / OPPO Pairing &amp; FAQ Updates:</strong> Guided OnePlus/OPPO devices to Android Bluetooth Settings for reliable discoverability, updated <code>*#800#</code> Logkit HCI capture steps, clarified Bluetooth-audio fallback recovery, and added new FAQs for MINI Tone/EQ, Head Unit Server sleep, wearables, and the MINI LED ring.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-1-37">
+        <div class="release-header">
+          <span class="ver-badge">v1.1.37</span>
           <span class="release-date">December 20, 2026 &middot; Build 53</span>
         </div>
         <h2 class="release-title">USB/FM Music Resume After Navigation Voice &amp; Button Layout Fixes</h2>
