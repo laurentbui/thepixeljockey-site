@@ -52,15 +52,28 @@
     <div class="page-banner">
       <h1>Release Changelog</h1>
       <div class="page-meta">
-        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.2.4</strong> (Jan 1, 2027)
+        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.2.5</strong> (Jan 1, 2027)
       </div>
     </div>
 
     <div class="release-list">
 
-      <article class="release-card latest" id="v1-2-4">
+      <article class="release-card latest" id="v1-2-5">
         <div class="release-header">
-          <span class="ver-badge">v1.2.4 &middot; Latest</span>
+          <span class="ver-badge">v1.2.5 &middot; Latest</span>
+          <span class="release-date">January 1, 2027 &middot; Build 61</span>
+        </div>
+        <h2 class="release-title">Google Maps &amp; Voice Assistant Audio Fixes</h2>
+        <ul>
+          <li><strong>Fixed Silent Google Maps &amp; Navigation Prompts:</strong> Navigation and voice prompts when no Android Auto music is playing now transiently borrow MainAudio (<code>100:default</code>) instead of routing to EntryEVO's secondary AltAudio (<code>101</code>) channel, so turn-by-turn directions are always loud and clear and still return cleanly to MINI FM/USB radio afterward.</li>
+          <li><strong>Fixed Cut-Off Google Assistant &amp; Gemini Replies:</strong> Closing the microphone while MINI FM/USB radio was active now keeps MainAudio transiently borrowed on <code>100:default</code> for the spoken reply instead of handing audio back to the car before Assistant/Gemini speaks, with automatic return to radio once the reply finishes.</li>
+          <li><strong>Zero Clipped First Syllables:</strong> Initial voice/guidance PCM frames arriving during the ~150ms MainAudio borrow handshake are buffered and replayed seamlessly, and guidance release drain was extended to 1.5s so back-to-back chime and reply bursts play without gaps.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-2-4">
+        <div class="release-header">
+          <span class="ver-badge">v1.2.4</span>
           <span class="release-date">January 1, 2027 &middot; Build 60</span>
         </div>
         <h2 class="release-title">EntryEVO Video Startup &amp; Reconnect Stability Fixes</h2>

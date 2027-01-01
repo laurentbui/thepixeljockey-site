@@ -1,6 +1,6 @@
 # Bui AA Vehicle & Device Compatibility Matrix
 
-**Last updated:** January 1, 2027 (Bui AA v1.2.4)  
+**Last updated:** January 1, 2027 (Bui AA v1.2.5)  
 **Canonical page:** https://thepixeljockey.cloud/mini-cooper-android-auto.html
 
 ## MINI Vehicle Compatibility

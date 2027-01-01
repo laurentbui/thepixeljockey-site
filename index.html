@@ -54,7 +54,7 @@
         "applicationCategory": "MapsAndNavigationApplication",
         "applicationSubCategory": "Automotive Infotainment Bridge",
         "operatingSystem": "Android 10 or higher",
-        "softwareVersion": "1.2.4",
+        "softwareVersion": "1.2.5",
         "dateModified": "2027-01-01",
         "url": "https://thepixeljockey.cloud/",
         "downloadUrl": "https://play.google.com/store/apps/details?id=com.buiaa.bridge",
@@ -195,7 +195,7 @@
         <div class="hero-grid">
           <img class="hero-icon" src="/assets/bui-aa-icon.png" alt="Bui AA App Icon" />
           <div>
-            <span class="pill">v1.2.4 &middot; 100% Software Wireless Android Auto</span>
+            <span class="pill">v1.2.5 &middot; 100% Software Wireless Android Auto</span>
             <h1>Wireless Android Auto for MINI Cooper (2019&ndash;2024)</h1>
             <p>
               Run full <strong>Wireless Android Auto</strong> — Google Maps, Waze, Spotify, YouTube Music, and Gemini —
@@ -450,15 +450,15 @@
     <section aria-labelledby="latest-heading">
       <div class="card">
         <div class="release-header">
-          <span class="ver-badge">Latest &middot; v1.2.4</span>
+          <span class="ver-badge">Latest &middot; v1.2.5</span>
           <span class="release-date">January 1, 2027</span>
         </div>
-        <h2 id="latest-heading" style="margin: 0 0 10px; font-size: 1.45rem;">What's New in v1.2.4 - EntryEVO Video Startup &amp; Reconnect Stability Fixes</h2>
+        <h2 id="latest-heading" style="margin: 0 0 10px; font-size: 1.45rem;">What's New in v1.2.5 - Google Maps &amp; Voice Assistant Audio Fixes</h2>
         <p style="margin-bottom: 16px;">
-          Moved screen stream setup right before connecting to EntryEVO's port 6030 so MINI's video listener connects in milliseconds instead of sitting idle for 5-17 seconds and cycling, ensured H.264 VideoConfig is always packet #1 before video keepalives start, and restored resilient 2.0s screen connect, 5.0s Wi-Fi iAP2 RTSP, 512 KB socket buffer, and mDNS control settle timings for busy 2.4 GHz links.
+          Fixed silent Google Maps turn-by-turn directions and cut-off Google Assistant/Gemini replies when no Android Auto music is playing by transiently borrowing MainAudio (100:default) instead of routing to EntryEVO's secondary AltAudio (101) channel, buffering initial voice frames for zero clipped syllables, and returning cleanly to MINI FM/USB radio once prompts finish.
         </p>
         <div class="cta-row" style="margin-top: 0;">
-          <a class="btn btn-primary" href="/changelog.html">View Full Changelog (v1.0.8 &ndash; v1.2.4)</a>
+          <a class="btn btn-primary" href="/changelog.html">View Full Changelog (v1.0.8 &ndash; v1.2.5)</a>
         </div>
       </div>
     </section>
@@ -467,7 +467,7 @@
       <div class="card-tonal">
         <h2 id="support-cta-heading" style="margin-top:0;">Need Help Setting Up Your MINI?</h2>
         <p style="margin-bottom:14px;">
-          Follow our 2-minute 8-step setup walkthrough or send a diagnostic log directly from Bui AA (<strong>v1.2.4</strong>)
+          Follow our 2-minute 8-step setup walkthrough or send a diagnostic log directly from Bui AA (<strong>v1.2.5</strong>)
           so we can help you get connected quickly.
         </p>
         <div class="cta-row" style="margin-top:0;">
