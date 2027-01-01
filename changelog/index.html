@@ -52,15 +52,28 @@
     <div class="page-banner">
       <h1>Release Changelog</h1>
       <div class="page-meta">
-        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.2.3</strong> (Jan 1, 2027)
+        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.2.4</strong> (Jan 1, 2027)
       </div>
     </div>
 
     <div class="release-list">
 
-      <article class="release-card latest" id="v1-2-3">
+      <article class="release-card latest" id="v1-2-4">
         <div class="release-header">
-          <span class="ver-badge">v1.2.3 &middot; Latest</span>
+          <span class="ver-badge">v1.2.4 &middot; Latest</span>
+          <span class="release-date">January 1, 2027 &middot; Build 60</span>
+        </div>
+        <h2 class="release-title">EntryEVO Video Startup &amp; Reconnect Stability Fixes</h2>
+        <ul>
+          <li><strong>Fixed EntryEVO Video Port Startup Cycling:</strong> Moved screen stream setup (<code>type=110</code>) to right before connecting to port 6030 (after HID arming, Wi-Fi iAP2 auth, and AltAudio setup) so MINI's video listener connects in milliseconds instead of sitting idle for 5-17 seconds and wedging or expiring.</li>
+          <li><strong>Clean First-Packet Video Handshake:</strong> Video keepalives now wait until the initial H.264 VideoConfig and keyframe are sent so EntryEVO always receives VideoConfig as packet #1 on port 6030.</li>
+          <li><strong>Fixed v1.2.3 Startup Timeouts on Busy 2.4 GHz Links:</strong> Restored resilient port-6030 connect timeout (2.0s to clear Linux's 1.0s TCP SYN retransmit timer), 5.0s Wi-Fi iAP2 RTSP timeout, 512 KB video socket buffer, 15s/18s wedge detection, calmer 1.0s/1.5s retry spacing, and waiting for mDNS control registration before RTSP.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-2-3">
+        <div class="release-header">
+          <span class="ver-badge">v1.2.3</span>
           <span class="release-date">January 1, 2027 &middot; Build 59</span>
         </div>
         <h2 class="release-title">Faster Startup, Snappier Native/Bui AA Switching &amp; Samsung Wi-Fi Fixes</h2>
