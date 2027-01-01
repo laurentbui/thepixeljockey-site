@@ -52,15 +52,29 @@
     <div class="page-banner">
       <h1>Release Changelog</h1>
       <div class="page-meta">
-        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.2.2</strong> (Dec 31, 2026)
+        Full version history for <strong>Bui AA</strong> (<code>com.buiaa.bridge</code>) &middot; Latest release: <strong>v1.2.3</strong> (Jan 1, 2027)
       </div>
     </div>
 
     <div class="release-list">
 
-      <article class="release-card latest" id="v1-2-2">
+      <article class="release-card latest" id="v1-2-3">
         <div class="release-header">
-          <span class="ver-badge">v1.2.2 &middot; Latest</span>
+          <span class="ver-badge">v1.2.3 &middot; Latest</span>
+          <span class="release-date">January 1, 2027 &middot; Build 59</span>
+        </div>
+        <h2 class="release-title">Faster Startup, Snappier Native/Bui AA Switching &amp; Samsung Wi-Fi Fixes</h2>
+        <ul>
+          <li><strong>Eliminated Wi-Fi iAP2 Retransmission Storms:</strong> Stopped duplicate iAP2 packets from flooding the RTSP control link while a request is in flight (fixing 5-15 second startup stalls and 3-11 second delays when switching back from native MINI menus to Bui AA).</li>
+          <li><strong>Faster Cold &amp; Warm Startup:</strong> Streamlined mDNS handoff, post-auth wait, exact-BSSID fallback (10s instead of 25s), and early RTSP retry timing so Android Auto comes up significantly faster.</li>
+          <li><strong>Instant Native-to-Bui AA Switching:</strong> Unpauses video immediately on CarPlay button tap and coalesces rapid repeated taps so returning from native MINI screens no longer stacks display commands.</li>
+          <li><strong>Much Faster Startup Screen-Wedge Recovery:</strong> Capped video socket send buffer to 128 KB and shortened startup wedge detection from 22s to 8s (12s mid-drive), while resetting reconnect budgets after sustained drives so recovery stays fast.</li>
+        </ul>
+      </article>
+
+      <article class="release-card" id="v1-2-2">
+        <div class="release-header">
+          <span class="ver-badge">v1.2.2</span>
           <span class="release-date">December 31, 2026 &middot; Build 58</span>
         </div>
         <h2 class="release-title">Instant Steering-Wheel Voice Claim &amp; Faster Assistant Startup</h2>

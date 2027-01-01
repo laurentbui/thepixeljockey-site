@@ -1,6 +1,6 @@
 # Bui AA — Frequently Asked Questions (MINI Cooper Android Auto)
 
-**Last updated:** December 31, 2026 (Bui AA v1.2.2)  
+**Last updated:** January 1, 2027 (Bui AA v1.2.3)  
 **Website:** https://thepixeljockey.cloud/
 
 ### Q: Does a 2019–2024 MINI Cooper support Android Auto from the factory?
