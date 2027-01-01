@@ -4,7 +4,7 @@
 - **Package ID:** `com.buiaa.bridge`
 - **Developer:** The Pixel Jockey (`https://thepixeljockey.cloud`, `thepixeljockey@proton.me`)
 - **Platform:** Android 10 (API 29) through Android 16/17 (targetSdk 36)
-- **Latest Release:** v1.2.1 (versionCode 57, December 31, 2026)
+- **Latest Release:** v1.2.2 (versionCode 58, December 31, 2026)
 - **Pricing:** Free Preview through December 31, 2026, followed by a 7-day personal Free Trial and an optional $50 USD one-time lifetime unlock via Google Play (`buiaa_full_unlock`) - zero subscriptions, 100% offline driving.
 - **Google Play URL:** https://play.google.com/store/apps/details?id=com.buiaa.bridge
 - **Privacy:** 100% local on-device execution. Zero telemetry, zero analytics, zero ads, zero cloud accounts.
@@ -102,6 +102,7 @@ On the MINI screen, open **Communication** (or **My MINI**) -> **Manage Mobile D
 
 ## 7. Recent Version History Highlights
 
+- **v1.2.2 (Build 58, Dec 31, 2026):** Instant steering-wheel voice claim and faster Assistant startup: claims CarPlay speech mode immediately on `requestSiri` while Google Assistant or Gemini wakes up, ignores racing vehicle audio BORROW during active speech, eliminates the redundant 1-second mode switch once Android Auto opens the mic, preserves FM/USB radio return after voice prompts, and adds a 5-second safety auto-release if the mic never opens.
 - **v1.2.1 (Build 57, Dec 31, 2026):** Quick-return reconnect and Standby recovery fixes: resets the early RTSP retry budget after live/mid-drive sessions, grants a fresh display retry window when the vehicle re-authenticates over Bluetooth while Wi-Fi is already joined, and closes completed incoming Bluetooth sockets on drive end so Standby and auto-wake re-arm immediately (while preserving Wi-Fi OFF / VPN error alerts).
 - **v1.2.0 (Build 56, Dec 28, 2026):** Public launch release: Free Preview through December 31, 2026 followed by a 7-day personal Free Trial (or 7 full days from install for new buyers) and a $50 USD one-time Google Play lifetime unlock (`buiaa_full_unlock`, Billing 8.3 with offer-token support and serialized connection callbacks, zero subscriptions, 100% offline driving, 1-tap Restore Purchase); fixed the paywall support email shortcut.
 - **v1.1.38 (Build 54, Dec 25, 2026):** Fixed MINI EntryEVO crashes when exiting reverse camera / PDC by stopping redundant mid-stream VideoConfig resends and duplicate display reclaims (plus automatic mid-drive RTSP reconnect recovery); routed Google Maps / Waze navigation prompts over CarPlay's dedicated AltAudio (101) channel so MINI USB/FM music ducks smoothly without stopping and opening AltAudio at startup eliminates EntryEVO startup screen-freeze cycling; protected the saved car from being overwritten by other paired household vehicles; upgraded Stereo Hi-Fi AAC-LC from 256 kbps to 320 kbps with fixed RFC 3550 RTCP 0xD6 packet-retransmit framing and higher 2.4 GHz jitter headroom; and updated OnePlus/OPPO Bluetooth Settings pairing, *#800# Logkit HCI steps, and FAQs.
